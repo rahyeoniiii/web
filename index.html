@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>로열 힐스 주변 가이드</title>
+<title>디딤x배하 동계 캠프 종합 가이드</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-@font-face{font-family:"DDIM Hand";src:url(fonts/LeeSeoyun.woff) format("woff");font-display:swap}
+@font-face{font-family:"DDIM Hand";src:url("fonts/LeeSeoyun.woff") format("woff");font-display:swap}
 /* VOICE everyday travel, cute and bright
    IDEA a cartoon tropical beach postcard; a little yellow car waits to drive you out
    PICTURE full-screen illustrated sea, sand, palms and a cute car; a time picker box floats on it
@@ -19,6 +19,7 @@
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
 body{background:#bfeaf0;color:var(--ink);font:17px/1.65 "DDIM Hand","Noto Sans KR",system-ui,sans-serif;overflow:hidden}
+body{word-break:keep-all;overflow-wrap:break-word}
 h1,h2,h3{line-height:1.15;letter-spacing:-.01em;text-wrap:balance;margin:0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -133,6 +134,23 @@ body.go .box{transform:translate(-50%,-160vh);opacity:0}
 .vroom:active{transform:translateY(4px);box-shadow:0 2px 0 #d9961a}
 .cnt{margin-top:12px;font-size:14px;color:#4b6663}
 .cnt b{color:#e2457a}
+.vroom,.cbtn,.cpick{display:none!important}
+.menu{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:4px 0 6px}
+.menu button{grid-column:span 2}.menu button:nth-child(-n+2){grid-column:span 3}
+.menu button{font:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:132px;padding:14px 10px;border-radius:20px;border:2px solid #0c2624;background:var(--mc);color:#0c2624;cursor:pointer;box-shadow:0 5px 0 #0c2624;transition:transform .1s;line-height:1.25}
+.menu button:active{transform:translateY(3px);box-shadow:0 2px 0 #0c2624}
+.menu button:focus-visible{outline:3px solid #e2457a;outline-offset:3px}
+.menu .mi svg{width:48px;height:48px;display:block}
+.menu b{font-family:"DDIM Hand","Noto Sans KR",sans-serif;font-weight:400;font-size:22px;word-break:keep-all}
+.menu .sub{font-size:13px;color:#3f5a57}
+.menu button:nth-child(n+3){min-height:112px;padding:10px 6px}.menu button:nth-child(n+3) b{font-size:19px}
+.menu .soon .sub{background:rgba(255,255,255,.7);border-radius:999px;padding:1px 10px}
+#tbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+#tbar button{font-family:"DDIM Hand","Noto Sans KR",sans-serif;font-weight:400;font-size:20px;min-height:50px;border-radius:14px}
+#tbar button[aria-pressed=true]{background:var(--mango);border-color:var(--mango);color:var(--ink)}
+body.course #tbar{display:none}
+@media(max-width:560px){.menu{gap:8px}.menu button{min-height:104px;padding:10px 6px;border-radius:16px;box-shadow:0 4px 0 #0c2624}.menu .mi svg{width:36px;height:36px}.menu b{font-size:17px}.menu .sub{font-size:12px}.menu button:nth-child(n+3){min-height:88px;padding:8px 4px}.menu button:nth-child(n+3) .mi svg{width:30px;height:30px}.menu button:nth-child(n+3) b{font-size:15px}.menu button:nth-child(n+3) .sub{font-size:11px;padding:1px 6px}}
+@media(max-width:600px){#tbar{margin:10px 0 0;padding:0;overflow:visible;gap:6px}#tbar button{font-size:17px;min-height:44px;padding:0 4px}}
 @media(max-width:560px){.times{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-bottom:12px}#t0{grid-column:1/-1;min-height:44px;flex-direction:row;gap:8px}
 .box{width:calc(100% - 40px);padding:16px 16px 14px;border-radius:22px;box-shadow:0 10px 0 rgba(0,70,80,.18)}
 .fruits{gap:3px;margin:0 0 6px}.fruits svg{height:22px}
@@ -157,15 +175,15 @@ body.go .box{transform:translate(-50%,-160vh);opacity:0}
   <svg viewBox="0 0 48 64"><path d="M24 6 C38 6 42 24 40 40 C38 54 30 60 24 60 C18 60 10 54 8 40 C6 24 10 6 24 6Z" fill="#7cc35a"/><path d="M24 10 C35 10 38 26 36 40 C34 52 28 56 24 56 C20 56 14 52 12 40 C10 26 13 10 24 10Z" fill="#ff8a3c"/><path d="M24 22 C29 22 30 34 29 42 C28 48 26 50 24 50 C22 50 20 48 19 42 C18 34 19 22 24 22Z" fill="#ffb27a"/><g fill="#2a1a10"><circle cx="22" cy="30" r="1.6"/><circle cx="26" cy="32" r="1.6"/><circle cx="23" cy="36" r="1.6"/><circle cx="26" cy="40" r="1.6"/><circle cx="22" cy="43" r="1.6"/><circle cx="25" cy="46" r="1.4"/></g></svg>
   <svg viewBox="0 0 64 48"><path d="M4 8 L60 8 C60 30 48 44 32 44 C16 44 4 30 4 8Z" fill="#2fa85a"/><path d="M8 8 L56 8 C56 26 46 38 32 38 C18 38 8 26 8 8Z" fill="#fff6e4"/><path d="M11 8 L53 8 C53 24 44 34 32 34 C20 34 11 24 11 8Z" fill="#ff5d73"/><g fill="#0c2624"><ellipse cx="24" cy="16" rx="1.6" ry="2.4"/><ellipse cx="32" cy="22" rx="1.6" ry="2.4"/><ellipse cx="40" cy="16" rx="1.6" ry="2.4"/><ellipse cx="28" cy="27" rx="1.6" ry="2.4"/><ellipse cx="37" cy="27" rx="1.6" ry="2.4"/></g></svg>
  </div>
-  <div class="who">DDIM COMPANY · 로열 힐스 골프 리조트 &amp; 스파</div>
- <h1>주변에 뭐가 있을까?</h1>
- <p>시간을 선택하고 아래 버튼을 눌러주세요!</p>
- <div class="times" role="group" aria-label="이동 시간">
-  <button id="t0" data-t="1" aria-pressed="false"><b>리조트 안</b><span>걸어서</span></button>
-  <button id="t5" data-t="10" aria-pressed="false"><b>5분</b><span>바로 옆</span></button>
-  <button id="t15" data-t="20" aria-pressed="false"><b>15분</b><span>잠깐 드라이브</span></button>
-  <button id="t30" data-t="35" aria-pressed="false"><b>30분</b><span>시내까지</span></button>
-  <button id="t60" data-t="999" aria-pressed="false"><b>1시간+</b><span>카오야이까지</span></button>
+  <div class="who">DDIM COMPANY</div>
+ <h1>디딤x배하 동계 캠프 종합 가이드</h1>
+ <p>궁금한 메뉴를 눌러 주세요!</p>
+ <div class="menu" role="group" aria-label="가이드 메뉴">
+  <button data-m="eat" style="--mc:#ffc233"><span class="mi"></span><b>먹거리 &amp; 카페</b><span class="sub">10분 · 30분 · 1시간 · 카오야이</span></button>
+  <button data-m="see" style="--mc:#9fe6d8"><span class="mi"></span><b>관광지</b><span class="sub">10분 · 30분 · 1시간 · 카오야이</span></button>
+  <button data-m="spa" style="--mc:#d9c8ff"><span class="mi"></span><b>마사지</b><span class="sub">20분 이하</span></button>
+  <button data-m="resort" style="--mc:#b9e8ff"><span class="mi"></span><b>로얄힐스<br>골프&amp;리조트</b></button>
+  <button data-m="talk" style="--mc:#ffd6e2"><span class="mi"></span><b>필수 회화</b><span class="sub">태국어 한마디</span></button>
  </div>
  <button class="vroom" id="vroom">부릉부릉 출발!</button>
  <button class="cbtn" id="cbtn" aria-expanded="false" aria-controls="cpick">이런 코스 어때요? 추천 코스 보기</button>
@@ -177,7 +195,8 @@ body.go .box{transform:translate(-50%,-160vh);opacity:0}
 .sheet{overflow-x:hidden;overscroll-behavior:contain;position:fixed;left:0;right:0;bottom:0;top:clamp(56px,10vh,96px);background:var(--bg);border-radius:28px 28px 0 0;overflow-y:auto;transform:translateY(105%);transition:transform .7s cubic-bezier(.2,.8,.2,1) .35s;z-index:3;padding:0 max(4vw,16px) 40px}
 body.go .sheet{transform:none}
 .head{overflow-x:clip;position:sticky;top:0;background:var(--bg);padding:20px 0 12px;z-index:1;max-width:1240px;margin:0 auto}
-.handle{width:56px;height:6px;border-radius:3px;background:var(--line);margin:-8px auto 14px}
+.handle{width:56px;height:6px;border-radius:3px;background:var(--line);margin:-8px auto 14px;cursor:grab;position:relative}
+.handle::before{content:"";position:absolute;inset:-14px -30px}
 .hrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
 .head h2{font-family:"DDIM Hand","Noto Sans KR",sans-serif;font-weight:400;font-size:clamp(26px,3.6vw,36px)}
 .head h2 em{font-style:normal;color:var(--jade)}
@@ -305,34 +324,183 @@ body.solo .head,body.solo .note{max-width:none}
 .empty{padding:30px;text-align:center;color:var(--soft);grid-column:1/-1}
 .note{font-size:14px;color:var(--soft);max-width:1240px;margin:24px auto 0}
 </style>
+<style>
+#rh{display:none;max-width:1100px;margin:6px auto 0}
+body.rh #rh{display:block}
+body.rh .grid,body.rh #tbar,body.rh #bar,body.rh .note,body.rh .courses,body.rh .cchips{display:none!important}
+.rtabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 14px;position:sticky;top:0}
+.rtabs button{font-family:"DDIM Hand","Noto Sans KR",sans-serif;font-size:20px;min-height:50px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.rtabs button[aria-pressed=true]{background:var(--mango);border-color:var(--mango)}
+.rtabs button:focus-visible{outline:3px solid var(--orchid);outline-offset:2px}
+.rsum{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;text-align:center}
+.rsum div b{display:block;font-family:"DDIM Hand",sans-serif;font-weight:400;font-size:28px;color:var(--jade);line-height:1.1}
+.rsum div span{font-size:14px;color:var(--soft)}
+.rinfo{margin:12px 0 0;font-size:15px;color:var(--soft);line-height:1.7}
+.rinfo b{color:var(--ink)}
+.tees{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 12px;font-size:15px}
+.tees button{min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:15px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.tees button i{width:14px;height:14px;border-radius:50%;border:1.5px solid #0c2624}
+.tees button[aria-pressed=true]{border-color:var(--deep);background:var(--deep);color:#fff}
+.holes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px}
+.nine{grid-column:1/-1;font-family:"DDIM Hand",sans-serif;font-size:22px;margin:8px 0 0;display:flex;justify-content:space-between;align-items:baseline}
+.nine span{font-family:"Noto Sans KR",sans-serif;font-size:14px;color:var(--soft)}
+.hole{font:inherit;text-align:left;color:inherit;cursor:pointer;width:100%;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 14px;align-items:center;transition:transform .15s,border-color .15s}
+.hole:hover{border-color:var(--jade);transform:translateY(-2px)}.hole:focus-visible{outline:3px solid var(--orchid);outline-offset:2px}
+.hole .lay{grid-column:3;grid-row:1/span 3;height:84px;width:auto;filter:drop-shadow(0 2px 2px rgba(0,0,0,.15))}
+.hole .pr,.hole .yd,.hole .tg{grid-column:2}
+.hole .no{grid-row:span 3;width:58px;height:58px;border-radius:50%;background:#2fa85a;color:#fff;display:grid;place-items:center;font-family:"DDIM Hand",sans-serif;font-size:28px;line-height:1;position:relative}
+.hole .no small{position:absolute;bottom:-6px;font-family:"Noto Sans KR",sans-serif;font-size:11px;background:#fff;color:#0c2624;border-radius:999px;padding:0 6px;border:1px solid var(--line)}
+.hole .pr{display:flex;justify-content:space-between;align-items:baseline}
+.hole .pr b{font-family:"DDIM Hand",sans-serif;font-weight:400;font-size:22px}
+.hole .pr span{font-size:14px;color:var(--soft)}
+.hole .yd{height:8px;border-radius:4px;background:var(--line);overflow:hidden}
+.hole .yd i{display:block;height:100%;background:var(--jade);border-radius:4px}
+.hole .tg{font-size:13px;color:var(--orchid);min-height:1em}
+.hole .tg.soft{color:var(--soft)}.hole.p3 .no{background:#4cc3e0}.hole.p5 .no{background:#e2457a}
+.gal{display:grid;grid-auto-flow:column;grid-auto-columns:min(86%,520px);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin:0 0 6px}
+.gal figure{margin:0;scroll-snap-align:start;border-radius:16px;overflow:hidden;background:var(--card);position:relative}
+.gal img{display:block;width:100%;height:clamp(220px,46vw,340px);object-fit:cover}
+.gal figcaption{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.92);border-radius:999px;padding:3px 12px;font-size:14px;color:#0c2624}
+.ghint{font-size:13px;color:var(--soft);margin:0 0 14px}
+.rh2{font-family:"DDIM Hand","Noto Sans KR",sans-serif;font-weight:400;font-size:24px;margin:20px 0 10px}
+.rooms{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px}
+.room{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.room h4{margin:0 0 4px;font-family:"DDIM Hand",sans-serif;font-weight:400;font-size:21px}
+.room p{margin:0;font-size:15px;color:var(--soft)}
+.revs{display:grid;gap:10px}
+.revs p{margin:0;font-size:15px;padding:10px 14px;border-radius:12px;background:var(--card);border-left:4px solid var(--mango)}
+.revs p.bad{border-left-color:var(--orchid)}
+.fac{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-bottom:14px}
+.fac .gal{margin:0;padding:10px 10px 4px}
+.fac .gal img{height:clamp(180px,40vw,280px)}
+.fac .bd{padding:14px 18px 18px}
+.fac h4{margin:0 0 6px;font-family:"DDIM Hand",sans-serif;font-weight:400;font-size:23px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.fac h4 small{font-family:"Noto Sans KR",sans-serif;font-size:13px;background:var(--bg);border-radius:999px;padding:2px 10px;color:var(--soft)}
+.fac p{margin:0 0 8px;font-size:15px;line-height:1.7}
+.fac .rv{margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:14px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+.rnote{font-size:13px;color:var(--soft);margin:18px 0 0}
+@media(max-width:600px){.rsum{grid-template-columns:repeat(2,minmax(0,1fr));padding:14px}.rsum div b{font-size:24px}.rtabs button{font-size:17px;min-height:44px}.hole{padding:12px 14px}.hole .no{width:52px;height:52px;font-size:25px}.holes{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.hole{padding:10px 10px 8px;gap:2px 10px}.hole .no{grid-row:span 2;width:42px;height:42px;font-size:21px}.hole .no small{font-size:10px;padding:0 4px;bottom:-8px}.hole .pr{flex-direction:column;align-items:flex-start}.hole .pr b{font-size:18px}.hole .pr span{font-size:12px}.hole .lay{height:52px;grid-row:1/span 2}.hole .pr b{font-size:16px;white-space:nowrap}.hole .yd{grid-column:1/-1;margin-top:8px}.hole .tg{grid-column:1/-1;font-size:12px}.tees button{min-height:36px;padding:0 10px;font-size:14px}}
+</style>
 <section class="sheet" id="sheet" aria-live="polite">
  <div class="head">
-  <div class="handle"></div>
-  <div class="hrow"><h2 id="htitle">차로 15분 안에 갈 수 있는 곳</h2><button class="back" id="back">다시 고르기</button></div>
-  <div class="bar" id="bar" role="group" aria-label="분류">
+  <div class="handle" id="handle" role="button" tabindex="0" aria-label="아래로 내려서 메뉴로 돌아가기"></div>
+  <div class="hrow"><h2 id="htitle">차로 15분 안에 갈 수 있는 곳</h2><button class="back" id="back">메뉴로</button></div>
+  <div class="bar" id="tbar" role="group" aria-label="이동 시간">
+   <button data-t="10" aria-pressed="true">10분 이하</button>
+   <button data-t="30" aria-pressed="false">30분 이하</button>
+   <button data-t="60" aria-pressed="false">1시간 이하</button>
+   <button data-t="999" aria-pressed="false">카오야이</button>
+  </div>
+  <div class="bar" id="bar" role="group" aria-label="종류">
    <button data-f="all" aria-pressed="true">전체</button>
    <button data-f="food" aria-pressed="false">맛집</button>
    <button data-f="korean" aria-pressed="false">한식</button>
-   <button data-f="resort" aria-pressed="false">리조트 안</button>
+   
    <button data-f="market" aria-pressed="false">야시장</button>
    <button data-f="cafe" aria-pressed="false">카페</button>
    <button data-f="bar" aria-pressed="false">바</button>
-   <button data-f="see" aria-pressed="false">볼거리</button>
-   <button data-f="store" aria-pressed="false">편의점</button>
-   <button data-f="trip" aria-pressed="false">카오야이</button>
-   <button data-f="spa" aria-pressed="false">마사지</button>
+   <button data-f="water" aria-pressed="false">폭포·계곡</button>
+   <button data-f="view" aria-pressed="false">자연·전망</button>
+   <button data-f="temple" aria-pressed="false">사원</button>
+   <button data-f="fun" aria-pressed="false">체험</button>
+   
+   
+   
+   
    <label for="sort"><span class="sl">정렬</span> <select id="sort"><option value="min">가까운 순</option><option value="rate">평점 순</option></select></label>
   </div>
  </div>
  <div class="grid" id="grid"></div>
  <div class="cchips" id="cchips"></div>
  <div class="courses" id="courses"></div>
+ <div id="tk"><div id="tkbody"></div></div>
+ <div id="rh">
+  <div class="rtabs" role="group" aria-label="로얄힐스 소개">
+   <button data-r="golf" aria-pressed="true">골프장</button>
+   <button data-r="stay" aria-pressed="false">리조트</button>
+   <button data-r="fac" aria-pressed="false">부대시설</button>
+  </div>
+  <div id="rbody"></div>
+ </div>
+
  <p class="note">이동 시간은 리조트 기준 대략적인 자동차 이동 시간이에요. 평점·영업시간은 2026년 12월 4일 구글 지도 기준이고, 입장료는 방문자 리뷰에 나온 금액이라 바뀔 수 있어요. 출발 전에 구글 지도 버튼으로 한 번 더 확인해 주세요.</p>
 </section>
 
+<style>
+.hm{position:fixed;inset:0;z-index:20;background:rgba(12,38,36,.6);display:none;align-items:center;justify-content:center;padding:16px}
+.hm.open{display:flex}
+.hmb{background:#fff;border-radius:24px;width:min(460px,100%);max-height:calc(100% - 16px);overflow-y:auto;padding:18px 18px 16px;position:relative;box-shadow:0 14px 0 rgba(0,70,80,.25)}
+.hmh{display:flex;align-items:center;gap:12px;margin:0 50px 10px 0}
+.hmh .no{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;color:#fff;font-family:"DDIM Hand",sans-serif;font-size:26px;flex:none}
+.hmh h3{margin:0;font-family:"DDIM Hand",sans-serif;font-weight:400;font-size:26px}
+.hmh p{margin:0;font-size:14px;color:var(--soft)}
+.hmx{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:#fff;font-size:20px;cursor:pointer;color:var(--ink)}
+.hmi{display:flex;justify-content:center;background:linear-gradient(#eef8f6,#e4f4ea);border-radius:16px;padding:10px}
+.hmi img{height:min(50vh,440px);width:auto;display:block}
+.hmt{width:100%;border-collapse:collapse;margin:12px 0 4px;font-size:15px;text-align:center;table-layout:fixed}
+.hmt th{font-weight:400;font-size:12px;color:var(--soft);padding:2px 0;word-break:keep-all}
+.hmt td{padding:6px 0;border-top:1px solid var(--line)}
+.hmt i{display:inline-block;width:10px;height:10px;border-radius:50%;border:1.5px solid #0c2624;margin-right:4px;vertical-align:middle}
+.hmt td.on{font-weight:700;color:var(--deep);background:var(--card)}
+.hmn{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.hmn button{min-height:48px;border-radius:14px;border:2px solid var(--line);background:var(--card);font:inherit;font-family:"DDIM Hand",sans-serif;font-size:19px;cursor:pointer;color:var(--ink)}
+.hmn button:disabled{opacity:.35;cursor:default}
+.hmx:focus-visible,.hmn button:focus-visible{outline:3px solid var(--orchid);outline-offset:2px}
+.hmcap{margin:12px 0 0;font-size:13px;color:var(--soft);text-align:center}.hmt{margin-top:4px!important}
+.hmnote{font-size:12px;color:var(--soft);margin:8px 0 0;text-align:center}
+</style>
+<style>
+#tk{display:none;max-width:900px;margin:6px auto 0}
+body.talk #tk{display:block}
+body.talk .grid,body.talk #tbar,body.talk #bar,body.talk .note,body.talk .courses,body.talk .cchips,body.talk #rh{display:none!important}
+.tkg{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px;margin:2px 0 12px}
+.tkg button,.tkc button{font:inherit;font-size:15px;min-height:42px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.tkg button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.tkc{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin:0 0 12px;scrollbar-width:none}
+.tkc::-webkit-scrollbar{display:none}
+.tkc button{flex:none;font-family:"DDIM Hand","Noto Sans KR",sans-serif;font-size:18px;display:inline-flex;gap:6px;align-items:center}
+.tkc button[aria-pressed=true]{background:var(--mango);border-color:var(--mango)}
+.tkg button:focus-visible,.tkc button:focus-visible,.tki:focus-visible,.tvs:focus-visible{outline:3px solid var(--orchid);outline-offset:2px}
+.tkn{background:color-mix(in srgb,var(--orchid) 12%,#fff);border-radius:12px;padding:10px 14px;margin:0 0 12px;font-size:16px}
+.tkl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:10px}
+.tki{font:inherit;text-align:left;cursor:pointer;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:grid;gap:4px;position:relative}
+.tki b{font-family:"DDIM Hand","Noto Sans KR",sans-serif;font-weight:400;font-size:21px}
+.tki .th{font-family:system-ui,"Noto Sans Thai",sans-serif;font-size:19px;color:var(--deep)}
+.tki .rd{font-size:16px;background:color-mix(in srgb,var(--mango) 35%,#fff);border-radius:8px;padding:2px 8px;justify-self:start}
+.tki em{font-style:normal;font-size:13px;color:var(--soft);justify-self:end;margin-top:2px}
+.tknum{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.tkn1{font:inherit;cursor:pointer;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 6px;display:grid;gap:2px;justify-items:center;text-align:center}
+.tkn1 b{font-family:"DDIM Hand",sans-serif;font-weight:400;font-size:26px;line-height:1;color:var(--jade)}
+.tkn1 .th{font-family:system-ui,"Noto Sans Thai",sans-serif;font-size:15px}
+.tkn1 .rd{font-size:14px;background:color-mix(in srgb,var(--mango) 35%,#fff);border-radius:6px;padding:0 6px}
+.tkn1:focus-visible{outline:3px solid var(--orchid);outline-offset:2px}
+.tv{position:fixed;inset:0;z-index:20;background:rgba(12,38,36,.6);display:none;align-items:center;justify-content:center;padding:16px}
+.tv.open{display:flex}
+.tvb{background:#fff;border-radius:24px;width:min(520px,100%);max-height:calc(100% - 16px);overflow-y:auto;padding:22px 20px 16px;position:relative;text-align:center;box-shadow:0 14px 0 rgba(0,70,80,.25)}
+.tvk{margin:6px 48px 10px;font-family:"DDIM Hand","Noto Sans KR",sans-serif;font-size:22px;color:var(--soft)}
+.tvt{margin:0;font-family:system-ui,"Noto Sans Thai",sans-serif;font-size:clamp(34px,9vw,52px);line-height:1.35;color:#0c2624;word-break:break-word}
+.tvr{margin:12px auto 14px;display:inline-block;font-size:20px;background:color-mix(in srgb,var(--mango) 40%,#fff);border-radius:10px;padding:4px 14px}
+.tvs{display:block;margin:0 auto;min-height:46px;padding:0 20px;border-radius:999px;border:2px solid var(--deep);background:#fff;color:var(--deep);font:inherit;font-size:16px;cursor:pointer}
+.tvm{min-height:1em;font-size:13px;color:var(--orchid);margin:8px 0 0}
+</style>
+<style>
+@media(max-width:370px){
+#tbar button{font-size:15px;padding:0 2px;line-height:1.2}
+.hole .lay{display:none}
+.hmh h3{font-size:22px}.hmh .no{width:44px;height:44px;font-size:22px}
+.hmt th{font-size:11px}.hmt{font-size:14px}
+.box h1{font-size:23px}
+.menu b{font-size:16px}.menu button:nth-child(n+3) b{font-size:14px}
+}
+</style>
+<div class="tv" id="tv" role="dialog" aria-modal="true" aria-label="크게 보기"><div class="tvb" id="tvb"></div></div>
+<div class="hm" id="hm" role="dialog" aria-modal="true" aria-labelledby="hmtitle"><div class="hmb" id="hmb"></div></div>
+
 <script>
 {
-const C={korean:{n:"한식",c:"#ffc7c7"},bar:{n:"바",c:"#ffd0a0"},store:{n:"편의점",c:"#c8f0a8"},market:{n:"야시장",c:"#ffb0c8"},resort:{n:"리조트 안",c:"#b9e8ff"},spa:{n:"마사지",c:"#d9c8ff"},food:{n:"맛집",c:"#ffc233"},cafe:{n:"카페",c:"#ffd6e2"},see:{n:"볼거리",c:"#9fe6d8"},trip:{n:"카오야이",c:"#ffb38a"}};
+const C={water:{n:"폭포·계곡",c:"#9fe6d8"},view:{n:"자연·전망",c:"#ffb38a"},temple:{n:"사원",c:"#ffe08a"},fun:{n:"체험",c:"#c8f0a8"},korean:{n:"한식",c:"#ffc7c7"},bar:{n:"바",c:"#ffd0a0"},store:{n:"편의점",c:"#c8f0a8"},market:{n:"야시장",c:"#ffb0c8"},resort:{n:"리조트 안",c:"#b9e8ff"},spa:{n:"마사지",c:"#d9c8ff"},food:{n:"맛집",c:"#ffc233"},cafe:{n:"카페",c:"#ffd6e2"},see:{n:"볼거리",c:"#9fe6d8"},trip:{n:"카오야이",c:"#ffb38a"}};
 const P=[
 {cat:"korean",ko:"크루아 반 크루",lo:"ครัวบ้านครู ปิ้งย่างเกาหลี · 시내",min:25,km:"15km",r:4.9,rc:"17",h:"매일 17:00–23:00",pr:"저렴한 편(리뷰 기준)",d:"나콘나욕에 하나뿐인 한식당이라는 리뷰가 많은 작은 가게. 정통 한국 음식을 팔고 분위기가 아늑해요.",rv:"깔끔하고 정말 맛있어서 계속 찾게 된다, 사장님이 친절하다는 후기가 많아요.",t:"가게가 작아서 단체라면 미리 전화해 보세요: 099-625-2639",pid:"ChIJbZBN47uvHTER5NwcbCdCdR8",q:"ครัวบ้านครู ปิ้งย่างเกาหลี"},
 {cat:"korean",ko:"엄마랏 느어양 까올리",lo:"อมรรัตน์ เนื้อย่าง เกาหลี · 한국식 고기구이",min:5,km:"2.7km",r:4.7,rc:"22",h:"영업시간 정보 없음 · 전화 확인",pr:"2인 큰 세트 380바트(리뷰 기준)",d:"태국식으로 바꾼 한국식 고기구이 집. 세트 양이 아주 많고 빙수 디저트는 무료예요.",rv:"큰 세트 2개를 4명이 먹고 배가 터질 뻔했다, 소스가 맛있다는 후기가 있어요.",t:"정통 한식보다는 태국 현지식 불판구이에 가까워요. 큰길가라 주차하기 편해요.",pid:"ChIJLeesbwC1HTERD6HxgiO9oqg",q:"อมรรัตน์ เนื้อย่าง เกาหลี นครนายก"},
@@ -372,19 +540,28 @@ const P=[
 {cat:"cafe",ko:"반아깟디 커피 & 갤러리",lo:"Baan Akat Dee Coffee & Gallery",min:25,km:"13km",r:4.8,rc:"255",h:"09:30–16:00 무렵 (화 휴무)",d:"은퇴한 부부가 운영하는 북카페. 큰 나무 그늘 아래에서 커피와 홈메이드 파이를 즐겨요.",t:"코코넛 파이와 미니 크루아상이 인기예요.",pid:"ChIJRV4jnsGxHTERwuBYQ_e7Hqs",q:"บ้านอากาศดี คอฟฟี่ แอนด์ แกลลอรี่ เฮ้าส์"},
 {cat:"cafe",ko:"28 Days Later 커피 로스터",lo:"28 Days Later - Coffee Roaster",min:25,km:"14km",r:4.8,rc:"253",h:"07:00–16:00",d:"나콘나욕 시내의 스페셜티 카페. 직접 로스팅해서 원두 종류가 많아요.",t:"원두를 봉지로 살 수 있어 선물용으로 좋아요. 크로플도 추천.",pid:"ChIJEUXJPuqvHTERqUPW-vPphuU",q:"28 Days Later Coffee Roaster Nakhon Nayok"},
 {cat:"cafe",ko:"오지 커피 스페이스",lo:"Ogee Coffee Space",min:35,km:"20km",r:4.8,rc:"385",h:"금–일 07:00–18:00",d:"물가에 여러 동의 건물이 있는 대형 카페. 회의실도 있어서 단체 모임에도 좋아요.",t:"금·토·일에만 열어요.",warn:1,pid:"ChIJ85moysqlHTER_n_o8ggipT4",q:"Ogee Coffee Space Nakhon Nayok"},
-{cat:"see",ko:"사리카 폭포",lo:"Sarika Waterfall · น้ำตกสาริกา",min:5,km:"2.5km",r:4.3,rc:"5,044",h:"매일 08:00–17:00",d:"여러 단으로 떨어지는 나콘나욕 대표 폭포. 물웅덩이에서 발을 담그고 쉬기 좋아요.",t:"외국인 입장료는 약 200바트(리뷰 기준). 수영복 챙기세요.",pid:"ChIJmQyvigO0HTERYnKVzzi1btM",q:"Sarika Waterfall"},
-{cat:"see",ko:"반따야이 폭포",lo:"Baan Tayai Waterfall",min:5,km:"2km",r:4.3,rc:"444",h:"매일 08:30–18:00",d:"사유지 안 숲속 계곡. 물이 깨끗하고 허리 깊이라 안전하게 놀 수 있어요.",t:"입장료 약 30바트(리뷰 기준). 평일엔 한적해요.",pid:"ChIJS9djEea1HTERPc2pVN1d8X4",q:"Baan Tayai Waterfall Nakhon Nayok"},
-{cat:"see",ko:"왕따끄라이 폭포",lo:"Wang Ta Krai Waterfall",min:10,km:"4km",r:4.4,rc:"4,081",h:"매일 08:00–17:00",d:"거대한 고목 사이로 흐르는 계곡. 근처 폭포 중 물이 가장 많은 편이에요.",t:"차량당 약 150바트, 튜브 대여 40바트(리뷰 기준). 건기엔 물이 적을 수 있어요.",pid:"ChIJK3YnnPu0HTER6XpJI0RZPYc",q:"Wang Ta Krai Waterfall"},
-{cat:"see",ko:"쿤단 쁘라칸촌 댐",lo:"Khun Dan Prakarn Chon Dam",min:15,km:"6km",r:4.6,rc:"18,476",h:"매일 06:00–18:00",d:"산에 둘러싸인 거대한 댐. 리뷰 1만 8천 개가 넘는 나콘나욕 최고 명소예요.",t:"롱테일 보트 투어(약 200바트)로 폭포 3곳을 돌 수 있어요. 사진은 아침 7:30–8:30이 좋아요.",ic:"dam",pid:"ChIJx996vL-0HTERRylsz_bchsU",q:"Khun Dan Prakarn Chon Dam"},
-{cat:"see",ko:"낭롱 폭포",lo:"Nang Rong Waterfall",min:15,km:"5km",r:4.3,rc:"1,705",h:"매일 08:00–16:00",d:"입장료·주차비가 무료인 조용한 폭포. 건기엔 1단에서 수영할 수 있어요.",t:"상점이 많이 닫았고 관리가 덜 됐다는 후기도 있어요. 가볍게 들러 보세요.",pid:"ChIJQ2kxDei0HTERC3xGu-xe99Q",q:"Nang Rong Waterfall Nakhon Nayok"},
-{cat:"trip",ko:"카오야이 국립공원",lo:"Khao Yai National Park",min:60,km:"남쪽 입구",r:4.5,rc:"17,427",h:"매일 06:00–18:00",d:"태국 최초의 국립공원이자 유네스코 세계유산. 사슴, 원숭이, 운 좋으면 야생 코끼리도 만나요.",t:"입장료는 현금만 받아요. 헤우나록 폭포는 2026년 10~11월 다리 파손으로 길이 막혔다는 후기가 있어 확인이 필요해요.",warn:1,ic:"park",pid:"ChIJ10MhX0kqHDER_CvyxA9QSwE",q:"Khao Yai National Park"},
-{cat:"trip",ko:"PB 밸리 카오야이 와이너리",lo:"PB Valley Khaoyai Winery",min:90,km:"팍청",r:4.2,rc:"2,805",h:"매일 09:00–20:00",d:"산을 배경으로 포도밭이 펼쳐진 태국 와이너리. 셔틀로 포도밭을 도는 투어가 있어요.",t:"투어+시음 3잔 약 380바트(리뷰 기준). 투어 시간이 정해져 있어 예약 추천. 화덕 피자 맛집.",ic:"wine",pid:"ChIJf7cgJxzOHTERR743AC-_tM4",q:"PB Valley Khaoyai Winery"},
-{cat:"trip",ko:"프리모 피아자",lo:"Primo Piazza Khaoyai",min:90,km:"팍청",r:4.1,rc:"5,518",h:"매일 09:00–18:00",d:"이탈리아 토스카나 마을을 옮겨 놓은 듯한 테마 공간. 알파카·양 먹이 주기 체험이 있어요.",t:"입장료 약 200바트(리뷰 기준). 한 시간이면 충분해서 다른 곳과 묶어 가세요.",ic:"village",pid:"ChIJaw48ZDbNHTERjEjsqEdMDt8",q:"Primo Piazza Khaoyai"},
+{cat:"water",ko:"사리카 폭포",lo:"Sarika Waterfall · น้ำตกสาริกา",min:5,km:"2.5km",r:4.3,rc:"5,044",h:"매일 08:00–17:00",d:"여러 단으로 떨어지는 나콘나욕 대표 폭포. 물웅덩이에서 발을 담그고 쉬기 좋아요.",t:"외국인 입장료는 약 200바트(리뷰 기준). 수영복 챙기세요.",pid:"ChIJmQyvigO0HTERYnKVzzi1btM",q:"Sarika Waterfall"},
+{cat:"water",ko:"반따야이 폭포",lo:"Baan Tayai Waterfall",min:5,km:"2km",r:4.3,rc:"444",h:"매일 08:30–18:00",d:"사유지 안 숲속 계곡. 물이 깨끗하고 허리 깊이라 안전하게 놀 수 있어요.",t:"입장료 약 30바트(리뷰 기준). 평일엔 한적해요.",pid:"ChIJS9djEea1HTERPc2pVN1d8X4",q:"Baan Tayai Waterfall Nakhon Nayok"},
+{cat:"water",ko:"왕따끄라이 폭포",lo:"Wang Ta Krai Waterfall",min:10,km:"4km",r:4.4,rc:"4,081",h:"매일 08:00–17:00",d:"거대한 고목 사이로 흐르는 계곡. 근처 폭포 중 물이 가장 많은 편이에요.",t:"차량당 약 150바트, 튜브 대여 40바트(리뷰 기준). 건기엔 물이 적을 수 있어요.",pid:"ChIJK3YnnPu0HTER6XpJI0RZPYc",q:"Wang Ta Krai Waterfall"},
+{cat:"view",ko:"쿤단 쁘라칸촌 댐",lo:"Khun Dan Prakarn Chon Dam",min:15,km:"6km",r:4.6,rc:"18,476",h:"매일 06:00–18:00",d:"산에 둘러싸인 거대한 댐. 리뷰 1만 8천 개가 넘는 나콘나욕 최고 명소예요.",t:"롱테일 보트 투어(약 200바트)로 폭포 3곳을 돌 수 있어요. 사진은 아침 7:30–8:30이 좋아요.",ic:"dam",pid:"ChIJx996vL-0HTERRylsz_bchsU",q:"Khun Dan Prakarn Chon Dam"},
+{cat:"water",ko:"낭롱 폭포",lo:"Nang Rong Waterfall",min:15,km:"5km",r:4.3,rc:"1,705",h:"매일 08:00–16:00",d:"입장료·주차비가 무료인 조용한 폭포. 건기엔 1단에서 수영할 수 있어요.",t:"상점이 많이 닫았고 관리가 덜 됐다는 후기도 있어요. 가볍게 들러 보세요.",pid:"ChIJQ2kxDei0HTERC3xGu-xe99Q",q:"Nang Rong Waterfall Nakhon Nayok"},
+{cat:"view",ko:"카오야이 국립공원",lo:"Khao Yai National Park",min:60,km:"남쪽 입구",r:4.5,rc:"17,427",h:"매일 06:00–18:00",d:"태국 최초의 국립공원이자 유네스코 세계유산. 사슴, 원숭이, 운 좋으면 야생 코끼리도 만나요.",t:"입장료는 현금만 받아요. 헤우나록 폭포는 2026년 10~11월 다리 파손으로 길이 막혔다는 후기가 있어 확인이 필요해요.",warn:1,ic:"park",pid:"ChIJ10MhX0kqHDER_CvyxA9QSwE",q:"Khao Yai National Park"},
+{cat:"fun",ko:"PB 밸리 카오야이 와이너리",lo:"PB Valley Khaoyai Winery",min:90,km:"팍청",r:4.2,rc:"2,805",h:"매일 09:00–20:00",d:"산을 배경으로 포도밭이 펼쳐진 태국 와이너리. 셔틀로 포도밭을 도는 투어가 있어요.",t:"투어+시음 3잔 약 380바트(리뷰 기준). 투어 시간이 정해져 있어 예약 추천. 화덕 피자 맛집.",ic:"wine",pid:"ChIJf7cgJxzOHTERR743AC-_tM4",q:"PB Valley Khaoyai Winery"},
+{cat:"fun",ko:"프리모 피아자",lo:"Primo Piazza Khaoyai",min:90,km:"팍청",r:4.1,rc:"5,518",h:"매일 09:00–18:00",d:"이탈리아 토스카나 마을을 옮겨 놓은 듯한 테마 공간. 알파카·양 먹이 주기 체험이 있어요.",t:"입장료 약 200바트(리뷰 기준). 한 시간이면 충분해서 다른 곳과 묶어 가세요.",ic:"village",pid:"ChIJaw48ZDbNHTERjEjsqEdMDt8",q:"Primo Piazza Khaoyai"},
 {cat:"cafe",ko:"라고 디 카오야이",lo:"Lago di Khao Yai",min:90,km:"팍청",r:4.8,rc:"1,193",h:"매일 09:00–17:00",d:"언덕 위 정원 카페. 주차장에서 카페 트럭을 타고 올라가는 길부터 재미있어요.",t:"카페만 이용하면 무료, 정원은 유료예요. 라떼 평이 아주 좋아요.",ic:"cafe",pid:"ChIJCaEtT6HNHTERKIHKZtNccMU",q:"Lago di Khao Yai"},
-{cat:"trip",ko:"홋카이도 플라워 파크",lo:"Hokkaido Flower Park Khaoyai",min:100,km:"팍청",r:4.5,rc:"4,749",h:"매일 07:30–18:00",d:"계절 꽃밭과 일본풍 건물이 있는 대형 정원. 산 전망 포토존이 많아요.",t:"입장료 약 150바트, 음료 할인권 포함(리뷰 기준). 평일 방문 추천.",ic:"flower",pid:"ChIJO781u94zHDERqvVRv2XJLV8",q:"Hokkaido Flower Park Khaoyai"},
-{cat:"food",ko:"초콜릿 팩토리 카오야이",lo:"The Chocolate Factory Khao Yai",min:100,km:"팍청",r:4.4,rc:"8,853",h:"매일 10:30–21:30",d:"자체 초콜릿 디저트와 이탈리안·태국 요리를 함께 하는 레스토랑. 카오야이 저녁 코스로 좋아요.",t:"늦게까지 열어서 당일치기 마지막 코스로 추천해요.",ic:"food",pid:"ChIJqcNUoY8rHDER2qUMylBf8SM",q:"The Chocolate Factory Khao Yai"}
+{cat:"view",ko:"홋카이도 플라워 파크",lo:"Hokkaido Flower Park Khaoyai",min:100,km:"팍청",r:4.5,rc:"4,749",h:"매일 07:30–18:00",d:"계절 꽃밭과 일본풍 건물이 있는 대형 정원. 산 전망 포토존이 많아요.",t:"입장료 약 150바트, 음료 할인권 포함(리뷰 기준). 평일 방문 추천.",ic:"flower",pid:"ChIJO781u94zHDERqvVRv2XJLV8",q:"Hokkaido Flower Park Khaoyai"},
+{cat:"food",ko:"초콜릿 팩토리 카오야이",lo:"The Chocolate Factory Khao Yai",min:100,km:"팍청",r:4.4,rc:"8,853",h:"매일 10:30–21:30",d:"자체 초콜릿 디저트와 이탈리안·태국 요리를 함께 하는 레스토랑. 카오야이 저녁 코스로 좋아요.",t:"늦게까지 열어서 당일치기 마지막 코스로 추천해요.",ic:"food",pid:"ChIJqcNUoY8rHDER2qUMylBf8SM",q:"The Chocolate Factory Khao Yai"},
+{cat:"temple",ko:"마카부차 불교 공원",lo:"Phuttha Utthayan Makha Bucha · 사리카",min:5,km:"2km",r:4.4,rc:"759",h:"매일 08:00–17:00",pr:"정보 없음 · 현장 확인",d:"큰 불상 둘레에 제자상 1,250개가 늘어선 넓은 불교 공원. 뒤로 산이 보여 사진이 잘 나와요.",rv:"조용하고 생각보다 훨씬 넓고 아름다워서 놀랐다, 사리카 폭포 가는 길에 들르기 좋다는 후기가 많아요.",t:"사람이 적은 이른 아침에 가면 가장 좋아요.",pid:"ChIJhdKG4Qu0HTERzilVjtDKQKs",q:"Phuttha Utthayan Makha Bucha Anusorn Nakhon Nayok"},
+{cat:"temple",ko:"왓 탐 사리카",lo:"Wat Tham Sarika · 숲속 동굴 사원",min:10,km:"3.5km",r:4.6,rc:"1,047",h:"매일 06:00–17:00",pr:"정보 없음 · 현장 확인",d:"큰 바위와 나무 사이에 불상을 모신 숲속 사원. 계단을 오르면 산 풍경이 펼쳐져요.",rv:"조용하고 평화로워서 기도하기 좋고, 오르는 길 풍경이 아름답다는 후기가 있어요.",t:"계단이 많고 이끼가 끼어 미끄러워요. 편한 신발을 신고 더운 한낮은 피하세요.",warn:1,pid:"ChIJzcGZh-2zHTERz8_k8IZMpZE",q:"Wat Tham Sarika"},
+{cat:"fun",ko:"쿤단 어드벤처",lo:"ขุนด่าน แอดเวนเจอร์ · ATV · 래프팅",min:10,km:"3km",r:4.8,rc:"149",h:"매일 08:00–17:00",pr:"1인 400바트에 활동 2가지(리뷰 기준)",d:"ATV와 래프팅을 함께 즐길 수 있는 체험장. 운전이 쉬워서 처음 타는 사람도 괜찮아요.",rv:"ATV와 래프팅 둘 다 정말 재밌었고, 진흙이 튀지만 직원들이 잘 챙겨 준다는 후기가 있어요.",t:"옷이 젖고 더러워지니 갈아입을 옷을 챙기세요.",pid:"ChIJ5S7TLwC1HTER5GnB5jhIP4Q",q:"ขุนด่าน แอดเวนเจอร์ นครนายก"},
+{cat:"fun",ko:"룽사이 래프팅",lo:"ลุงใส ล่องแก่ง · 래프팅 · ATV",min:10,km:"4km",r:4.7,rc:"422",h:"월–금 09:00–17:30 · 토·일 08:30–17:30",pr:"정보 없음 · 현장 확인",d:"쿤단 댐 아래 강에서 타는 래프팅. 물살이 완만해서 가족끼리 타기 좋아요.",rv:"시원한 강물에서 가볍게 래프팅하며 주말을 보내기 딱 좋았다는 후기가 있어요.",t:"댐에서 물을 흘려보내는 날에는 물살이 세져서 더 재밌어요. 전화로 미리 물어보세요: 082-469-8001",pid:"ChIJW5nuFsO1HTERaLiJO-OYmTQ",q:"ลุงใส ล่องแก่ง นครนายก"},
+{cat:"temple",ko:"왓 프람마니",lo:"Wat Phrammani · 루앙포 빡댕",min:20,km:"10km",r:4.4,rc:"5,162",h:"영업시간 정보 없음 · 낮 시간 방문",pr:"참배 20~30바트(리뷰 기준)",d:"성공을 비는 사원으로 알려진 곳. 사원 안에 과일·간식·약초를 파는 시장이 함께 있어요.",rv:"코끼리 상 아래를 지나가 보고, 천을 감은 나무를 만져 보라는 후기가 있어요.",t:"주말엔 붐벼요. 더워지기 전 오전 방문을 추천해요.",pid:"ChIJp5_puo6xHTEROSXucJqmq04",q:"Wat Phrammani Nakhon Nayok"},
+{cat:"temple",ko:"왓 야이 탁키나람",lo:"Wat Yai Thakkhinaram · 나콘나욕 강가",min:25,km:"13km",r:4.6,rc:"116",h:"24시간",pr:"입장료 없음 · 기부함 있음(리뷰 기준)",d:"1780년에 지어진 강가의 오래된 사원. 라오스 양식의 옛 법당이 문화재로 등록돼 있어요.",rv:"작지만 아주 평화롭고 스님들이 친절하다는 후기가 있어요.",t:"찾아가기가 조금 어려워요. 구글 지도 길찾기를 이용하세요.",pid:"ChIJBT2ZLdmxHTERs9L_uofsb04",q:"Wat Yai Thakkhinaram Nakhon Nayok"},
+{cat:"temple",ko:"왓 마니웡",lo:"Wat Maneewong · 나가 동굴 사원",min:35,km:"22km",r:4.6,rc:"5,301",h:"월–금 07:00–17:00 · 토·일 07:00–17:30",pr:"정보 없음 · 현장 확인",d:"수많은 나가(뱀 신) 조각과 조명으로 꾸민 동굴 법당이 유명한 사원. 흔한 태국 사원과는 분위기가 전혀 달라요.",rv:"동굴 안이 신화 속 물속 궁전 같고, 금빛 법당 조각이 정교하다는 후기가 많아요.",t:"주말엔 붐비니 오전 일찍 가세요. 사원 밖에 시장도 있어요.",pid:"ChIJJZ1I_gyvHTERaw8UDrFHvvs",q:"Wat Maneewong Nakhon Nayok"},
+{cat:"view",ko:"파 디아오 다이 절벽",lo:"Pha Diao Dai Cliff · 카오야이 국립공원 안",min:90,km:"카오야이",r:4.8,rc:"798",h:"매일 06:00–17:00",pr:"국립공원 입장료 별도(외국인 400바트, 리뷰 기준)",d:"카오야이 정상 가는 길의 전망 절벽. 나무 데크 산책로를 10분쯤 걸으면 탁 트인 숲 풍경이 나와요.",rv:"산책로가 잘 정비돼 누구나 걷기 좋고, 절벽 전망이 정말 멋지다는 후기가 많아요.",t:"서늘하고 안개가 끼니 얇은 겉옷을 챙기세요. 주차 공간이 10~20대로 좁아요.",pid:"ChIJYbKHFOhLHDER1md2kFeAP2Q",q:"Pha Diao Dai Cliff"},
+{cat:"view",ko:"카오야이 30km 전망대",lo:"Khao Yai's 30th km Viewpoint",min:100,km:"카오야이",r:4.7,rc:"2,075",h:"국립공원 운영 시간에 맞춰 방문",pr:"국립공원 입장료 별도",d:"초록 산이 겹겹이 보이는 카오야이 국립공원 안 전망대. 화장실과 커피숍이 있어 잠깐 쉬어 가기 좋아요.",rv:"운이 좋으면 코뿔새를 볼 수 있다는 후기가 있어요.",t:"5~15분이면 충분해요. 국립공원 드라이브 중에 들르세요.",pid:"ChIJp79vCt41HDERKH7NInNarq4",q:"Khao Yai 30th km Viewpoint"}
 ];
-const CO=["food","korean","resort","market","cafe","bar","see","store","trip","spa"];
+const CO=["food","korean","resort","market","cafe","bar","see","store","trip","spa","water","view","temple","fun"];
 const IC={
 food:'<ellipse cx="24" cy="32" rx="21" ry="10" fill="#ffffff"/><ellipse cx="24" cy="31" rx="17" ry="7.5" fill="#eef3f2"/><path d="M8 30c0-8 6-13 12-13s9 5 9 11c-6 4-15 5-21 2z" fill="#fffdf6"/><path d="M11 27c2-2 4-1 5 0M15 23c2-1 4 0 5 1M19 27c2-1 3 0 4 1" stroke="#e8e2d2" stroke-width="1.3" fill="none" stroke-linecap="round"/><g fill="#a0522d"><rect x="25" y="25" width="5" height="4" rx="1.5" transform="rotate(-15 27 27)"/><rect x="30" y="22" width="5" height="4" rx="1.5" transform="rotate(20 32 24)"/><rect x="34" y="27" width="5" height="4" rx="1.5" transform="rotate(-10 36 29)"/><rect x="28" y="29" width="5" height="4" rx="1.5" transform="rotate(25 30 31)"/><rect x="37" y="22" width="4" height="3.5" rx="1.5"/></g><g fill="#2fa85a"><ellipse cx="33" cy="20" rx="3" ry="1.6" transform="rotate(-30 33 20)"/><ellipse cx="27" cy="23" rx="2.6" ry="1.4" transform="rotate(30 27 23)"/><ellipse cx="40" cy="28" rx="2.6" ry="1.4" transform="rotate(-50 40 28)"/></g><g fill="#e2457a"><rect x="32" y="27" width="3" height="1.6" rx=".8"/><rect x="24" y="30" width="3" height="1.6" rx=".8" transform="rotate(30 25 31)"/></g><path d="M14 14c-5 1-7 6-4 9 2 3 8 3 11 1 3-3 2-8-1-10-2-1-4-1-6 0z" fill="#ffffff"/><circle cx="15.5" cy="18.5" r="3.6" fill="#ffc233"/><circle cx="14.5" cy="17.5" r="1.1" fill="#fff8d6"/>',
 cafe:'<ellipse cx="22" cy="40" rx="16" ry="3" fill="#7a5230" opacity=".35"/><path d="M8 18h28v10c0 8-6 12-14 12S8 36 8 28z" fill="#fff"/><path d="M36 21c6 0 6 9 0 9" stroke="#fff" stroke-width="3.5" fill="none"/><ellipse cx="22" cy="18" rx="14" ry="3.5" fill="#8a5a2b"/><path d="M19 17c0-2 3-2 3 0 0-2 3-2 3 0 0 2-3 3-3 3s-3-1-3-3z" fill="#fff6e4"/><path d="M16 12c-2-3 2-4 0-7M24 12c-2-3 2-4 0-7" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>',
@@ -403,21 +580,21 @@ flower:'<path d="M24 26v18" stroke="#2fa85a" stroke-width="3"/><path d="M24 36c-
 bar:'<path d="M10 8h28L24 26z" fill="#fff"/><path d="M14 12h20l-10 11z" fill="#ff7a5c"/><path d="M24 26v14M16 42h16" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="33" cy="10" r="5" fill="#ffd95a"/><path d="M33 10L28 13" stroke="#2fa85a" stroke-width="2"/><path d="M30 6l8-4" stroke="#e2457a" stroke-width="2" stroke-linecap="round"/>',
 korean:'<ellipse cx="24" cy="40" rx="16" ry="3" fill="#0c2624" opacity=".2"/><path d="M6 22h36c0 10-8 18-18 18S6 32 6 22z" fill="#3a3a3a"/><path d="M6 22h36" stroke="#555" stroke-width="2"/><ellipse cx="24" cy="22" rx="17" ry="5" fill="#fffdf6"/><path d="M10 21l6-3 4 3z" fill="#2fa85a"/><path d="M30 19l6 1-3 3z" fill="#ff7a5c"/><path d="M14 24l5-1 1 3z" fill="#a0522d"/><path d="M28 24l6 0-2 2z" fill="#ffc233"/><ellipse cx="24" cy="20" rx="5" ry="3.5" fill="#fff"/><circle cx="24" cy="20" r="2.2" fill="#ffc233"/><path d="M34 6l-6 14M38 7l-7 13" stroke="#c0c0c0" stroke-width="2" stroke-linecap="round"/>',
 village:'<rect x="8" y="20" width="16" height="22" fill="#ffb38a"/><path d="M6 20l10-10 10 10z" fill="#e2457a"/><rect x="26" y="14" width="14" height="28" fill="#ffd6a8"/><path d="M24 14l9-8 9 8z" fill="#d9573c"/><rect x="13" y="30" width="6" height="12" fill="#7a5230"/><rect x="30" y="20" width="6" height="6" fill="#c9f3f6"/>'};
-IC.spa_=IC.spa;
+IC.spa_=IC.spa;IC.water=IC.see;IC.view=IC.trip;IC.temple='<path d="M4 42h40v4H4z" fill="#c9a24a"/><rect x="10" y="26" width="28" height="16" fill="#fff6e4"/><g fill="#c9a24a"><rect x="14" y="30" width="4" height="12"/><rect x="22" y="30" width="4" height="12"/><rect x="30" y="30" width="4" height="12"/></g><path d="M6 27L24 14l18 13z" fill="#d9573c"/><path d="M12 19L24 8l12 11-4 1-8-7-8 7z" fill="#e2457a"/><path d="M24 8V2" stroke="#ffc233" stroke-width="2.5" stroke-linecap="round"/>';IC.fun='<path d="M2 36c6-3 10 3 16 0s10 3 16 0 8 2 12 0v8H2z" fill="#4cc3e0"/><path d="M8 30h32c0 5-4 7-8 7H16c-4 0-8-2-8-7z" fill="#ff7a5c"/><circle cx="18" cy="22" r="4" fill="#ffd95a"/><circle cx="30" cy="22" r="4" fill="#ffd95a"/><path d="M14 30v-4h8v4M26 30v-4h8v4" fill="#2fa85a"/><path d="M38 10L28 34" stroke="#7a5230" stroke-width="2.5" stroke-linecap="round"/>';IC.talk='<path d="M6 8h26a4 4 0 0 1 4 4v12a4 4 0 0 1-4 4H18l-7 6v-6H6a4 4 0 0 1-4-4V12a4 4 0 0 1 4-4z" fill="#fff" stroke="#0c2624" stroke-width="1.5"/><g fill="#e2457a"><circle cx="12" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><circle cx="26" cy="18" r="2.2"/></g><path d="M38 18h4a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-2v6l-7-6h-9a4 4 0 0 1-4-4v-2h12a6 6 0 0 0 6-6z" fill="#00897b"/>';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const tm=m=>m===0?"도보":m>=60?`${Math.floor(m/60)}시간${m%60?" "+m%60+"분":""}`:`${m}분`;
 const url=p=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.q)}&query_place_id=${p.pid}`;
 const LAB={1:"리조트 안",10:"5분",20:"15분",35:"30분",999:"1시간 넘게"};
 const $=id=>document.getElementById(id);
-let lim=null,f="all";
-const B={1:[0,0],10:[1,10],20:[11,20],35:[21,59],999:[60,9999]};const pool=()=>lim?P.filter(p=>p.min>=B[lim][0]&&p.min<=B[lim][1]):[];const TT={1:"<em>리조트 안</em>에 있는 곳",10:"차로 <em>5분</em> 거리에 있는 곳",20:"차로 <em>15분</em> 정도 가면 있는 곳",35:"차로 <em>30분</em> 정도 가면 있는 곳",999:"차로 <em>1시간 넘게</em> 가면 있는 카오야이 쪽"};
-const tb=[...document.querySelectorAll(".times button")];
-const setT=v=>{lim=v;tb.forEach(b=>b.setAttribute("aria-pressed",+b.dataset.t===v));$("cnt").innerHTML=v?`추천 장소 <b>${pool().length}곳</b>이 기다리고 있어요`:""};
-tb.forEach(b=>b.addEventListener("click",()=>{setT(+b.dataset.t);if(b.dataset.t==="1")setTimeout(go,250)}));
+let lim=10,f="all",mode="eat";const EAT=["food","korean","cafe","bar","market"],SEE=["water","view","temple","fun"];const SET=()=>mode==="eat"?EAT:mode==="spa"?["spa"]:SEE;const NM={eat:"먹거리",see:"관광지",spa:"마사지"};
+const B={10:[1,10],30:[11,30],60:[31,60],999:[61,9999]};const pool=()=>mode==="spa"?P.filter(p=>p.cat==="spa"&&p.min<=20):P.filter(p=>SET().includes(p.cat)&&p.min>=B[lim][0]&&p.min<=B[lim][1]);const TT={10:"차로 <em>10분</em> 이하",30:"차로 <em>30분</em> 이하",60:"차로 <em>1시간</em> 이하",999:"<em>카오야이</em> 쪽"};
+const tb=[...document.querySelectorAll("#tbar button")];
+const setT=v=>{lim=v;tb.forEach(b=>b.setAttribute("aria-pressed",+b.dataset.t===v));if(!pool().some(p=>p.cat===f))f="all"};
+tb.forEach(b=>b.addEventListener("click",()=>{setT(+b.dataset.t);draw();$("sheet").scrollTop=0}));
 const draw=()=>{const base=pool();
-document.querySelectorAll("#bar button").forEach(b=>{const k=b.dataset.f;b.disabled=k!=="all"&&!base.some(p=>p.cat===k);b.setAttribute("aria-pressed",k===f)});
+document.querySelectorAll("#bar button").forEach(b=>{const k=b.dataset.f;b.hidden=mode==="spa"||(k!=="all"&&!SET().includes(k));b.disabled=k!=="all"&&!base.some(p=>p.cat===k);b.setAttribute("aria-pressed",k===f)});
 const L=base.filter(p=>f==="all"||p.cat===f).sort((a,b)=>{const v=$("sort").value;return CO.indexOf(a.cat)-CO.indexOf(b.cat)||(v==="rate"?b.r-a.r||a.min-b.min:a.min-b.min||(a.rk||0)-(b.rk||0)||b.r-a.r)});
-$("htitle").innerHTML=`${TT[lim]} ${base.length}곳`;
+$("tbar").style.display=mode==="spa"?"none":"";$("htitle").innerHTML=mode==="spa"?`차로 <em>20분</em> 이하 마사지 ${base.length}곳`:`${TT[lim]} ${NM[mode]} ${base.length}곳`;
 $("grid").innerHTML=L.length?L.map(p=>`<article class="card" style="--c:${C[p.cat].c}"><div class="top"><span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48">${IC[p.ic||p.cat]||IC.trip}</svg></span><div class="ttl"><span class="tag">${C[p.cat].n}</span><h3>${esc(p.ko)}</h3><div class="local">${esc(p.lo)}</div></div><div class="time"><b>${tm(p.min)}</b><span>${esc(p.km)}</span></div></div>${p.d?`<p>${esc(p.d)}</p>`:""}<div class="meta"><span>평점 <b>${p.r}</b> (${p.rc})</span><span>${esc(p.h)}</span></div>${p.pr?`<div class="price">가격 <b>${esc(p.pr)}</b></div>`:""}${p.rv?`<div class="rv">${esc(p.rv)}</div>`:""}<div class="tip${p.warn?" warn":""}">${esc(p.t)}</div><a class="mapbtn" href="${url(p)}" target="_blank" rel="noopener">구글 지도에서 보기</a></article>`).join(""):`<div class="empty">이 시간 안에는 해당하는 곳이 없어요. 시간을 늘려 보세요.</div>`};
 $("bar").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;f=b.dataset.f;draw()});
 $("sort").addEventListener("change",draw);
@@ -476,10 +653,97 @@ $("cbtn").addEventListener("click",()=>{const p=$("cpick"),o=p.hidden;p.hidden=!
 const openC=k=>{renderC(k);setTimeout(()=>{const s=$("cchips").querySelector("[aria-pressed=true]");s&&s.scrollIntoView({inline:"center",block:"nearest"})},900);$("htitle").innerHTML="이런 <em>코스</em>로 가면 좋아요";document.body.classList.add("course");$("sheet").scrollTop=0;document.body.classList.add("go");setTimeout(()=>$("back").focus({preventScroll:true}),1100)};
 $("cpick").addEventListener("click",e=>{const b=e.target.closest("button");if(b)openC(+b.dataset.k)});
 $("cchips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;renderC(+b.dataset.k);$("sheet").scrollTop=0;const s=$("cchips").querySelector("[aria-pressed=true]");s&&s.scrollIntoView({inline:"center",block:"nearest"})});
-const go=()=>{document.body.classList.remove("course","solo");if(!lim){$("cnt").innerHTML="<b>시간을 먼저 골라 주세요!</b>";tb[0].focus();return}f="all";draw();$("sheet").scrollTop=0;document.body.classList.add("go");setTimeout(()=>$("back").focus({preventScroll:true}),1100)};
+const go=()=>{document.body.classList.remove("course","solo","rh","talk");f="all";draw();$("sheet").scrollTop=0;document.body.classList.add("go");setTimeout(()=>$("back").focus({preventScroll:true}),1100)};
 $("vroom").addEventListener("click",go);
-$("back").addEventListener("click",()=>{document.body.classList.remove("go");setTimeout(()=>document.body.classList.remove("course","solo"),700);setTimeout(()=>$("vroom").focus({preventScroll:true}),700)});
-setT(null);draw();
+$("back").addEventListener("click",()=>{document.body.classList.remove("go");setTimeout(()=>document.body.classList.remove("course","solo","rh","talk"),700);setTimeout(()=>document.querySelector(".menu button").focus({preventScroll:true}),700)});
+const MI={eat:"food",see:"see",spa:"spa",resort:"resort",talk:"talk"};
+document.querySelectorAll(".menu button").forEach(b=>{const k=b.dataset.m;b.querySelector(".mi").innerHTML=`<svg viewBox="0 0 48 48" aria-hidden="true">${IC[MI[k]]}</svg>`;b.addEventListener("click",()=>{if(k==="resort"){$("cnt").innerHTML="";openRH()}else if(k==="talk"){$("cnt").innerHTML="";openTK()}else if(k==="eat"||k==="see"||k==="spa"){mode=k;setT(lim);$("cnt").innerHTML="";go()}else $("cnt").innerHTML="<b>준비 중이에요!</b> 하나씩 채워 넣을게요."})});
+const HOLES=[[4,11,380,362,349,326,269],[5,9,555,523,513,492,436],[3,13,203,203,185,160,153],[4,17,380,380,334,314,291],[4,3,505,431,411,389,343],[3,15,230,209,192,172,132],[4,1,448,448,422,405,314],[5,7,599,563,541,494,440],[4,5,434,434,399,390,337],[5,12,574,527,527,494,437],[4,8,404,404,372,344,273],[4,6,430,430,387,360,321],[3,18,154,154,132,144,103],[5,14,501,481,471,425,379],[4,10,430,427,352,326,310],[3,16,245,197,155,130,108],[4,2,440,440,419,398,364],[4,4,460,426,389,348,291]];
+const TEES=[["챔피언십","#2fa85a"],["블랙","#1f2b2a"],["블루","#2a6fdb"],["화이트","#ffffff"],["레드","#e2304a"]];
+let tee=2,rtab="golf";
+const gal=(a)=>`<div class="gal">${a.map(([f,c])=>`<figure><img src="img/${f}.jpg" alt="${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join("")}</div>`;
+const golfHTML=()=>{const yi=2+tee;const mx=Math.max(...HOLES.map(h=>h[yi]));
+ const sum=(a,b)=>HOLES.slice(a,b).reduce((s,h)=>s+h[yi],0);
+ const tag=(h,i)=>h[1]===1?"가장 어려운 홀 (핸디캡 1)":h[1]===18?"가장 쉬운 홀 (핸디캡 18)":h[2]===Math.max(...HOLES.map(x=>x[2]))?"가장 긴 홀":"";
+ const card=(h,i)=>`<button class="hole p${h[0]}" data-h="${i}" aria-label="${i+1}번 홀 코스 보기"><div class="no">${i+1}<small>PAR ${h[0]}</small></div><div class="pr"><b>${h[yi]}야드</b><span>핸디캡 ${h[1]}</span></div><img class="lay" src="img/h${i+1}.webp" alt="" loading="lazy"><div class="tg${tag(h,i)?"":" soft"}">${tag(h,i)||"눌러서 코스 보기 ›"}</div></button>`;
+ return `<div class="rsum"><div><b>18홀</b><span>챔피언십 코스</span></div><div><b>파 72</b><span>아웃 36 · 인 36</span></div><div><b>${(sum(0,18)).toLocaleString()}</b><span>${TEES[tee][0]} 티 총 야드</span></div><div><b>1992</b><span>개장</span></div></div>
+ <p class="rinfo">카오야이 국립공원 끝자락 산골짜기에 자리한 코스예요. 설계는 <b>Nelson &amp; Wright</b>(Belt Collins &amp; Associates)가 맡았고, 그린은 <b>TifEagle 버뮤다</b> 잔디예요. 카트는 약 <b>600바트</b>(골프어드바이저 기준)예요.</p>
+ <div class="tees" role="group" aria-label="티 선택">티 선택 ${TEES.map((t,i)=>`<button data-tee="${i}" aria-pressed="${i===tee}"><i style="background:${t[1]}"></i>${t[0]}</button>`).join("")}</div>
+ <div class="holes"><div class="nine">아웃 코스 (1~9번)<span>${sum(0,9).toLocaleString()}야드 · 파 36</span></div>${HOLES.slice(0,9).map((h,i)=>card(h,i)).join("")}<div class="nine">인 코스 (10~18번)<span>${sum(9,18).toLocaleString()}야드 · 파 36</span></div>${HOLES.slice(9).map((h,i)=>card(h,i+9)).join("")}</div>
+ <p class="rnote">홀별 파·핸디캡·야드는 로얄힐스 공식 스코어카드 기준이에요. 13번 홀 블루 티는 스코어카드에 1432야드로 잘못 적혀 있어서, 합계에 맞춰 132야드로 넣었어요. 대회 때나 코스 정비 때는 바뀔 수 있어요. 색깔: 파3 하늘색 · 파4 초록 · 파5 분홍.</p>`};
+const stayHTML=()=>`${gal([["overview","클럽하우스와 수영장 전경"],["hotel","호텔 객실동"],["sunset","해 질 녘 수영장"],["lounge","노을 지는 라운지"],["stage","저녁 수영장 무대"]])}<p class="ghint">사진을 옆으로 넘겨 보세요 →</p>
+ <p class="rinfo">방콕에서 약 90km, 카오야이 국립공원 자락의 산으로 둘러싸인 골프 리조트예요. 구글 평점 <b>4.4</b> (리뷰 3,517개)이고, 객실 예약은 <b>081-701-1503</b>, 프런트는 <b>037-385-210~5</b>예요.</p>
+ <h3 class="rh2">객실 미리 보기</h3>${gal([["room5","산이 보이는 발코니 트윈룸"],["room1","트윈 침대"],["room2","침대와 TV"],["room3","데스크 · 금고 · 미니바"],["room4","입구와 수납 공간"],["room6","욕실"]])}<p class="ghint">사진을 옆으로 넘겨 보세요 →</p>
+ <h3 class="rh2">묵을 수 있는 곳</h3>
+ <div class="rooms"><div class="room"><h4>호텔 빌딩</h4><p>"심플한 편안함"을 내세운 객실동. 단체 숙박의 중심이에요.</p></div><div class="room"><h4>잉파 하우스</h4><p>산 전망 단독 숙소</p></div><div class="room"><h4>푸파 하우스</h4><p>골프장 전망 단독 숙소</p></div><div class="room"><h4>더 미스트</h4><p>골프장 한가운데 자리한 예쁜 숙소</p></div></div>
+ <h3 class="rh2">다녀온 사람들 후기</h3>
+ <div class="revs"><p>방이 넓고, 아침 전망과 조식이 아주 좋았다는 후기가 있어요.</p><p>산으로 둘러싸인 전망이 멋지고, 1월 날씨가 특히 좋았다는 후기가 있어요.</p><p>시설이 아름답고 관리가 잘 돼 있으며, 직원들이 친절했다는 후기가 있어요.</p><p class="bad">샤워 수압이 약하고, 프런트 응대가 아쉬웠다는 후기도 있어요.</p></div>
+ <p class="rnote">숙소 종류는 리조트 공식 홈페이지, 평점과 후기는 2026년 12월 4일 구글 지도 기준이에요. 사진은 직접 찍은 사진이에요.</p>`;
+const FAC=[
+ {t:"식사",s:"뷔페",g:[["food1","새 단장한 뷔페 식당"],["food2","넓은 식사 공간"],["food15","쌈 채소 코너"],["food16","열대 과일"],["food13","즉석 쌀국수 코너"],["food12","참치김치찌개"],["food4","소갈비"],["food9","깍두기 · 오이소박이"],["food10","열무김치 · 배추김치"],["food11","국수와 똠얌"],["food6","청경채 새우볶음"],["food3","굴무우밥"]],d:"리조트 식당에서 뷔페로 식사해요. 사진처럼 한국어 이름표가 붙은 한식 메뉴가 나와요. 김치, 깍두기, 오이소박이 같은 반찬부터 소갈비, 참치김치찌개, 콩국수까지 있어요. 즉석 쌀국수 코너와 쌈 채소, 수박·파인애플·바나나 같은 열대 과일도 함께 나와요.",x:"메뉴는 날마다 바뀔 수 있어요. 사진은 직접 찍은 예시예요."},
+ {t:"수영장",s:"3곳",g:[["pool1","산이 보이는 수영장"],["pool2","골프장 옆 수영장"],["pool3","해 질 녘 수영장"],["pool4","저녁 노을"]],d:"리조트에 수영장이 세 곳 있어요. 산과 골프장이 한눈에 보이고, 해 질 녘 노을이 물에 비치는 풍경이 특히 예뻐요."},
+ {t:"가드너스 카페",s:"호텔 로비 옆",g:[["gard1","가드너스 카페"],["gard2","정원 야외 좌석"],["gard3","지붕 있는 라운지"],["gard4","해먹·그네가 있는 정원"]],n:"가드너스 카페"},
+ {t:"재스민 레스토랑",s:"메인 식당",n:"재스민 레스토랑"},
+ {t:"클럽하우스 카페",s:"골프장",n:"클럽하우스 카페"},
+ {t:"로열 스파",s:"마사지",n:"로열 스파"},
+ {t:"즐길 거리",s:"공식 홈페이지 기준",c:["피트니스 2곳","사우나 · 자쿠지","스누커 · 포켓볼 · 탁구","테니스 · 페탕크","자전거","승마","어린이 놀이터","미니 동물원","키즈 놀이방"]}];
+const facHTML=()=>FAC.map(f=>{const p=f.n&&byName(f.n);return `<article class="fac">${f.g?gal(f.g):""}<div class="bd"><h4>${esc(f.t)}<small>${esc(f.s)}</small></h4>${f.d?`<p>${esc(f.d)}</p>`:""}${f.x?`<p class="rnote" style="margin:0 0 4px">${esc(f.x)}</p>`:""}${p?`<p>${esc(p.d)}</p><div class="meta"><span>평점 <b>${p.r}</b> (${p.rc})</span><span>${esc(p.h)}</span></div>${p.pr?`<div class="price">가격 <b>${esc(p.pr)}</b></div>`:""}${p.rv?`<div class="rv">${esc(p.rv)}</div>`:""}<div class="tip" style="margin-top:8px">${esc(p.t)}</div>`:""}${f.c?`<div class="chips">${f.c.map(x=>`<span>${esc(x)}</span>`).join("")}</div><p class="rnote">이용 시간과 요금은 프런트(037-385-210~5)에 확인해 주세요.</p>`:""}</div></article>`}).join("");
+const rhTab=k=>{rtab=k;document.querySelectorAll(".rtabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r===k));$("rbody").innerHTML=k==="golf"?golfHTML():k==="stay"?stayHTML():facHTML()};
+document.querySelector(".rtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){rhTab(b.dataset.r);$("sheet").scrollTop=0}});
+$("rbody").addEventListener("click",e=>{const b=e.target.closest("[data-tee]");if(b){tee=+b.dataset.tee;const y=$("sheet").scrollTop;rhTab("golf");$("sheet").scrollTop=y}});
+let hcur=0;
+const hmDraw=()=>{const h=HOLES[hcur],c=h[0]===3?"#4cc3e0":h[0]===5?"#e2457a":"#2fa85a";
+ $("hmb").innerHTML=`<button class="hmx" id="hmx" aria-label="닫기">✕</button><div class="hmh"><span class="no" style="background:${c}">${hcur+1}</span><div><h3 id="hmtitle">${hcur+1}번 홀 · PAR ${h[0]}</h3><p>핸디캡 ${h[1]}${h[1]===1?" · 가장 어려운 홀":h[1]===18?" · 가장 쉬운 홀":""}</p></div></div>
+ <div class="hmi"><img src="img/h${hcur+1}.webp" alt="${hcur+1}번 홀 코스 배치도"></div>
+ <p class="hmcap">티별 거리 (야드)</p><table class="hmt"><tr>${TEES.map((t,i)=>`<th><i style="background:${t[1]}"></i>${t[0]}</th>`).join("")}</tr><tr>${TEES.map((t,i)=>`<td class="${i===tee?"on":""}">${h[2+i]}</td>`).join("")}</tr></table>
+ <div class="hmn"><button id="hmp" ${hcur===0?"disabled":""}>‹ ${hcur?hcur+"번 홀":"처음"}</button><button id="hmnx" ${hcur===17?"disabled":""}>${hcur<17?(hcur+2)+"번 홀":"마지막"} ›</button></div>
+ <p class="hmnote">옆으로 밀어도 넘어가요 · 위쪽이 그린(빨간 깃발) 방향</p>`;
+ $("hmx").onclick=hmClose;$("hmp").onclick=()=>{if(hcur>0){hcur--;hmDraw()}};$("hmnx").onclick=()=>{if(hcur<17){hcur++;hmDraw()}}};
+let hmLast=null;
+const hmOpen=i=>{hcur=i;hmLast=document.activeElement;hmDraw();$("hm").classList.add("open");$("hmx").focus()};
+const hmClose=()=>{$("hm").classList.remove("open");hmLast&&hmLast.focus&&hmLast.focus({preventScroll:true})};
+$("hm").addEventListener("click",e=>{if(e.target.id==="hm")hmClose()});
+document.addEventListener("keydown",e=>{if(!$("hm").classList.contains("open"))return;if(e.key==="Escape")hmClose();if(e.key==="ArrowRight"&&hcur<17){hcur++;hmDraw()}if(e.key==="ArrowLeft"&&hcur>0){hcur--;hmDraw()}});
+let tx=null;$("hm").addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});
+$("hm").addEventListener("touchend",e=>{if(tx===null)return;const d=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(d)>50){if(d<0&&hcur<17)hcur++;else if(d>0&&hcur>0)hcur--;else return;hmDraw()}});
+$("rbody").addEventListener("click",e=>{const b=e.target.closest("[data-h]");if(b)hmOpen(+b.dataset.h)});
+const TK=[
+{k:"인사",i:"👋",l:[["안녕하세요","สวัสดี","싸왓디"],["감사합니다","ขอบคุณ","컵쿤"],["괜찮아요 / 천만에요","ไม่เป็นไร","마이 뻰 라이"],["죄송합니다 / 실례합니다","ขอโทษ","커톳"],["네, 맞아요","ใช่","차이"],["아니요","ไม่ใช่","마이 차이"],["이해 못 했어요","ไม่เข้าใจ","마이 카오짜이"],["영어 할 줄 아세요?","พูดภาษาอังกฤษได้ไหม","풋 파싸 앙끄릿 다이 마이",1],["천천히 말해 주세요","พูดช้าๆ หน่อย","풋 차차 너이"]]},
+{k:"식당·카페",i:"🍜",l:[["이거 주세요","เอาอันนี้","아오 안니"],["맵지 않게 해 주세요","ไม่เผ็ด","마이 펫"],["조금만 맵게 해 주세요","เผ็ดนิดหน่อย","펫 닛너이"],["고수 빼 주세요","ไม่ใส่ผักชี","마이 싸이 팍치"],["얼음 빼 주세요","ไม่ใส่น้ำแข็ง","마이 싸이 남캥"],["물 주세요","ขอน้ำเปล่า","커 남쁠라오"],["맛있어요!","อร่อยมาก","아러이 막"],["얼마예요?","เท่าไหร่","타오라이",1],["계산해 주세요","เช็คบิล","첵빈"],["화장실 어디예요?","ห้องน้ำอยู่ที่ไหน","헝남 유 티나이",1]]},
+{k:"골프장",i:"⛳",l:[["오늘 몇 시에 나가요? (티오프)","วันนี้ออกรอบกี่โมง","완니 억럽 끼 몽",1],["거리가 얼마나 돼요?","ระยะเท่าไหร่","라야 타오라이",1],["핀까지 몇 야드예요?","ถึงธงกี่หลา","틍 통 끼 라",1],["몇 번 클럽 쓰면 좋아요?","ใช้ไม้อะไรดี","차이 마이 아라이 디",1],["드라이버 주세요","ขอไดรเวอร์","커 드라이워"],["3번 우드 주세요","ขอไม้สาม","커 마이 쌈"],["5번 우드 주세요","ขอไม้ห้า","커 마이 하"],["유틸리티(하이브리드) 주세요","ขอยูทิลิตี้","커 유띠리띠"],["7번 아이언 주세요","ขอเหล็กเจ็ด","커 렉 쩻"],["피칭 웨지 주세요","ขอพิทชิ่ง","커 핏칭"],["샌드 웨지 주세요","ขอแซนด์เวดจ์","커 쌘웻"],["퍼터 주세요","ขอพัตเตอร์","커 팟떠"],["해저드예요? (물에 빠졌어요?)","ลงน้ำไหม","롱 남 마이",1],["벙커예요?","ลงบังเกอร์ไหม","롱 방꺼 마이",1],["OB예요?","โอบีไหม","오비 마이",1],["세이프예요? (공 살았어요?)","เซฟไหม","쎕 마이",1],["공이 어디로 갔어요?","ลูกไปไหน","룩 빠이 나이",1],["드롭해도 돼요?","ดรอปได้ไหม","드롭 다이 마이",1],["퍼팅 라인이 어느 쪽으로 휘어요?","ไลน์ไปทางไหน","라이 빠이 탕 나이",1],["오른쪽","ขวา","콰",0,1],["왼쪽","ซ้าย","싸이",0,1],["그린이 빨라요?","กรีนเร็วไหม","끄린 레오 마이",1],["공 좀 찾아 주세요","ช่วยหาลูกให้หน่อย","추어이 하 룩 하이 너이"],["잠깐 쉬고 싶어요","ขอพักสักครู่","커 팍 싹크루"],["나이스 샷!","ไนซ์ช็อต","나이 숏",0,1],["캐디님, 감사합니다","ขอบคุณแคดดี้","컵쿤 캐디"]],n:"클럽은 '커(주세요) + 클럽 이름'으로 말해요. 우드는 '마이 + 숫자'(3번 우드 = 마이 쌈), 아이언은 '렉 + 숫자'(5번 아이언 = 렉 하)예요. 숫자는 🔢 숫자 칸을 보세요."},
+{k:"숫자",i:"🔢",g:1,l:[["1","หนึ่ง","능",0,1],["2","สอง","썽",0,1],["3","สาม","쌈",0,1],["4","สี่","씨",0,1],["5","ห้า","하",0,1],["6","หก","혹",0,1],["7","เจ็ด","쩻",0,1],["8","แปด","뺏",0,1],["9","เก้า","까오",0,1],["10","สิบ","씹",0,1],["11","สิบเอ็ด","씹엣",0,1],["12","สิบสอง","씹썽",0,1],["13","สิบสาม","씹쌈",0,1],["14","สิบสี่","씹씨",0,1],["15","สิบห้า","씹하",0,1],["16","สิบหก","씹혹",0,1],["17","สิบเจ็ด","씹쩻",0,1],["18","สิบแปด","씹뺏",0,1],["19","สิบเก้า","씹까오",0,1],["20","ยี่สิบ","이씹",0,1],["21","ยี่สิบเอ็ด","이씹엣",0,1],["22","ยี่สิบสอง","이씹썽",0,1],["23","ยี่สิบสาม","이씹쌈",0,1],["24","ยี่สิบสี่","이씹씨",0,1],["25","ยี่สิบห้า","이씹하",0,1],["26","ยี่สิบหก","이씹혹",0,1],["27","ยี่สิบเจ็ด","이씹쩻",0,1],["28","ยี่สิบแปด","이씹뺏",0,1],["29","ยี่สิบเก้า","이씹까오",0,1],["30","สามสิบ","쌈씹",0,1]],n:"규칙만 알면 쉬워요! 10 = 씹, 11 = 씹엣(1은 뒤에 오면 '엣'), 20 = 이씹, 21 = 이씹엣, 30 = 쌈씹. 스코어, 홀 번호, 클럽 번호(7번 아이언 = 렉 쩻)를 말할 때 써요."},
+{k:"마사지",i:"💆",l:[["세게 해 주세요","แรงๆ หน่อย","랭랭 너이"],["약하게 해 주세요","เบาๆ หน่อย","바오바오 너이"],["딱 좋아요","กำลังดี","깜랑 디"],["아파요","เจ็บ","쩹"],["어깨랑 목 위주로 해 주세요","เน้นไหล่กับคอ","넨 라이 깝 커"],["1시간 해 주세요","หนึ่งชั่วโมง","능 추어몽"],["2시간 해 주세요","สองชั่วโมง","썽 추어몽"]]},
+{k:"이동·쇼핑",i:"🛺",l:[["로열 힐스 리조트로 가 주세요","ไปรอยัลฮิลส์รีสอร์ท","빠이 러얀 힐 리쏫"],["여기서 세워 주세요","จอดตรงนี้","쩟 뜨롱니"],["얼마예요?","เท่าไหร่","타오라이",1],["너무 비싸요","แพงไป","팽 빠이"],["좀 깎아 주세요","ลดหน่อยได้ไหม","롯 너이 다이 마이",1],["카드 돼요?","จ่ายบัตรได้ไหม","짜이 밧 다이 마이",1],["편의점(세븐일레븐) 어디예요?","เซเว่นอยู่ที่ไหน","쎄웬 유 티나이",1]]},
+{k:"긴급",i:"🚨",l:[["도와주세요!","ช่วยด้วย","추어이 두어이",0,1],["병원에 가야 해요","ต้องไปโรงพยาบาล","떵 빠이 롱파야반"],["약국 어디예요?","ร้านขายยาอยู่ที่ไหน","란 카이 야 유 티나이",1],["길을 잃었어요","หลงทาง","롱탕"],["휴대폰을 잃어버렸어요","โทรศัพท์หาย","토라쌉 하이"],["경찰 불러 주세요","ช่วยเรียกตำรวจ","추어이 리약 땀루엇"]],n:"관광경찰 1155 · 구급차 1669 (태국 전국 공통, 무료)"}];
+let tg="m",tc=0;
+const tp=(x)=>x[4]?["",""]:tg==="m"?[" ครับ"," 크랍"]:x[3]?[" คะ"," 카"]:[" ค่ะ"," 카"];
+const tkHTML=()=>{const c=TK[tc];return `<div class="tkg" role="group" aria-label="말하는 사람">말하는 사람 <button data-g="m" aria-pressed="${tg==="m"}">남자 · 크랍</button><button data-g="f" aria-pressed="${tg==="f"}">여자 · 카</button></div>
+ <div class="tkc" role="group" aria-label="상황">${TK.map((x,i)=>`<button data-c="${i}" aria-pressed="${i===tc}"><span aria-hidden="true">${x.i}</span>${x.k}</button>`).join("")}</div>
+ ${c.n?`<p class="tkn">${c.k==="긴급"?"📞 ":"💡 "}${esc(c.n)}</p>`:""}
+ ${c.g?`<div class="tknum">${c.l.map((x,i)=>`<button class="tkn1" data-i="${i}"><b>${x[0]}</b><span class="th" lang="th">${esc(x[1])}</span><span class="rd">${esc(x[2])}</span></button>`).join("")}</div>`:`<div class="tkl">${c.l.map((x,i)=>{const p=tp(x);return `<button class="tki" data-i="${i}"><b>${esc(x[0])}</b><span class="th" lang="th">${esc(x[1]+p[0])}</span><span class="rd">${esc(x[2]+p[1])}</span><em>크게 보기 ›</em></button>`}).join("")}</div>`}
+ <p class="rnote">태국어는 말끝에 남자는 '크랍', 여자는 '카'를 붙이면 공손한 말이 돼요. 발음은 한글로 비슷하게 적은 것이라, 잘 안 통하면 '크게 보기'로 화면을 보여 주세요.</p>`};
+const tkTab=()=>{$("tkbody").innerHTML=tkHTML();const s=document.querySelector(".tkc [aria-pressed=true]");s&&s.scrollIntoView({inline:"center",block:"nearest"})};
+$("tkbody").addEventListener("click",e=>{const g=e.target.closest("[data-g]"),c=e.target.closest("[data-c]"),i=e.target.closest("[data-i]");
+ if(g){tg=g.dataset.g;tkTab()}else if(c){tc=+c.dataset.c;tkTab();$("sheet").scrollTop=0}else if(i){tvOpen(+i.dataset.i)}});
+let tvi=0,tvLast=null;
+const tvDraw=()=>{const x=TK[tc].l[tvi],p=tp(x);$("tvb").innerHTML=`<button class="hmx" id="tvx" aria-label="닫기">✕</button><p class="tvk">${esc(x[0])}</p><p class="tvt" lang="th">${esc(x[1]+p[0])}</p><p class="tvr">${esc(x[2]+p[1])}</p><button class="tvs" id="tvs">🔊 소리로 듣기</button><p class="tvm" id="tvm"></p><div class="hmn"><button id="tvp" ${tvi===0?"disabled":""}>‹ 이전</button><button id="tvn" ${tvi===TK[tc].l.length-1?"disabled":""}>다음 ›</button></div><p class="hmnote">이 화면을 태국 분께 보여 주세요 🙏</p>`;
+ $("tvx").onclick=tvClose;$("tvp").onclick=()=>{if(tvi>0){tvi--;tvDraw()}};$("tvn").onclick=()=>{if(tvi<TK[tc].l.length-1){tvi++;tvDraw()}};
+ $("tvs").onclick=()=>{const s=window.speechSynthesis;if(!s){$("tvm").textContent="이 기기에서는 소리 듣기를 쓸 수 없어요.";return}const v=s.getVoices().find(v=>/^th/i.test(v.lang));if(!v){$("tvm").textContent="이 기기에 태국어 음성이 없어서 소리를 낼 수 없어요. 화면을 보여 주세요!";return}s.cancel();const u=new SpeechSynthesisUtterance(x[1]+p[0]);u.lang="th-TH";u.voice=v;u.rate=.85;s.speak(u)}};
+const tvOpen=i=>{tvi=i;tvLast=document.activeElement;tvDraw();$("tv").classList.add("open");$("tvx").focus()};
+const tvClose=()=>{$("tv").classList.remove("open");window.speechSynthesis&&speechSynthesis.cancel();tvLast&&tvLast.focus&&tvLast.focus({preventScroll:true})};
+$("tv").addEventListener("click",e=>{if(e.target.id==="tv")tvClose()});
+document.addEventListener("keydown",e=>{if($("tv").classList.contains("open")&&e.key==="Escape")tvClose()});
+const openTK=()=>{document.body.classList.remove("course","solo","rh");document.body.classList.add("talk");$("htitle").innerHTML="<em>필수</em> 태국어 회화";tkTab();$("sheet").scrollTop=0;document.body.classList.add("go");setTimeout(()=>$("back").focus({preventScroll:true}),1100)};
+const openRH=()=>{document.body.classList.remove("course","solo","talk");document.body.classList.add("rh");$("htitle").innerHTML="<em>로얄힐스</em> 골프 &amp; 리조트";rhTab(rtab);$("sheet").scrollTop=0;document.body.classList.add("go");setTimeout(()=>$("back").focus({preventScroll:true}),1100)};
+setT(10);draw();
+{const sh=$("sheet");let y0=null,x0=0,dy=0,drag=false;
+const start=e=>{if(!document.body.classList.contains("go"))return;const inHead=e.target.closest(".head");if(!inHead&&sh.scrollTop>0)return;if(e.target.closest("select,input"))return;const pt=e.touches?e.touches[0]:e;y0=pt.clientY;x0=pt.clientX;dy=0;drag=false};
+const move=e=>{if(y0===null)return;const pt=e.touches?e.touches[0]:e;dy=pt.clientY-y0;const dx=Math.abs(pt.clientX-x0);if(!drag&&dx>Math.abs(dy)){y0=null;return}if(dy>8&&(sh.scrollTop<=0||drag)){drag=true;sh.style.transition="none";sh.style.transform=`translateY(${dy}px)`;if(e.cancelable)e.preventDefault()}else if(dy<0&&!drag){y0=null}};
+const end=()=>{if(y0===null)return;y0=null;if(!drag)return;drag=false;sh.style.transition="transform .3s ease";if(dy>90){sh.style.transform="translateY(105%)";setTimeout(()=>{sh.style.transition="";sh.style.transform="";$("back").click()},280)}else{sh.style.transform="";setTimeout(()=>{sh.style.transition=""},300)}};
+sh.addEventListener("touchstart",start,{passive:true});sh.addEventListener("touchmove",move,{passive:false});sh.addEventListener("touchend",end);sh.addEventListener("touchcancel",end);
+sh.addEventListener("mousedown",e=>{if(e.target.closest(".head"))start(e)});window.addEventListener("mousemove",e=>{if(y0!==null)move(e)});window.addEventListener("mouseup",end);
+$("handle").addEventListener("click",()=>{if(!drag)$("back").click()});$("handle").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();$("back").click()}});}
+
 }
 </script>
 </body>
