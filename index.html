@@ -168,6 +168,8 @@ body.go .box{transform:translate(-50%,-160vh);opacity:0}
   <button id="t60" data-t="999" aria-pressed="false"><b>1시간+</b><span>카오야이까지</span></button>
  </div>
  <button class="vroom" id="vroom">부릉부릉 출발!</button>
+ <button class="cbtn" id="cbtn" aria-expanded="false" aria-controls="cpick">이런 코스 어때요? 추천 코스 보기</button>
+ <div class="cpick" id="cpick" hidden></div>
  <div class="cnt" id="cnt"></div>
 </main>
 
@@ -231,6 +233,75 @@ body.go .sheet{transform:none}
 }
 .price{font-size:14px}.price b{color:var(--deep)}
 .rv{font-size:14px;color:#3f5a57;padding-left:12px;border-left:3px solid var(--mango)}
+.cbtn{display:block;width:100%;margin-top:10px;min-height:46px;border-radius:14px;border:2px solid #00897b;background:#fff;color:#005f56;font:inherit;font-size:17px;cursor:pointer}
+.cbtn:hover{background:#eef8f6}.cbtn:focus-visible{outline:3px solid #e2457a;outline-offset:2px}
+.courses{display:none;max-width:1240px;margin:8px auto 0;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:16px}
+body.course .courses{display:grid}body.course .grid,body.course #bar{display:none}
+.course{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.chd{padding:16px 18px;background:var(--cc);color:#0c2624}
+.chd h3{margin:4px 0 2px;font-size:23px;font-weight:400;font-family:"DDIM Hand","Noto Sans KR",sans-serif}
+.chd .who2{font-size:13px;font-weight:700}
+.chd p{margin:4px 0 0;font-size:15px}
+.steps{list-style:none;margin:0;padding:14px 18px 6px}
+.steps li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:10px;padding:0 0 14px;position:relative}
+.steps li::before{content:"";position:absolute;left:calc(4.2em + 15px);top:22px;bottom:2px;width:2px;background:var(--line)}
+.steps li:last-child::before{display:none}
+.steps .tm{font-size:14px;color:var(--jade);white-space:nowrap;padding-top:2px}
+.steps .st{padding-left:16px;position:relative}
+.steps .st::before{content:"";position:absolute;left:-2px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--cc);border:2px solid #0c2624}
+.steps a{font-size:18px;color:#0c2624;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.steps .nt{display:block;font-size:14px;color:var(--soft);line-height:1.55}
+.hline{overflow-x:auto;padding:18px 12px 8px;scrollbar-width:thin}
+.hsteps{list-style:none;margin:0;padding:0;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(78px,1fr)}
+.hsteps li{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:0 4px}
+.hsteps li::after{content:"";position:absolute;top:39px;left:50%;width:100%;height:3px;background:#0c2624;opacity:.25}
+.hsteps li:last-child::after{display:none}
+.ht{font-size:14px;color:var(--jade);white-space:nowrap}
+.hd{width:32px;height:32px;border-radius:50%;background:var(--cc);border:2px solid #0c2624;display:grid;place-items:center;font-size:16px;position:relative;z-index:1}
+.hn{font-size:14px;line-height:1.3;word-break:keep-all;color:#0c2624}
+.desc{list-style:none;margin:6px 18px 12px;padding:12px 0 0;border-top:2px dashed var(--line);display:grid;gap:12px}
+.desc li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;align-items:start}
+.dn{width:26px;height:26px;border-radius:50%;background:var(--cc);border:2px solid #0c2624;display:grid;place-items:center;font-size:14px}
+.desc a,.desc b{font-size:18px;font-weight:400;color:#0c2624;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.desc .nt{display:block;font-size:14px;color:var(--soft);line-height:1.55}
+@media(max-width:600px){.hline{overflow-x:visible;padding:16px 6px 6px}.hsteps{grid-auto-columns:minmax(0,1fr)}.hsteps li{padding:0 2px}.hsteps li::after{top:36px}.ht{font-size:13px}.hd{width:28px;height:28px;font-size:14px}.hn{font-size:13px;line-height:1.25}}
+.cpick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:10px;text-align:left}
+.cpick button:last-child{grid-column:1/-1}
+.cpick[hidden]{display:none}
+.cpick .sht{display:none}
+.box.open{top:50%}
+@media(max-width:560px){.cpick{grid-template-columns:repeat(2,minmax(0,1fr))}.cpick button{min-height:44px;padding:6px 10px;gap:8px}.cpick small{display:none}.cpick .lt{display:none}.cpick .sht{display:inline}.cpick b{font-size:15px}.cpick button:last-child{grid-column:1/-1}}
+.cpick button{display:flex;align-items:center;gap:10px;width:100%;min-height:50px;padding:8px 12px;border-radius:12px;border:2px solid #cfe7e2;background:#f2faf8;color:#0c2624;font:inherit;cursor:pointer;text-align:left}
+.cpick button:hover{border-color:#00897b}.cpick button:focus-visible{outline:3px solid #e2457a;outline-offset:2px}
+.cpick i{width:14px;height:14px;border-radius:50%;flex:none;border:2px solid #0c2624}
+.cpick b{font-weight:400;font-size:17px;display:block;line-height:1.2}
+.cpick small{font-size:13px;color:#4b6663}
+.cchips{display:none;flex-wrap:nowrap;gap:8px;overflow-x:auto;max-width:1240px;margin:4px auto 10px;padding-bottom:4px;scrollbar-width:none}
+.cchips::-webkit-scrollbar{display:none}
+body.course .cchips{display:none}
+.cchips button{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.cchips button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+body.course .courses{display:block}
+.cwrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:16px;align-items:start}
+.cwrap.solo{max-width:none;grid-template-columns:minmax(0,1fr)}
+body.solo .sheet{left:max(0px,calc(50% - 360px));right:max(0px,calc(50% - 360px))}
+body.solo .head,body.solo .note{max-width:none}
+.cwrap.solo .mapbtn{display:none}
+@media(max-width:900px){.cwrap{grid-template-columns:minmax(0,1fr)}}
+.cmap{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+@media(max-width:900px){.cmap{position:static}}
+.cmap h4{margin:0 0 10px;font-size:21px;font-weight:400;font-family:"DDIM Hand","Noto Sans KR",sans-serif}
+.cmap>svg{display:block;width:100%;height:auto;font-family:"DDIM Hand","Noto Sans KR",sans-serif}
+.flow{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 4px;font-size:15px}
+.flow li{display:flex;align-items:center;gap:4px}
+.flow li+li::before{content:"→";color:var(--soft);margin:0 2px}
+.flow b{font-weight:400;display:inline-flex;align-items:center;gap:4px;color:#0c2624}
+.flow i{font-style:normal;width:20px;height:20px;border-radius:50%;border:2px solid #0c2624;display:inline-grid;place-items:center;font-size:12px}
+.lg{font-size:13px;color:var(--jade);white-space:nowrap}
+.mnote{margin:10px 0 0;font-size:13px;color:var(--soft)}
+.hline{overflow-x:visible}.hsteps{grid-auto-columns:minmax(0,1fr)}
+.ctip{margin:0 18px 12px;font-size:14px;background:var(--bg);border-radius:10px;padding:8px 12px}
+.course .mapbtn{margin:auto 18px 18px}
 .empty{padding:30px;text-align:center;color:var(--soft);grid-column:1/-1}
 .note{font-size:14px;color:var(--soft);max-width:1240px;margin:24px auto 0}
 </style>
@@ -241,9 +312,11 @@ body.go .sheet{transform:none}
   <div class="bar" id="bar" role="group" aria-label="분류">
    <button data-f="all" aria-pressed="true">전체</button>
    <button data-f="food" aria-pressed="false">맛집</button>
+   <button data-f="korean" aria-pressed="false">한식</button>
    <button data-f="resort" aria-pressed="false">리조트 안</button>
    <button data-f="market" aria-pressed="false">야시장</button>
    <button data-f="cafe" aria-pressed="false">카페</button>
+   <button data-f="bar" aria-pressed="false">바</button>
    <button data-f="see" aria-pressed="false">볼거리</button>
    <button data-f="store" aria-pressed="false">편의점</button>
    <button data-f="trip" aria-pressed="false">카오야이</button>
@@ -252,29 +325,43 @@ body.go .sheet{transform:none}
   </div>
  </div>
  <div class="grid" id="grid"></div>
+ <div class="cchips" id="cchips"></div>
+ <div class="courses" id="courses"></div>
  <p class="note">이동 시간은 리조트 기준 대략적인 자동차 이동 시간이에요. 평점·영업시간은 2026년 12월 4일 구글 지도 기준이고, 입장료는 방문자 리뷰에 나온 금액이라 바뀔 수 있어요. 출발 전에 구글 지도 버튼으로 한 번 더 확인해 주세요.</p>
 </section>
 
 <script>
 {
-const C={store:{n:"편의점",c:"#c8f0a8"},market:{n:"야시장",c:"#ffb0c8"},resort:{n:"리조트 안",c:"#b9e8ff"},spa:{n:"마사지",c:"#d9c8ff"},food:{n:"맛집",c:"#ffc233"},cafe:{n:"카페",c:"#ffd6e2"},see:{n:"볼거리",c:"#9fe6d8"},trip:{n:"카오야이",c:"#ffb38a"}};
+const C={korean:{n:"한식",c:"#ffc7c7"},bar:{n:"바",c:"#ffd0a0"},store:{n:"편의점",c:"#c8f0a8"},market:{n:"야시장",c:"#ffb0c8"},resort:{n:"리조트 안",c:"#b9e8ff"},spa:{n:"마사지",c:"#d9c8ff"},food:{n:"맛집",c:"#ffc233"},cafe:{n:"카페",c:"#ffd6e2"},see:{n:"볼거리",c:"#9fe6d8"},trip:{n:"카오야이",c:"#ffb38a"}};
 const P=[
-{cat:"store",ko:"세븐일레븐 사리카점",lo:"7-Eleven · Sarika",min:5,km:"2.7km",r:4.4,rc:"48",h:"24시간",pr:"일반 편의점 가격",d:"넓고 물건이 잘 정리된 세븐일레븐. 간식, 음료, 간편식, 생필품까지 다 있어요.",rv:"가게 앞 로띠 노점이 맛있다는 후기가 있어요. 특히 판단 잎으로 만든 초록 반죽이 인기예요.",t:"리조트 근처 편의점 중 평점이 가장 좋아요.",pid:"ChIJkYqli3y0HTER1QBcj8jsX3U",q:"7-Eleven Sarika Nakhon Nayok"},
-{cat:"store",ko:"세븐일레븐 나콘나욕 폭포점",lo:"7-Eleven · น้ำตกนครนายก",min:5,km:"2.5km",r:3.8,rc:"44",h:"24시간",pr:"일반 편의점 가격",d:"크루아 사리카 근처 큰길가 세븐일레븐. 데워 주는 음식이 따끈하다는 평이 있어요.",rv:"위치는 편하지만 직원 응대가 아쉬웠다는 후기가 여럿 있어요.",t:"주차 공간이 좁아요.",warn:1,pid:"ChIJ_eDmlGG0HTERZLOjKpIy-vc",q:"7-Eleven 07527 Nakhon Nayok"},
+{cat:"korean",ko:"크루아 반 크루",lo:"ครัวบ้านครู ปิ้งย่างเกาหลี · 시내",min:25,km:"15km",r:4.9,rc:"17",h:"매일 17:00–23:00",pr:"저렴한 편(리뷰 기준)",d:"나콘나욕에 하나뿐인 한식당이라는 리뷰가 많은 작은 가게. 정통 한국 음식을 팔고 분위기가 아늑해요.",rv:"깔끔하고 정말 맛있어서 계속 찾게 된다, 사장님이 친절하다는 후기가 많아요.",t:"가게가 작아서 단체라면 미리 전화해 보세요: 099-625-2639",pid:"ChIJbZBN47uvHTER5NwcbCdCdR8",q:"ครัวบ้านครู ปิ้งย่างเกาหลี"},
+{cat:"korean",ko:"엄마랏 느어양 까올리",lo:"อมรรัตน์ เนื้อย่าง เกาหลี · 한국식 고기구이",min:5,km:"2.7km",r:4.7,rc:"22",h:"영업시간 정보 없음 · 전화 확인",pr:"2인 큰 세트 380바트(리뷰 기준)",d:"태국식으로 바꾼 한국식 고기구이 집. 세트 양이 아주 많고 빙수 디저트는 무료예요.",rv:"큰 세트 2개를 4명이 먹고 배가 터질 뻔했다, 소스가 맛있다는 후기가 있어요.",t:"정통 한식보다는 태국 현지식 불판구이에 가까워요. 큰길가라 주차하기 편해요.",pid:"ChIJLeesbwC1HTERD6HxgiO9oqg",q:"อมรรัตน์ เนื้อย่าง เกาหลี นครนายก"},
+{cat:"food",ko:"촉차이 스테이크하우스",lo:"Chokchai Steakhouse · 팍청",min:90,km:"팍청",r:4.1,rc:"4,571",h:"매일 09:00–20:00",pr:"태국 물가로는 비싼 편(리뷰 기준)",d:"원하는 부위를 골라 구워 주는 카오야이 대표 스테이크집. 티본과 드라이에이징 립아이가 유명해요.",rv:"고기가 신선하고 육즙이 가득해서 '제대로 된 스테이크'를 먹을 수 있다는 후기가 많아요.",t:"주말엔 붐벼서 주문이 늦게 나올 수 있어요. 카오야이 가는 길 초입에 있어요.",pid:"ChIJ6wKSsKssHDERGm3F-N_jT8w",q:"Chokchai Steakhouse Pak Chong"},
+{cat:"food",ko:"라린탄",lo:"Rarintarn · 팍청",min:100,km:"팍청",r:4.5,rc:"372",h:"매일 11:00–21:00",pr:"보통 수준(리뷰 기준)",d:"작은 개울 옆 나무 그늘에 자리한 태국 가정식 레스토랑. 실내와 야외 자리가 모두 있어요.",rv:"해물 똠얌 스타일 수프와 돼지목살 샐러드가 맛있고, 아이들용 보드게임도 있다는 후기가 있어요.",t:"가족 단위로 가기 좋아요. 영어 메뉴가 있어요.",pid:"ChIJr030HrQrHDERCBSeOovoPaI",q:"Rarintarn Pak Chong"},
+{cat:"cafe",ko:"굿 애프터눈 카오야이",lo:"Good Afternoon Khao Yai Cafe",min:100,km:"팍청",r:4.9,rc:"596",h:"매일 10:00–18:00 (토 09:30–19:30)",pr:"정보 없음 · 현장 확인",d:"유럽에 온 듯한 인테리어에 산 전망이 탁 트인 카페 겸 리조트. 조용하고 평화로운 분위기예요.",rv:"카오소이, 말차, 바스크 치즈케이크가 기대 이상이었다는 후기가 있어요.",t:"야외 자리에서 산을 보며 쉬기 좋아요.",pid:"ChIJtT1Q9gwvHDERJHf6_ImJ5Bs",q:"Good Afternoon Khao Yai Cafe"},
+{cat:"cafe",ko:"부콜릭 카오야이",lo:"BUCOLIC Khaoyai",min:100,km:"팍청",r:4.6,rc:"3,392",h:"09:00–17:00 (수 휴무)",pr:"음료가 비싼 편(리뷰 기준)",d:"호수와 산을 배경으로 넓은 잔디 정원이 펼쳐진 농장 카페. 양, 카피바라, 토끼 먹이 주기를 할 수 있어요.",rv:"유럽 시골 같은 풍경에 미니 동물원까지 있어 가족끼리 몇 시간 보내기 좋다는 후기가 많아요.",t:"한낮엔 야외가 덥다는 후기가 있어요. 오전이나 늦은 오후를 추천해요.",warn:1,pid:"ChIJnUBKNywxHDERWhB9IHo1Fxc",q:"BUCOLIC Khaoyai"},
+{cat:"cafe",ko:"반야캇 카오야이",lo:"Banyakart Khao Yai",min:100,km:"팍청",r:4.7,rc:"3,896",h:"매일 09:00–18:00",pr:"입장료 50바트(음료값에서 차감) · 아메리카노 170바트(리뷰 기준)",d:"곳곳이 포토존인 대형 감성 카페. 실내는 에어컨이 시원해서 더위를 피하기 좋아요.",rv:"시그니처 '오리지널 더티 -86°C' 커피가 진하고 부드럽다는 후기가 있어요.",t:"입장료 50바트는 음료를 주문할 때 할인으로 돌려받아요.",pid:"ChIJX5AZxpwxHDERa-vLw6UH3Uo",q:"Banyakart Khao Yai"},
+{cat:"bar",ko:"사리카 린통 브루어리",lo:"โรงเบียร์สาริกาลิ้นทอง · 수제 맥주",min:5,km:"3km",r:4.5,rc:"242",h:"월·수–금 16:00–23:30 · 토·일 12:00–23:30 (화 휴무)",pr:"수제 맥주라 병맥주보다 비싼 편(리뷰 기준)",d:"직접 만든 수제 맥주를 20가지 넘게 파는 브루펍. 아늑한 시골풍 실내에 에어컨이 있고 라이브 음악도 열려요.",rv:"나이트로 스타우트와 헤이지 IPA가 훌륭하고, '사리카 레몬 미드'를 꼭 마셔 보라는 후기가 있어요. 피자도 맛있대요.",t:"라운딩 끝나고 시원한 맥주 한잔하기 딱 좋아요. 술 마신 뒤엔 운전 대신 택시나 그랩을 이용하세요.",pid:"ChIJ2cQf_o61HTERRP9gJ0TBZQc",q:"โรงเบียร์สาริกาลิ้นทอง"},
+{cat:"bar",ko:"라이스 앤 리듬 바",lo:"Rice & Rhythm Bar",min:5,km:"3km",r:4.9,rc:"27",h:"월–목 10:00–20:00 · 금–일 10:00–21:00",pr:"정보 없음 · 현장 확인",d:"숲과 산이 보이는 분위기 좋은 바. 낮에는 재즈가 흐르는 카페, 저녁에는 칵테일과 와인을 마시기 좋아요.",rv:"칵테일이 수준급이고 웰컴 드링크를 줬다는 후기가 있어요. 무료 노래방도 있대요.",t:"밤 8~9시에 일찍 닫아요. 저녁 일찍 가볍게 한잔할 때 추천해요.",warn:1,pid:"ChIJ2zCdTQC1HTERtbOmwlwQqv0",q:"Rice & Rhythm Bar Nakhon Nayok"},
+{cat:"bar",ko:"누크난 바",lo:"หนุกหนานบาร์ · 쿤단 댐 가는 길",min:10,km:"4.5km",r:4.9,rc:"11",h:"매일 18:00–03:00",pr:"싱하 맥주 85바트, 감자튀김 79바트(리뷰 기준)",d:"로프트 차고 스타일의 길가 야외 바. 나무 테이블에 앉아 자연 바람 맞으며 한잔하기 좋아요.",rv:"가격이 정말 저렴하고 음악 선곡이 좋다는 후기가 많아요.",t:"새벽 3시까지 열어요. 가게 앞으로 오토바이가 지나다녀 시끄러울 때가 있어요.",pid:"ChIJGRE_c3SzHTERGH9RrA-rf44",q:"หนุกหนานบาร์ นครนายก"},
+{cat:"bar",ko:"스칼라 바 & 비스트로",lo:"Skala Bar & Bistro · 시내",min:25,km:"14km",r:4.4,rc:"246",h:"매일 18:00–24:00",pr:"부담 없는 가격(리뷰 기준)",d:"나콘나욕 시내에서 늦게까지 여는 몇 안 되는 모던한 바. 라이브 음악이 있고 실내·야외 자리 모두 있어요.",rv:"매운 팟마마키마오와 튀긴 라브무가 인기 메뉴래요. 세계 요리도 있어요.",t:"바로 옆 'U-Turn 바'는 옛날 펍 분위기라 취향 따라 골라 가요.",pid:"ChIJDxpbYSquHTERo_K-ArDMnZA",q:"Skala Bar&Bistro Nakhon Nayok"},
+{cat:"bar",ko:"E.A.T. 카오야이",lo:"E.A.T. @ Khao Yai · 팍청",min:100,km:"팍청",r:4.4,rc:"669",h:"월–목·일 11:00–22:00 · 금·토 11:00–23:00",pr:"정보 없음 · 현장 확인",d:"전 세계 수제 맥주 수백 가지를 갖춘 바 & 비스트로. 스테이크 맛집이고 라이브 밴드 공연도 있어요.",rv:"카오야이에서 최고의 곳이라 매일 밤 다시 갔다는 후기가 있어요. 사장님이 맥주를 잘 골라 준대요.",t:"카오야이 당일치기의 저녁 코스로 좋아요.",pid:"ChIJLfkalGwsHDERQBZGNQEW1XU",q:"E.A.T. @ Khao Yai Bar & Bistro"},
+{cat:"store",ko:"세븐일레븐 사리카점",lo:"7-Eleven · Sarika",min:5,km:"2.7km",r:4.4,rc:"48",h:"24시간",pr:"일반 편의점 가격",rv:"가게 앞 로띠 노점이 맛있다는 후기가 있어요. 특히 판단 잎으로 만든 초록 반죽이 인기예요.",t:"리조트 근처 편의점 중 평점이 가장 좋아요.",pid:"ChIJkYqli3y0HTER1QBcj8jsX3U",q:"7-Eleven Sarika Nakhon Nayok"},
+{cat:"store",ko:"세븐일레븐 나콘나욕 폭포점",lo:"7-Eleven · น้ำตกนครนายก",min:5,km:"2.5km",r:3.8,rc:"44",h:"24시간",pr:"일반 편의점 가격",rv:"위치는 편하지만 직원 응대가 아쉬웠다는 후기가 여럿 있어요.",t:"주차 공간이 좁아요.",warn:1,pid:"ChIJ_eDmlGG0HTERZLOjKpIy-vc",q:"7-Eleven 07527 Nakhon Nayok"},
 {cat:"market",ko:"나콘나욕 나이트 마켓",lo:"Nakhon Nayok Night Market · 시내",min:25,km:"14km",r:4.3,rc:"640",h:"매일 16:00–24:00",pr:"국수+치킨 한 끼 약 90바트(리뷰 기준)",d:"시내 중심가의 매일 열리는 야시장. 저녁거리 노점이 줄지어 있어 현지 분위기를 제대로 느낄 수 있어요.",rv:"먹거리 종류가 많고 현지 분위기가 정말 좋아서 걸으며 먹기 좋다는 후기가 많아요.",t:"같은 거리에 '나콘나욕 워킹 스트리트'도 있어요. 오토바이가 많이 다니니 걸을 때 조심하세요.",pid:"ChIJkVNJIymuHTERhz2y1ToVrig",q:"Nakhon Nayok Night Market"},
 {cat:"market",ko:"짬쭈리 마켓",lo:"Chamchuri Market · ตลาดจามจุรี",min:25,km:"15km",r:4.2,rc:"174",h:"매일 06:00–22:00 (노점은 16시부터)",pr:"먹거리 가격이 합리적(리뷰 기준)",d:"큰 레인트리 아래 노점과 식당, 카페가 모인 커뮤니티 마켓. 저녁에 사 먹고 앉아서 쉬기 좋아요.",rv:"저녁 분위기가 아주 편안하고, 음식 종류가 다양한데 가격도 괜찮다는 후기가 있어요.",t:"뒤쪽 주차장이 넓어요. 화장실은 5바트 유료예요.",pid:"ChIJV6gn31qxHTERPlcCBG9x_Dc",q:"ตลาดจามจุรี นครนายก"},
 {cat:"market",ko:"나콘나욕 플리마켓",lo:"ตลาดเปิดท้ายนครนายก",min:25,km:"14km",r:4.3,rc:"136",h:"월·목 16:00–20:00",pr:"옷 20바트부터, 중고 옷은 5바트부터(리뷰 기준)",d:"옷·잡화, 먹거리, 중고 물건이 섞인 저녁 장터. 구경하는 재미가 있어요.",rv:"먹거리가 네 줄에 걸쳐 많고, 갈 때마다 좋은 물건을 하나씩 건진다는 후기가 있어요.",t:"월요일과 목요일 저녁에만 열려요. 철판 굴전이 인기예요.",warn:1,pid:"ChIJ2y5O9yqwHTEReqSP-hmjImU",q:"ตลาดเปิดท้ายนครนายก"},
-{cat:"market",ko:"카오야이 워킹 스트리트",lo:"Khaoyai Walking Street · 팍청",min:100,km:"팍청",r:4.9,rc:"65",h:"금–일 16:00–22:30",pr:"가격 정보 없음 · 현장 확인",d:"카오야이 여행의 마무리로 좋은 주말 야시장. 시원한 저녁에 산책하듯 둘러보기 좋아요.",rv:"카오야이 하루를 마무리하기에 딱 좋은 곳이라는 후기가 많아요. 토끼와 말 먹이 주기도 할 수 있어요.",t:"금·토·일에만 열려요. 주차장 있어요.",warn:1,pid:"ChIJDZr2Wb8tHDERpVKfc0nlvsk",q:"Khaoyai Walking Street"},
+{cat:"market",ko:"카오야이 워킹 스트리트",lo:"Khaoyai Walking Street · 팍청",min:100,km:"팍청",r:4.9,rc:"65",h:"금–일 16:00–22:30",pr:"정보 없음 · 현장 확인",d:"카오야이 여행의 마무리로 좋은 주말 야시장. 시원한 저녁에 산책하듯 둘러보기 좋아요.",rv:"카오야이 하루를 마무리하기에 딱 좋은 곳이라는 후기가 많아요. 토끼와 말 먹이 주기도 할 수 있어요.",t:"금·토·일에만 열려요. 주차장 있어요.",warn:1,pid:"ChIJDZr2Wb8tHDERpVKfc0nlvsk",q:"Khaoyai Walking Street"},
 {cat:"resort",ko:"재스민 레스토랑",lo:"Jasmine Restaurant · 리조트 안",min:0,km:"리조트 안",r:4.4,rc:"177",h:"월–목 07:00–20:00 · 금–일 07:00–22:00",pr:"1인 약 200~400바트 + 서비스차지 10%",d:"골프장 전망이 보이는 리조트 메인 식당. 태국 요리와 서양 요리 메뉴가 다양하고 라운딩 전후로 먹기 편해요.",rv:"초콜릿 빙수가 지금까지 먹어 본 것 중 최고라 2박 동안 네 번이나 갔다는 후기가 있어요.",t:"캐슈넛 치킨 볶음 같은 태국 요리 평이 좋아요. 버거는 아쉬웠다는 후기가 여럿이라 피하는 게 좋아요.",ic:"food",pid:"ChIJc1Zoy8-1HTER9SVokdmiv_E",q:"Jasmine Restaurant Royal Hills Nakhon Nayok"},
 {cat:"resort",ko:"클럽하우스 카페",lo:"Royal Hills Club House",min:0,km:"리조트 안",r:4.2,rc:"148",h:"매일 08:00–18:00",pr:"주변 식당과 비슷한 수준(리뷰 기준)",d:"클럽하우스 안 커피숍. 티오프 전 간단한 식사나 라운딩 후 음료 한 잔 하기 좋아요.",rv:"사리카 지역 바깥 식당보다 음식이 낫고 가격도 합리적이라는 후기가 있어요.",t:"리조트 조식 뷔페는 성인 약 250바트, 아침 7~10시예요(예약 사이트 기준).",ic:"cafe",pid:"ChIJ_7Gz-T-0HTER5j-XqgCMcxc",q:"Royal Hill Resort Club house Nakhon Nayok"},
 {cat:"resort",rk:1,ko:"리조트 부대시설",lo:"수영장 · 사우나 · 승마 · 탁구장",min:0,km:"리조트 안",r:4.4,rc:"3,517",h:"시설마다 다름 · 프런트 문의",pr:"이용 요금은 프런트 문의",d:"야외·실내 수영장과 사우나, 승마, 탁구장이 있어요. 멀리 나가기 싫은 날 리조트 안에서 쉬어 가기 좋아요.",t:"시설 정보는 예약 사이트 기준이에요. 이용 시간과 요금은 프런트에 확인하세요. 평점은 리조트 전체 평점이에요.",ic:"pool",pid:"ChIJu_M7rWq0HTERZ2tL53nQ0Co",q:"Royal Hills Golf Resort & Spa"},
-{cat:"resort",ko:"가드너스 카페",lo:"Gardener's · 호텔 로비 옆",min:0,km:"리조트 안",r:4.0,rc:"6",h:"영업시간 정보 없음 · 프런트 문의",pr:"가격 정보 없음 · 현장 확인",d:"호텔 로비 옆 야외 카페. 아이스크림을 한 스쿱씩 팔고, 생과일 스무디가 시원해요.",rv:"나무 그늘에 해먹과 그네가 있어 사진 찍기 좋고, 근처에서 조랑말·거북이·토끼도 볼 수 있다는 후기가 있어요.",t:"아이와 함께라면 동물 구경하러 들르기 좋아요. 리뷰가 아직 적은 곳이에요.",ic:"icecream",pid:"ChIJd7sjACO1HTERM_fBRBGgezc",q:"Gardener's Royal Hills Nakhon Nayok"},
+{cat:"resort",ko:"가드너스 카페",lo:"Gardener's · 호텔 로비 옆",min:0,km:"리조트 안",r:4.0,rc:"6",h:"영업시간 정보 없음 · 프런트 문의",pr:"정보 없음 · 현장 확인",d:"호텔 로비 옆 야외 카페. 아이스크림을 한 스쿱씩 팔고, 생과일 스무디가 시원해요.",rv:"나무 그늘에 해먹과 그네가 있어 사진 찍기 좋고, 근처에서 조랑말·거북이·토끼도 볼 수 있다는 후기가 있어요.",t:"아이와 함께라면 동물 구경하러 들르기 좋아요. 리뷰가 아직 적은 곳이에요.",ic:"icecream",pid:"ChIJd7sjACO1HTERM_fBRBGgezc",q:"Gardener's Royal Hills Nakhon Nayok"},
 {cat:"spa",ko:"로열 스파",lo:"ROYAL SPA · 리조트 안",min:0,km:"리조트 안",r:5.0,rc:"506",h:"월–수 11:00–22:00 · 목–토 10:00–22:00 · 일 10:00–20:00",pr:"가격 비공개 · 리조트 프런트 문의 037-385-210",d:"리조트 안 스파. 전통 타이·허브·아로마·스웨디시 마사지와 자쿠지, 스크럽까지 있어요.",rv:"18홀 돌고 받기 딱 좋은 스파였고, 압이 완벽해서 인생 마사지였다는 후기가 많아요.",t:"골퍼를 위한 '골퍼 리트릿 마사지(90분)' 프로그램이 있어요. 인기 많아 미리 예약하세요.",ic:"spa",pid:"ChIJySaO1qi1HTER0JOTbOza4Qc",q:"ROYAL SPA Royal Hills Nakhon Nayok"},
-{cat:"spa",ko:"럭키 마사지",lo:"Lucky Health Massage · ลัคกี้ นวดเพื่อสุขภาพ",min:5,km:"2.5km",r:5.0,rc:"56",h:"매일 09:00–21:00",pr:"가격 정보 없음 · 현장 확인",d:"리조트에서 가장 가까운 로컬 마사지숍. 깨끗하고 마사지사가 친절해요.",rv:"목·어깨 마사지 받고 다시 태어난 기분이었다, 2시간 코스를 추천한다는 후기가 있어요.",t:"라운딩 후 뭉친 어깨를 풀기 좋아요.",pid:"ChIJXUvvk2G0HTERxcc8p5iV-18",q:"Lucky Health Massage Nakhon Nayok"},
+{cat:"spa",ko:"럭키 마사지",lo:"Lucky Health Massage · ลัคกี้ นวดเพื่อสุขภาพ",min:5,km:"2.5km",r:5.0,rc:"56",h:"매일 09:00–21:00",pr:"정보 없음 · 현장 확인",d:"리조트에서 가장 가까운 로컬 마사지숍. 깨끗하고 마사지사가 친절해요.",rv:"목·어깨 마사지 받고 다시 태어난 기분이었다, 2시간 코스를 추천한다는 후기가 있어요.",t:"라운딩 후 뭉친 어깨를 풀기 좋아요.",pid:"ChIJXUvvk2G0HTERxcc8p5iV-18",q:"Lucky Health Massage Nakhon Nayok"},
 {cat:"spa",ko:"잉파 마사지",lo:"Ingfah Massage · ร้านนวด อิงฟ้า",min:5,km:"3km",r:4.9,rc:"48",h:"매일 09:00–22:30",pr:"부담 없는 가격(리뷰 기준) · 현장 확인",d:"아기자기한 로컬 마사지숍. 마사지 쿠션이 편하고 서비스가 좋다는 평이에요.",rv:"가격이 저렴하고 근육통이 있으면 꼭 가 보라는 후기, 마사지사 '쿤 안'을 추천하는 후기가 있어요.",t:"밤 10시 반까지 열어서 저녁 먹고 들르기 좋아요.",pid:"ChIJEWfiNwC1HTER-b-hzh5cBjc",q:"ร้านนวด อิงฟ้า นครนายก"},
-{cat:"spa",ko:"스카이 마사지",lo:"Sky Massage · ร้าน นวด สกาย",min:20,km:"11km",r:5.0,rc:"15",h:"매일 09:00–23:00",pr:"가격 정보 없음 · 현장 확인",d:"나콘나욕 시내 쪽 마사지숍. 가게가 깨끗하고 압이 적당하다는 평이에요.",rv:"두 번째 방문인데도 여전히 좋았다, 압이 딱 맞아 정말 편했다는 후기가 있어요.",t:"밤 11시까지 열어요.",pid:"ChIJHwc5WwCxHTERSGNVbjLa0QA",q:"ร้าน นวด สกาย นครนายก"},
-{cat:"spa",ko:"포유 마사지",lo:"For you Massage · ร้านนวด For you",min:25,km:"13km",r:5.0,rc:"81",h:"매일 09:00–23:00 무렵",pr:"가격 정보 없음 · 현장 확인",d:"시내 사거리 근처 마사지숍. 오일 마사지 평이 특히 좋아요.",rv:"오일 마사지가 정말 편안했고 직원들이 세심하게 챙겨 줬다는 후기가 있어요.",t:"시내 카페(28 Days Later)와 묶어 가기 좋아요.",pid:"ChIJA_Q7XACxHTERxZl-JQFMYL4",q:"ร้านนวด For you นครนายก"},
-{cat:"spa",ko:"츤치와 마사지",lo:"Chuen Chiwa · ชื่นชีวา นวดเพื่อสุขภาพ",min:25,km:"14km",r:5.0,rc:"15",h:"영업시간 정보 없음 · 전화 확인",pr:"가격이 좋다는 후기 · 현장 확인",d:"개별 스파룸이 있는 시내 마사지숍. 스크럽, 아로마 마사지, 페이셜까지 받을 수 있어요.",rv:"뭉친 곳을 정확히 찾아 시원하게 풀어 줬고 가격도 괜찮았다는 후기가 있어요.",t:"방문 전 전화로 영업 여부를 확인하세요: 082-826-3289",pid:"ChIJqRKaLgCvHTERnyydyRt8GCQ",q:"ชื่นชีวา นวดเพื่อสุขภาพ นครนายก"},
+{cat:"spa",ko:"스카이 마사지",lo:"Sky Massage · ร้าน นวด สกาย",min:20,km:"11km",r:5.0,rc:"15",h:"매일 09:00–23:00",pr:"정보 없음 · 현장 확인",d:"나콘나욕 시내 쪽 마사지숍. 가게가 깨끗하고 압이 적당하다는 평이에요.",rv:"두 번째 방문인데도 여전히 좋았다, 압이 딱 맞아 정말 편했다는 후기가 있어요.",t:"밤 11시까지 열어요.",pid:"ChIJHwc5WwCxHTERSGNVbjLa0QA",q:"ร้าน นวด สกาย นครนายก"},
+{cat:"spa",ko:"포유 마사지",lo:"For you Massage · ร้านนวด For you",min:25,km:"13km",r:5.0,rc:"81",h:"매일 09:00–23:00 무렵",pr:"정보 없음 · 현장 확인",d:"시내 사거리 근처 마사지숍. 오일 마사지 평이 특히 좋아요.",rv:"오일 마사지가 정말 편안했고 직원들이 세심하게 챙겨 줬다는 후기가 있어요.",t:"시내 카페(28 Days Later)와 묶어 가기 좋아요.",pid:"ChIJA_Q7XACxHTERxZl-JQFMYL4",q:"ร้านนวด For you นครนายก"},
+{cat:"spa",ko:"츤치와 마사지",lo:"Chuen Chiwa · ชื่นชีวา นวดเพื่อสุขภาพ",min:25,km:"14km",r:5.0,rc:"15",h:"영업시간 정보 없음 · 전화 확인",pr:"저렴하다는 후기 · 현장 확인",d:"개별 스파룸이 있는 시내 마사지숍. 스크럽, 아로마 마사지, 페이셜까지 받을 수 있어요.",rv:"뭉친 곳을 정확히 찾아 시원하게 풀어 줬고 가격도 괜찮았다는 후기가 있어요.",t:"방문 전 전화로 영업 여부를 확인하세요: 082-826-3289",pid:"ChIJqRKaLgCvHTERnyydyRt8GCQ",q:"ชื่นชีวา นวดเพื่อสุขภาพ นครนายก"},
 {cat:"food",ko:"크루아 사리카",lo:"Krua Sarika · ครัวสาริกา",min:5,km:"3km",r:4.5,rc:"1,379",h:"매일 10:00–21:30",d:"현지인이 많이 찾는 태국·이산 요리집. 음식이 빨리 나오고 저녁엔 라이브 음악이 있어요.",t:"정말 매운 편이라 주문할 때 덜 맵게 요청하세요. 에어컨 룸과 넓은 주차장 있음.",pid:"ChIJlYGAHHW1HTER8n2ZTas-qZ0",q:"Krua Sarika Nakhon Nayok"},
 {cat:"food",ko:"림클롱 by 매셰프 골프",lo:"Rim Khlong · ร้านอาหารริมคลอง",min:15,km:"8km",r:4.8,rc:"74",h:"화–일 08:00–15:00 (월 휴무)",d:"요리 경연 프로그램에 나온 셰프의 운하 옆 작은 식당. 한 접시 40~50바트 정도로 저렴해요.",t:"레드커리 크리스피 포크 볶음이 인기. 테이블이 작아 10명 넘는 단체는 어려워요.",pid:"ChIJOa1otnezHTERVq-E4HJ0Sw8",q:"ร้านอาหารริมคลอง แม่เชฟกอล์ฟ"},
 {cat:"food",ko:"크루아 코몽",lo:"Krua Khomong · ครัวโขมง",min:20,km:"9km",r:4.8,rc:"965",h:"10:00–20:30 (화 휴무)",d:"논과 전통 벼농사 체험 정원 속 식당. 바비큐 립 모둠과 스테이크가 맛있다는 평이에요.",t:"식사 후 논길 산책과 2층 옛 생활용품 전시도 둘러보세요.",pid:"ChIJU7W9PhizHTERFyLUNmb0I7A",q:"Krua Khomong Nakhon Nayok"},
@@ -293,11 +380,11 @@ const P=[
 {cat:"trip",ko:"카오야이 국립공원",lo:"Khao Yai National Park",min:60,km:"남쪽 입구",r:4.5,rc:"17,427",h:"매일 06:00–18:00",d:"태국 최초의 국립공원이자 유네스코 세계유산. 사슴, 원숭이, 운 좋으면 야생 코끼리도 만나요.",t:"입장료는 현금만 받아요. 헤우나록 폭포는 2026년 10~11월 다리 파손으로 길이 막혔다는 후기가 있어 확인이 필요해요.",warn:1,ic:"park",pid:"ChIJ10MhX0kqHDER_CvyxA9QSwE",q:"Khao Yai National Park"},
 {cat:"trip",ko:"PB 밸리 카오야이 와이너리",lo:"PB Valley Khaoyai Winery",min:90,km:"팍청",r:4.2,rc:"2,805",h:"매일 09:00–20:00",d:"산을 배경으로 포도밭이 펼쳐진 태국 와이너리. 셔틀로 포도밭을 도는 투어가 있어요.",t:"투어+시음 3잔 약 380바트(리뷰 기준). 투어 시간이 정해져 있어 예약 추천. 화덕 피자 맛집.",ic:"wine",pid:"ChIJf7cgJxzOHTERR743AC-_tM4",q:"PB Valley Khaoyai Winery"},
 {cat:"trip",ko:"프리모 피아자",lo:"Primo Piazza Khaoyai",min:90,km:"팍청",r:4.1,rc:"5,518",h:"매일 09:00–18:00",d:"이탈리아 토스카나 마을을 옮겨 놓은 듯한 테마 공간. 알파카·양 먹이 주기 체험이 있어요.",t:"입장료 약 200바트(리뷰 기준). 한 시간이면 충분해서 다른 곳과 묶어 가세요.",ic:"village",pid:"ChIJaw48ZDbNHTERjEjsqEdMDt8",q:"Primo Piazza Khaoyai"},
-{cat:"trip",ko:"라고 디 카오야이",lo:"Lago di Khao Yai",min:90,km:"팍청",r:4.8,rc:"1,193",h:"매일 09:00–17:00",d:"언덕 위 정원 카페. 주차장에서 카페 트럭을 타고 올라가는 길부터 재미있어요.",t:"카페만 이용하면 무료, 정원은 유료예요. 라떼 평이 아주 좋아요.",ic:"cafe",pid:"ChIJCaEtT6HNHTERKIHKZtNccMU",q:"Lago di Khao Yai"},
+{cat:"cafe",ko:"라고 디 카오야이",lo:"Lago di Khao Yai",min:90,km:"팍청",r:4.8,rc:"1,193",h:"매일 09:00–17:00",d:"언덕 위 정원 카페. 주차장에서 카페 트럭을 타고 올라가는 길부터 재미있어요.",t:"카페만 이용하면 무료, 정원은 유료예요. 라떼 평이 아주 좋아요.",ic:"cafe",pid:"ChIJCaEtT6HNHTERKIHKZtNccMU",q:"Lago di Khao Yai"},
 {cat:"trip",ko:"홋카이도 플라워 파크",lo:"Hokkaido Flower Park Khaoyai",min:100,km:"팍청",r:4.5,rc:"4,749",h:"매일 07:30–18:00",d:"계절 꽃밭과 일본풍 건물이 있는 대형 정원. 산 전망 포토존이 많아요.",t:"입장료 약 150바트, 음료 할인권 포함(리뷰 기준). 평일 방문 추천.",ic:"flower",pid:"ChIJO781u94zHDERqvVRv2XJLV8",q:"Hokkaido Flower Park Khaoyai"},
-{cat:"trip",ko:"초콜릿 팩토리 카오야이",lo:"The Chocolate Factory Khao Yai",min:100,km:"팍청",r:4.4,rc:"8,853",h:"매일 10:30–21:30",d:"자체 초콜릿 디저트와 이탈리안·태국 요리를 함께 하는 레스토랑. 카오야이 저녁 코스로 좋아요.",t:"늦게까지 열어서 당일치기 마지막 코스로 추천해요.",ic:"food",pid:"ChIJqcNUoY8rHDER2qUMylBf8SM",q:"The Chocolate Factory Khao Yai"}
+{cat:"food",ko:"초콜릿 팩토리 카오야이",lo:"The Chocolate Factory Khao Yai",min:100,km:"팍청",r:4.4,rc:"8,853",h:"매일 10:30–21:30",d:"자체 초콜릿 디저트와 이탈리안·태국 요리를 함께 하는 레스토랑. 카오야이 저녁 코스로 좋아요.",t:"늦게까지 열어서 당일치기 마지막 코스로 추천해요.",ic:"food",pid:"ChIJqcNUoY8rHDER2qUMylBf8SM",q:"The Chocolate Factory Khao Yai"}
 ];
-const CO=["food","resort","market","cafe","see","store","trip","spa"];
+const CO=["food","korean","resort","market","cafe","bar","see","store","trip","spa"];
 const IC={
 food:'<ellipse cx="24" cy="32" rx="21" ry="10" fill="#ffffff"/><ellipse cx="24" cy="31" rx="17" ry="7.5" fill="#eef3f2"/><path d="M8 30c0-8 6-13 12-13s9 5 9 11c-6 4-15 5-21 2z" fill="#fffdf6"/><path d="M11 27c2-2 4-1 5 0M15 23c2-1 4 0 5 1M19 27c2-1 3 0 4 1" stroke="#e8e2d2" stroke-width="1.3" fill="none" stroke-linecap="round"/><g fill="#a0522d"><rect x="25" y="25" width="5" height="4" rx="1.5" transform="rotate(-15 27 27)"/><rect x="30" y="22" width="5" height="4" rx="1.5" transform="rotate(20 32 24)"/><rect x="34" y="27" width="5" height="4" rx="1.5" transform="rotate(-10 36 29)"/><rect x="28" y="29" width="5" height="4" rx="1.5" transform="rotate(25 30 31)"/><rect x="37" y="22" width="4" height="3.5" rx="1.5"/></g><g fill="#2fa85a"><ellipse cx="33" cy="20" rx="3" ry="1.6" transform="rotate(-30 33 20)"/><ellipse cx="27" cy="23" rx="2.6" ry="1.4" transform="rotate(30 27 23)"/><ellipse cx="40" cy="28" rx="2.6" ry="1.4" transform="rotate(-50 40 28)"/></g><g fill="#e2457a"><rect x="32" y="27" width="3" height="1.6" rx=".8"/><rect x="24" y="30" width="3" height="1.6" rx=".8" transform="rotate(30 25 31)"/></g><path d="M14 14c-5 1-7 6-4 9 2 3 8 3 11 1 3-3 2-8-1-10-2-1-4-1-6 0z" fill="#ffffff"/><circle cx="15.5" cy="18.5" r="3.6" fill="#ffc233"/><circle cx="14.5" cy="17.5" r="1.1" fill="#fff8d6"/>',
 cafe:'<ellipse cx="22" cy="40" rx="16" ry="3" fill="#7a5230" opacity=".35"/><path d="M8 18h28v10c0 8-6 12-14 12S8 36 8 28z" fill="#fff"/><path d="M36 21c6 0 6 9 0 9" stroke="#fff" stroke-width="3.5" fill="none"/><ellipse cx="22" cy="18" rx="14" ry="3.5" fill="#8a5a2b"/><path d="M19 17c0-2 3-2 3 0 0-2 3-2 3 0 0 2-3 3-3 3s-3-1-3-3z" fill="#fff6e4"/><path d="M16 12c-2-3 2-4 0-7M24 12c-2-3 2-4 0-7" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>',
@@ -313,6 +400,8 @@ trip:'<circle cx="36" cy="12" r="6" fill="#ffd95a"/><path d="M2 42l14-24 10 14 6
 park:'<path d="M2 42l14-24 10 14 6-8 14 18z" fill="#3f9e72"/><rect x="31" y="28" width="4" height="14" fill="#7a5230"/><circle cx="33" cy="24" r="8" fill="#2fa85a"/><ellipse cx="14" cy="36" rx="8" ry="5" fill="#90a4ae"/><rect x="8" y="38" width="3" height="5" fill="#90a4ae"/><rect x="16" y="38" width="3" height="5" fill="#90a4ae"/><path d="M7 34c-4 0-4 6-2 8" stroke="#90a4ae" stroke-width="2.5" fill="none"/>',
 wine:'<path d="M14 6h14c0 10-2 16-7 16S14 16 14 6z" fill="#fff"/><path d="M15 12h12c-1 6-3 9-6 9s-5-3-6-9z" fill="#a8305a"/><path d="M21 22v14M15 38h12" stroke="#fff" stroke-width="3" stroke-linecap="round"/><g fill="#7b4fa3"><circle cx="34" cy="26" r="4"/><circle cx="40" cy="26" r="4"/><circle cx="37" cy="32" r="4"/><circle cx="31" cy="32" r="4"/><circle cx="34" cy="38" r="4"/></g><path d="M37 22l2-6" stroke="#2fa85a" stroke-width="2"/>',
 flower:'<path d="M24 26v18" stroke="#2fa85a" stroke-width="3"/><path d="M24 36c-6 0-9-4-9-6 4 0 8 2 9 6z" fill="#2fa85a"/><g fill="#ff9fb8"><circle cx="24" cy="12" r="6"/><circle cx="16" cy="19" r="6"/><circle cx="32" cy="19" r="6"/><circle cx="19" cy="27" r="6"/><circle cx="29" cy="27" r="6"/></g><circle cx="24" cy="20" r="5" fill="#ffc233"/>',
+bar:'<path d="M10 8h28L24 26z" fill="#fff"/><path d="M14 12h20l-10 11z" fill="#ff7a5c"/><path d="M24 26v14M16 42h16" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="33" cy="10" r="5" fill="#ffd95a"/><path d="M33 10L28 13" stroke="#2fa85a" stroke-width="2"/><path d="M30 6l8-4" stroke="#e2457a" stroke-width="2" stroke-linecap="round"/>',
+korean:'<ellipse cx="24" cy="40" rx="16" ry="3" fill="#0c2624" opacity=".2"/><path d="M6 22h36c0 10-8 18-18 18S6 32 6 22z" fill="#3a3a3a"/><path d="M6 22h36" stroke="#555" stroke-width="2"/><ellipse cx="24" cy="22" rx="17" ry="5" fill="#fffdf6"/><path d="M10 21l6-3 4 3z" fill="#2fa85a"/><path d="M30 19l6 1-3 3z" fill="#ff7a5c"/><path d="M14 24l5-1 1 3z" fill="#a0522d"/><path d="M28 24l6 0-2 2z" fill="#ffc233"/><ellipse cx="24" cy="20" rx="5" ry="3.5" fill="#fff"/><circle cx="24" cy="20" r="2.2" fill="#ffc233"/><path d="M34 6l-6 14M38 7l-7 13" stroke="#c0c0c0" stroke-width="2" stroke-linecap="round"/>',
 village:'<rect x="8" y="20" width="16" height="22" fill="#ffb38a"/><path d="M6 20l10-10 10 10z" fill="#e2457a"/><rect x="26" y="14" width="14" height="28" fill="#ffd6a8"/><path d="M24 14l9-8 9 8z" fill="#d9573c"/><rect x="13" y="30" width="6" height="12" fill="#7a5230"/><rect x="30" y="20" width="6" height="6" fill="#c9f3f6"/>'};
 IC.spa_=IC.spa;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -329,12 +418,67 @@ const draw=()=>{const base=pool();
 document.querySelectorAll("#bar button").forEach(b=>{const k=b.dataset.f;b.disabled=k!=="all"&&!base.some(p=>p.cat===k);b.setAttribute("aria-pressed",k===f)});
 const L=base.filter(p=>f==="all"||p.cat===f).sort((a,b)=>{const v=$("sort").value;return CO.indexOf(a.cat)-CO.indexOf(b.cat)||(v==="rate"?b.r-a.r||a.min-b.min:a.min-b.min||(a.rk||0)-(b.rk||0)||b.r-a.r)});
 $("htitle").innerHTML=`${TT[lim]} ${base.length}곳`;
-$("grid").innerHTML=L.length?L.map(p=>`<article class="card" style="--c:${C[p.cat].c}"><div class="top"><span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48">${IC[p.ic||p.cat]||IC.trip}</svg></span><div class="ttl"><span class="tag">${C[p.cat].n}</span><h3>${esc(p.ko)}</h3><div class="local">${esc(p.lo)}</div></div><div class="time"><b>${tm(p.min)}</b><span>${esc(p.km)}</span></div></div><p>${esc(p.d)}</p><div class="meta"><span>평점 <b>${p.r}</b> (${p.rc})</span><span>${esc(p.h)}</span></div>${p.pr?`<div class="price">가격 <b>${esc(p.pr)}</b></div>`:""}${p.rv?`<div class="rv">${esc(p.rv)}</div>`:""}<div class="tip${p.warn?" warn":""}">${esc(p.t)}</div><a class="mapbtn" href="${url(p)}" target="_blank" rel="noopener">구글 지도에서 보기</a></article>`).join(""):`<div class="empty">이 시간 안에는 해당하는 곳이 없어요. 시간을 늘려 보세요.</div>`};
+$("grid").innerHTML=L.length?L.map(p=>`<article class="card" style="--c:${C[p.cat].c}"><div class="top"><span class="ic" aria-hidden="true"><svg viewBox="0 0 48 48">${IC[p.ic||p.cat]||IC.trip}</svg></span><div class="ttl"><span class="tag">${C[p.cat].n}</span><h3>${esc(p.ko)}</h3><div class="local">${esc(p.lo)}</div></div><div class="time"><b>${tm(p.min)}</b><span>${esc(p.km)}</span></div></div>${p.d?`<p>${esc(p.d)}</p>`:""}<div class="meta"><span>평점 <b>${p.r}</b> (${p.rc})</span><span>${esc(p.h)}</span></div>${p.pr?`<div class="price">가격 <b>${esc(p.pr)}</b></div>`:""}${p.rv?`<div class="rv">${esc(p.rv)}</div>`:""}<div class="tip${p.warn?" warn":""}">${esc(p.t)}</div><a class="mapbtn" href="${url(p)}" target="_blank" rel="noopener">구글 지도에서 보기</a></article>`).join(""):`<div class="empty">이 시간 안에는 해당하는 곳이 없어요. 시간을 늘려 보세요.</div>`};
 $("bar").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;f=b.dataset.f;draw()});
 $("sort").addEventListener("change",draw);
-const go=()=>{if(!lim){$("cnt").innerHTML="<b>시간을 먼저 골라 주세요!</b>";tb[0].focus();return}f="all";draw();$("sheet").scrollTop=0;document.body.classList.add("go");setTimeout(()=>$("back").focus({preventScroll:true}),1100)};
+
+const CS=[
+{c:"#9fe6d8",ti:"라운딩 후 반나절 힐링 코스",sh:"반나절 힐링",who:"오후 · 약 5시간 · 누구나",d:"라운딩 끝나고 멀리 가지 않고 가볍게 즐기는 코스예요.",s:[["13:00","재스민 레스토랑","골프장 전망 보며 점심, 디저트로 초콜릿 빙수"],["14:30","쿤단 쁘라칸촌 댐","롱테일 보트로 폭포 세 곳 둘러보기 (약 200바트)"],["16:30","나이후아 카페","3층 전망대에서 시원한 음료 한잔"],["18:00","로열 스파","리조트로 돌아와 타이 마사지로 마무리"]],tip:"보트 투어는 계단이 많아요. 편한 신발을 챙기세요."},
+{c:"#ffc233",ti:"폭포 & 로컬 맛집 하루 코스",sh:"폭포 & 맛집",who:"하루 · 모두 차로 10분 안 · 친구·동료",d:"리조트 근처 폭포 두 곳과 현지인 맛집을 여유롭게 도는 코스예요.",s:[["09:30","왕따끄라이 폭포","아침 일찍 거목 사이 계곡에서 발 담그기"],["12:00","크루아 사리카","매콤한 태국·이산 요리로 점심 (덜 맵게 요청 가능)"],["14:00","사리카 폭포","여러 단 폭포에서 오후 물놀이, 17시 마감"],["16:30","나이후아 카페","리조트 바로 옆 정원 카페에서 쉬기"],["19:00","사리카 린통 브루어리","수제 맥주와 피자로 저녁 (화요일 휴무)"]],tip:"모든 장소가 리조트에서 차로 10분 안이라 이동이 편해요. 폭포에서 물놀이하려면 갈아입을 옷과 수건을 챙기세요."},
+
+
+{c:"#ffb0c8",ti:"나콘나욕 시내 저녁 코스",sh:"시내 저녁",who:"오후~밤 · 약 6시간 · 먹방 좋아하는 분",d:"카페에서 쉬다가 시장 구경하고 바에서 마무리하는 코스예요.",s:[["15:00","반아깟디 커피 & 갤러리","나무 그늘 아래 커피와 코코넛 파이"],["17:00","짬쭈리 마켓","큰 레인트리 아래 노점 구경과 간식"],["18:30","나콘나욕 나이트 마켓","저녁거리 사 먹으며 현지 분위기 즐기기"],["20:30","스칼라 바 & 비스트로","라이브 음악과 함께 한잔"]],tip:"월·목요일이라면 나콘나욕 플리마켓(16~20시)도 들러 보세요."},
+{c:"#ffb38a",ti:"카오야이 당일치기 코스",sh:"카오야이 당일치기",who:"하루 · 차로 이동 · 가족·커플",d:"아침 일찍 출발해 카오야이를 하루 꽉 채워 즐기는 코스예요.",s:[["07:00","카오야이 국립공원","이른 아침이 동물을 만날 확률이 높아요. 입장료는 현금만"],["11:00","부콜릭 카오야이","호숫가 카페에서 쉬며 동물 먹이 주기 (수요일 휴무)"],["13:00","초콜릿 팩토리 카오야이","파스타·스테이크 점심과 초콜릿 디저트"],["15:30","PB 밸리 카오야이 와이너리","포도밭 투어와 와인 시음, 화덕 피자로 이른 저녁"]],tip:"리조트에서 카오야이까지 편도 1시간 반 이상 걸려요. 와이너리 투어는 시간이 정해져 있어 미리 예약하세요. 금~일요일이라면 저녁에 카오야이 워킹 스트리트도 좋아요."},
+
+{c:"#b9e8ff",ti:"리조트에서 푹 쉬는 코스",sh:"리조트 휴식",who:"하루 · 걸어서 · 비 오는 날 추천",d:"멀리 나가기 싫은 날, 리조트 안에서만 즐기는 코스예요.",s:[["07:30","클럽하우스 카페","느긋하게 아침 식사 (조식 뷔페 약 250바트)"],["10:00","리조트 부대시설","수영장과 사우나에서 휴식"],["14:00","가드너스 카페","해먹에 누워 아이스크림, 동물 구경"],["16:00","로열 스파","골퍼 리트릿 마사지(90분)로 근육 풀기"],["18:30","재스민 레스토랑","골프장 노을 보며 저녁"]],tip:"로열 스파는 인기가 많아요. 아침에 미리 예약해 두세요."}
+];
+const GEO={"ChIJc1Zoy8-1HTER9SVokdmiv_E":[14.32,101.2741],"ChIJx996vL-0HTERRylsz_bchsU":[14.3141,101.3213],"ChIJJbUk_eO1HTERUu3mExU_s9c":[14.3129,101.2871],"ChIJySaO1qi1HTER0JOTbOza4Qc":[14.318,101.2749],"ChIJmQyvigO0HTERYnKVzzi1btM":[14.3088,101.2554],"ChIJOa1otnezHTERVq-E4HJ0Sw8":[14.2517,101.2582],"ChIJK3YnnPu0HTER6XpJI0RZPYc":[14.3356,101.3062],"ChIJ78UwihSxHTER5etTPHnK-ts":[14.2706,101.227],"ChIJlYGAHHW1HTER8n2ZTas-qZ0":[14.3157,101.298],"ChIJ2cQf_o61HTERRP9gJ0TBZQc":[14.3173,101.3011],"ChIJRV4jnsGxHTERwuBYQ_e7Hqs":[14.2077,101.2384],"ChIJV6gn31qxHTERPlcCBG9x_Dc":[14.1973,101.2163],"ChIJkVNJIymuHTERhz2y1ToVrig":[14.2026,101.2145],"ChIJDxpbYSquHTERo_K-ArDMnZA":[14.2064,101.2103],"ChIJ10MhX0kqHDER_CvyxA9QSwE":[14.5078,101.379],"ChIJ6wKSsKssHDERGm3F-N_jT8w":[14.6555,101.3477],"ChIJf7cgJxzOHTERR743AC-_tM4":[14.5756,101.2347],"ChIJnUBKNywxHDERWhB9IHo1Fxc":[14.5136,101.4499],"ChIJqcNUoY8rHDER2qUMylBf8SM":[14.5622,101.4058],"ChIJ_7Gz-T-0HTER5j-XqgCMcxc":[14.3196,101.2749],"ChIJu_M7rWq0HTERZ2tL53nQ0Co":[14.32,101.274],"ChIJd7sjACO1HTERM_fBRBGgezc":[14.3186,101.2752]};
+const HOME=[14.32,101.274];
+const km=(a,b)=>{const R=6371,r=Math.PI/180,dl=(b[0]-a[0])*r,dg=(b[1]-a[1])*r,x=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dg/2)**2;return 2*R*Math.asin(Math.sqrt(x))};
+const leg=d=>d<0.4?"걸어서":`차로 약 ${Math.max(5,Math.round(d*1.35/45*60/5)*5)}분`;
+const mapSVG=(c,ps)=>{const pts=ps.map(p=>p&&GEO[p.pid]).filter(Boolean);if(!pts.length)return "";
+ const all=[HOME,...pts];const la=all.map(p=>p[0]),lo=all.map(p=>p[1]);const k=Math.cos(14.3*Math.PI/180);
+ let x0=Math.min(...lo),x1=Math.max(...lo),y0=Math.min(...la),y1=Math.max(...la);
+ const W=600,H=440,pad=56;const sp=Math.max((x1-x0)*k/(W-2*pad),(y1-y0)/(H-2*pad),0.00002);
+ const cx=(x0+x1)/2,cy=(y0+y1)/2;const X=g=>W/2+(g-cx)*k/sp,Y=a=>H/2-(a-cy)/sp;
+ const P2=all.map(p=>[X(p[1]),Y(p[0])]);const OFF=[[0,0],[34,0],[34,34],[0,34],[-34,34],[-34,0],[-34,-34],[0,-34],[34,-34],[68,0],[68,34],[0,68],[-68,0]];for(let a=1;a<P2.length;a++){const o=P2[a].slice();for(const d of OFF){const c=[o[0]+d[0],o[1]+d[1]];if(c[0]<20||c[0]>W-20||c[1]<20||c[1]>H-20)continue;if(P2.slice(0,a).every(q=>Math.hypot(q[0]-c[0],q[1]-c[1])>=31)){P2[a]=c;break}}}
+ const tiny=km([y0,x0],[y1,x1])<0.5;if(tiny)return "";
+ const kmPer100=100*sp*111.32;const bar=[0.2,0.5,1,2,5,10,20,50].find(v=>v>=kmPer100*0.5)||kmPer100;const bw=bar/(sp*111.32);
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(c.ti)} 동선 지도"><rect width="${W}" height="${H}" rx="16" fill="#e4f4ea"/>`;
+ for(let i=1;i<6;i++)s+=`<path d="M0 ${i*H/6}H${W}M${i*W/6} 0V${H}" stroke="#d2eadb" stroke-width="1"/>`;
+ s+=`<g fill="#cfe9d8"><ellipse cx="90" cy="70" rx="80" ry="34"/><ellipse cx="520" cy="380" rx="90" ry="38"/></g>`;
+ if(!tiny){s+=`<polyline points="${P2.map(p=>p.map(v=>v.toFixed(1)).join(",")).join(" ")}" fill="none" stroke="#0c2624" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 10" opacity=".7"/>`;
+  s+=`<polyline points="${[P2[P2.length-1],P2[0]].map(p=>p.map(v=>v.toFixed(1)).join(",")).join(" ")}" fill="none" stroke="#0c2624" stroke-width="2" stroke-dasharray="2 8" opacity=".3"/>`}
+ s+=`<g transform="translate(${P2[0][0].toFixed(1)} ${P2[0][1].toFixed(1)})"><circle r="17" fill="#005f56"/><path d="M-3 9V-10l11 4-11 4" stroke="#fff" stroke-width="2.5" fill="#ffc233" stroke-linejoin="round"/></g>`;
+ if(tiny){s+=`<text x="${W/2}" y="${H-28}" text-anchor="middle" font-size="18" fill="#0c2624">모두 리조트 안이라 걸어서 이동해요</text>`}
+ else{const vp=ps.filter(p=>p&&GEO[p.pid]);const taken=P2.map(q=>[q[0]-16,q[1]-16,q[0]+16,q[1]+16]);
+ const BO=[[20,-50],[20,8],[-60,-50],[-60,8],[-20,-66],[-20,22]];
+ P2.slice(1).forEach((p,i)=>{const pl=vp[i];if(!pl)return;let bx=null;for(const d of BO){const x=p[0]+d[0],y=p[1]+d[1];if(x<4||x+40>W-4||y<4||y+40>H-4)continue;const r=[x,y,x+40,y+40];if(taken.every(q=>r[2]<q[0]||r[0]>q[2]||r[3]<q[1]||r[1]>q[3])){bx=[x,y];taken.push(r);break}}
+  if(bx){const qx=Math.max(bx[0],Math.min(p[0],bx[0]+40)),qy=Math.max(bx[1],Math.min(p[1],bx[1]+40));s+=`<path d="M${p[0].toFixed(1)} ${p[1].toFixed(1)}L${qx.toFixed(1)} ${qy.toFixed(1)}" stroke="#0c2624" stroke-width="1.5"/>`}
+  if(bx)s+=`<g><rect x="${bx[0].toFixed(1)}" y="${bx[1].toFixed(1)}" width="40" height="40" rx="10" fill="${C[pl.cat].c}" stroke="#0c2624" stroke-width="1.5"/><svg x="${(bx[0]+4).toFixed(1)}" y="${(bx[1]+4).toFixed(1)}" width="32" height="32" viewBox="0 0 48 48">${IC[pl.ic||pl.cat]||IC.trip}</svg></g>`});
+ P2.slice(1).forEach((p,i)=>{s+=`<g transform="translate(${p[0].toFixed(1)} ${p[1].toFixed(1)})"><circle r="15" fill="${c.c}" stroke="#0c2624" stroke-width="2.5"/><text y="6" text-anchor="middle" font-size="16" fill="#0c2624">${i+1}</text></g>`})}
+ const lx=P2[0][0]>W-150?P2[0][0]-24:P2[0][0]+24;const anc=P2[0][0]>W-150?"end":"start";
+ const LC=[[0,36,"middle"],[0,-26,"middle"],[24,6,"start"],[-24,6,"end"]].map(([dx,dy,an])=>{const x=P2[0][0]+dx,y=P2[0][1]+dy;const x0=an==="middle"?x-55:an==="start"?x:x-110,x1=x0+110;const hit=P2.slice(1).some(q=>q[0]>x0-16&&q[0]<x1+16&&Math.abs(q[1]-(y-5))<22);const out=x0<6||x1>W-6||y<20||y>H-10;return {x,y,an,bad:hit||out}});const L=LC.find(c=>!c.bad)||LC[0];
+ s+=`<text x="${L.x.toFixed(1)}" y="${L.y.toFixed(1)}" text-anchor="${L.an}" font-size="15" fill="#005f56" paint-order="stroke" stroke="#e4f4ea" stroke-width="4">로열 힐스 (출발)</text>`;
+ if(!tiny)s+=`<g transform="translate(24 ${H-24})"><path d="M0 0H${bw.toFixed(1)}" stroke="#0c2624" stroke-width="3"/><path d="M0 -5V5M${bw.toFixed(1)} -5V5" stroke="#0c2624" stroke-width="2"/><text x="${(bw/2).toFixed(1)}" y="-9" text-anchor="middle" font-size="13" fill="#0c2624">${bar}km</text></g>`;
+ s+=`<g transform="translate(${W-32} 34)"><path d="M0 -16L7 4H-7Z" fill="#0c2624"/><text y="20" text-anchor="middle" font-size="13" fill="#0c2624">N</text></g></svg>`;
+ let prev=HOME,flow=`<li><b>로열 힐스</b> 출발</li>`;ps.forEach((p,i)=>{const g=p&&GEO[p.pid];const d=g?km(prev,g):0;flow+=`<li><span class="lg">${g?leg(d):""}</span><b><i style="background:${c.c}">${i+1}</i>${esc(c.s[i][1])}</b></li>`;if(g)prev=g});
+ const back=km(prev,HOME);if(!tiny)flow+=`<li><span class="lg">${leg(back)}</span><b>로열 힐스 도착</b></li>`;
+ return `<aside class="cmap"><h4>코스 동선</h4>${s}<ol class="flow">${flow}</ol><p class="mnote">지도는 실제 위치를 단순하게 그린 그림이에요. 이동 시간은 직선거리로 계산한 대략적인 값이에요.</p></aside>`};
+const byName=n=>P.find(p=>p.ko===n);
+const mq=p=>p?`${encodeURIComponent(p.q)}`:"";
+const renderC=k=>{$("cchips").innerHTML=CS.map((c,n)=>`<button data-k="${n}" aria-pressed="${n===k}">${esc(c.sh)}</button>`).join("");$("courses").innerHTML=[CS[k]].map(c=>{const ps=c.s.map(s=>byName(s[1]));
+ const stops=ps.filter(Boolean);const dest=stops[stops.length-1];const wps=stops.slice(0,-1).map(p=>p.q).join("|");
+ const route=`https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent("Royal Hills Golf Resort & Spa")}&destination=${mq(dest)}&waypoints=${encodeURIComponent(wps)}&travelmode=driving`;
+ const mp=mapSVG(c,ps);document.body.classList.toggle("solo",!mp);return `<div class="cwrap${mp?"":" solo"}"><article class="course" style="--cc:${c.c}"><div class="chd"><div class="who2">${esc(c.who)}</div><h3>${esc(c.ti)}</h3><p>${esc(c.d)}</p></div><div class="hline"><ol class="hsteps">${c.s.map((s,i)=>`<li><span class="ht">${s[0]}</span><span class="hd">${i+1}</span><span class="hn">${esc(s[1])}</span></li>`).join("")}</ol></div><ol class="desc">${c.s.map((s,i)=>{const p=ps[i];return `<li><span class="dn">${i+1}</span><div>${p?`<a href="${url(p)}" target="_blank" rel="noopener">${esc(s[1])}</a>`:`<b>${esc(s[1])}</b>`}<span class="nt">${esc(s[2])}</span></div></li>`}).join("")}</ol><div class="ctip">${esc(c.tip)}</div><a class="mapbtn" href="${route}" target="_blank" rel="noopener">코스 전체 길찾기</a></article>${mp}</div>`}).join("")};
+$("cpick").innerHTML=CS.map((c,n)=>`<button data-k="${n}"><i style="background:${c.c}"></i><span><b><span class="lt">${esc(c.ti)}</span><span class="sht">${esc(c.sh)}</span></b><small>${esc(c.who)}</small></span></button>`).join("");
+$("cbtn").addEventListener("click",()=>{const p=$("cpick"),o=p.hidden;p.hidden=!o;$("box").classList.toggle("open",o);$("cbtn").setAttribute("aria-expanded",o);if(o)p.querySelector("button").focus({preventScroll:true})});
+const openC=k=>{renderC(k);setTimeout(()=>{const s=$("cchips").querySelector("[aria-pressed=true]");s&&s.scrollIntoView({inline:"center",block:"nearest"})},900);$("htitle").innerHTML="이런 <em>코스</em>로 가면 좋아요";document.body.classList.add("course");$("sheet").scrollTop=0;document.body.classList.add("go");setTimeout(()=>$("back").focus({preventScroll:true}),1100)};
+$("cpick").addEventListener("click",e=>{const b=e.target.closest("button");if(b)openC(+b.dataset.k)});
+$("cchips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;renderC(+b.dataset.k);$("sheet").scrollTop=0;const s=$("cchips").querySelector("[aria-pressed=true]");s&&s.scrollIntoView({inline:"center",block:"nearest"})});
+const go=()=>{document.body.classList.remove("course","solo");if(!lim){$("cnt").innerHTML="<b>시간을 먼저 골라 주세요!</b>";tb[0].focus();return}f="all";draw();$("sheet").scrollTop=0;document.body.classList.add("go");setTimeout(()=>$("back").focus({preventScroll:true}),1100)};
 $("vroom").addEventListener("click",go);
-$("back").addEventListener("click",()=>{document.body.classList.remove("go");setTimeout(()=>$("vroom").focus({preventScroll:true}),700)});
+$("back").addEventListener("click",()=>{document.body.classList.remove("go");setTimeout(()=>document.body.classList.remove("course","solo"),700);setTimeout(()=>$("vroom").focus({preventScroll:true}),700)});
 setT(null);draw();
 }
 </script>
