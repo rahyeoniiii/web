@@ -8,7 +8,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-@font-face{font-family:"DDIM Hand";src:url("fonts/LeeSeoyun.woff") format("woff");font-display:swap}
+@font-face{font-family:"DDIM Hand";src:url("fonts/GangwonEduAll-Bold.woff") format("woff");font-display:swap}
+@font-face{font-family:"DDIM Body";src:url("fonts/GangwonEduAll-Light.woff") format("woff");font-display:swap}
 /* VOICE everyday travel, cute and bright
    IDEA a cartoon tropical beach postcard; a little yellow car waits to drive you out
    PICTURE full-screen illustrated sea, sand, palms and a cute car; a time picker box floats on it
@@ -18,13 +19,14 @@
 :root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light;--bg:#ffffff;--ink:#0c2624;--soft:#3f5a57;--jade:#007a6e;--deep:#005f56;--mango:#ffc233;--orchid:#c92d62;--card:#eef8f6;--line:#cfe7e2}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%;margin:0}
-body{background:#bfeaf0;color:var(--ink);font:17px/1.65 "DDIM Hand","Noto Sans KR",system-ui,sans-serif;overflow:hidden}
+body{background:#bfeaf0;color:var(--ink);font:17px/1.65 "DDIM Body","Noto Sans KR",system-ui,sans-serif;overflow:hidden}
 body{word-break:keep-all;overflow-wrap:break-word}
 h1,h2,h3{line-height:1.15;letter-spacing:-.01em;text-wrap:balance;margin:0}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<div class="photo" aria-hidden="true"></div>
 
 <style>
 .scene{position:fixed;inset:0;width:100%;height:100%}
@@ -165,24 +167,22 @@ body.course #tbar{display:none}
 </style>
 <main class="box" id="box">
  <div class="fruits" aria-hidden="true">
-  <svg viewBox="0 0 48 64"><g transform="translate(24 0)"><path d="M0 22 L-6 4 L-1 14 L0 0 L1 14 L6 4 Z" fill="#2fa85a"/><path d="M-3 20 L-12 10 L-2 18Z M3 20 L12 10 L2 18Z" fill="#1f8a48"/><ellipse cx="0" cy="42" rx="15" ry="19" fill="#ffc233"/><path d="M-12 32 L0 44 L12 32 M-14 44 L0 56 L14 44 M-8 26 L0 34 L8 26" stroke="#e09a12" stroke-width="2" fill="none"/><ellipse cx="-6" cy="38" rx="3" ry="5" fill="#fff" opacity=".35"/></g></svg>
-  <svg viewBox="0 0 60 56"><path d="M8 18 C10 40 30 52 52 40 C56 38 56 34 52 34 C34 40 18 32 14 16Z" fill="#ffd95a"/><path d="M14 16 C18 30 32 38 52 34" stroke="#e0b030" stroke-width="2" fill="none"/><path d="M8 18 L6 12 L12 10 L14 16Z" fill="#7a5230"/><path d="M52 34 L56 36 L54 40Z" fill="#5a3a1a"/><path d="M16 22 C20 32 30 38 40 38" stroke="#fff" stroke-width="2" fill="none" opacity=".5" stroke-linecap="round"/></svg>
-  <svg viewBox="0 0 56 56"><path d="M28 6 C44 6 52 20 50 34 C48 46 38 52 26 50 C12 48 4 38 6 26 C8 14 16 6 28 6Z" fill="#ff9f1c"/><path d="M28 6 C44 6 52 20 50 34 C46 26 38 18 28 6Z" fill="#ffc233"/><path d="M26 7 C24 3 28 1 31 2" stroke="#7a5230" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M30 4 C38 0 46 4 44 10 C38 10 33 8 30 4Z" fill="#2fa85a"/><ellipse cx="18" cy="22" rx="4" ry="7" fill="#fff" opacity=".35" transform="rotate(30 18 22)"/></svg>
-  <svg viewBox="0 0 56 56"><circle cx="28" cy="32" r="18" fill="#6b2a5a"/><circle cx="28" cy="32" r="18" fill="none" stroke="#4a1a3e" stroke-width="2"/><path d="M28 14 C20 8 14 12 16 18 C20 16 24 16 28 14Z M28 14 C36 8 42 12 40 18 C36 16 32 16 28 14Z M28 14 C24 6 28 2 30 4 C30 8 30 10 28 14Z" fill="#2fa85a"/><ellipse cx="21" cy="26" rx="4" ry="6" fill="#fff" opacity=".25" transform="rotate(25 21 26)"/></svg>
-  <svg viewBox="0 0 56 60"><path d="M10 26 C10 46 20 56 28 56 C36 56 46 46 46 26Z" fill="#8a5a2b"/><path d="M10 26 C10 40 18 50 28 50 C20 44 16 36 16 26Z" fill="#a8713a"/><ellipse cx="28" cy="26" rx="18" ry="6" fill="#fff6e4"/><ellipse cx="28" cy="26" rx="13" ry="3.5" fill="#d9f6f1"/><path d="M34 26 L42 2" stroke="#e2457a" stroke-width="4" stroke-linecap="round"/><path d="M42 2 L48 4" stroke="#e2457a" stroke-width="4" stroke-linecap="round"/><path d="M18 22 C14 14 22 10 26 16 C28 10 36 12 32 20Z" fill="#ff6f9c"/></svg>
-  <svg viewBox="0 0 56 56"><g stroke="#2fa85a" stroke-width="2.5" stroke-linecap="round"><path d="M28 10 l-2 -6"/><path d="M40 14 l4 -5"/><path d="M46 26 l6 -2"/><path d="M44 40 l5 4"/><path d="M28 48 l1 6"/><path d="M14 42 l-5 4"/><path d="M10 28 l-6 -1"/><path d="M15 15 l-4 -5"/></g><circle cx="28" cy="28" r="17" fill="#e2304a"/><g fill="#ff8a8a"><circle cx="22" cy="22" r="1.6"/><circle cx="32" cy="20" r="1.6"/><circle cx="36" cy="30" r="1.6"/><circle cx="26" cy="34" r="1.6"/><circle cx="20" cy="30" r="1.6"/><circle cx="30" cy="40" r="1.6"/></g><ellipse cx="22" cy="22" rx="4" ry="6" fill="#fff" opacity=".2" transform="rotate(30 22 22)"/></svg>
-  <svg viewBox="0 0 56 56"><path d="M28 8 C42 8 50 20 48 32 C46 44 38 50 28 50 C16 50 8 42 8 30 C8 18 16 8 28 8Z" fill="#e2457a"/><path d="M28 8 L22 0 L30 6Z M44 16 L54 12 L46 22Z M10 18 L2 12 L12 20Z M14 44 L4 50 L16 42Z M44 42 L54 48 L42 44Z" fill="#2fa85a"/><path d="M20 22 L16 14 L24 20Z M36 24 L40 16 L38 26Z M30 40 L32 50 L26 40Z" fill="#2fa85a"/><ellipse cx="20" cy="26" rx="4" ry="6" fill="#fff" opacity=".3"/></svg>
-  <svg viewBox="0 0 48 64"><path d="M24 6 C38 6 42 24 40 40 C38 54 30 60 24 60 C18 60 10 54 8 40 C6 24 10 6 24 6Z" fill="#7cc35a"/><path d="M24 10 C35 10 38 26 36 40 C34 52 28 56 24 56 C20 56 14 52 12 40 C10 26 13 10 24 10Z" fill="#ff8a3c"/><path d="M24 22 C29 22 30 34 29 42 C28 48 26 50 24 50 C22 50 20 48 19 42 C18 34 19 22 24 22Z" fill="#ffb27a"/><g fill="#2a1a10"><circle cx="22" cy="30" r="1.6"/><circle cx="26" cy="32" r="1.6"/><circle cx="23" cy="36" r="1.6"/><circle cx="26" cy="40" r="1.6"/><circle cx="22" cy="43" r="1.6"/><circle cx="25" cy="46" r="1.4"/></g></svg>
-  <svg viewBox="0 0 64 48"><path d="M4 8 L60 8 C60 30 48 44 32 44 C16 44 4 30 4 8Z" fill="#2fa85a"/><path d="M8 8 L56 8 C56 26 46 38 32 38 C18 38 8 26 8 8Z" fill="#fff6e4"/><path d="M11 8 L53 8 C53 24 44 34 32 34 C20 34 11 24 11 8Z" fill="#ff5d73"/><g fill="#0c2624"><ellipse cx="24" cy="16" rx="1.6" ry="2.4"/><ellipse cx="32" cy="22" rx="1.6" ry="2.4"/><ellipse cx="40" cy="16" rx="1.6" ry="2.4"/><ellipse cx="28" cy="27" rx="1.6" ry="2.4"/><ellipse cx="37" cy="27" rx="1.6" ry="2.4"/></g></svg>
+  <svg viewBox="0 0 56 56"><g stroke="#ff9f45" stroke-width="3" stroke-linecap="round"><path d="M28 4v6M28 46v6M4 28h6M46 28h6M11 11l4 4M41 41l4 4M45 11l-4 4M15 41l-4 4"/></g><circle cx="28" cy="28" r="13" fill="#ffc26b"/><circle cx="28" cy="28" r="13" fill="none" stroke="#f08a3c" stroke-width="2"/><circle cx="23" cy="26" r="1.8" fill="#5a2a1a"/><circle cx="33" cy="26" r="1.8" fill="#5a2a1a"/><path d="M23 32q5 4 10 0" stroke="#5a2a1a" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+  <svg viewBox="0 0 48 64"><path d="M14 4v52" stroke="#5a3a2a" stroke-width="3" stroke-linecap="round"/><path d="M15 5l26 8-26 9z" fill="#ff6b6b"/><ellipse cx="24" cy="57" rx="20" ry="5" fill="#5cb85c"/><ellipse cx="15" cy="56" rx="4" ry="1.6" fill="#2a4a2a"/></svg>
+  <svg viewBox="0 0 48 64"><circle cx="24" cy="20" r="14" fill="#fff"/><circle cx="24" cy="20" r="14" fill="none" stroke="#c9d6de" stroke-width="2"/><g fill="#d7e0e6"><circle cx="19" cy="15" r="1.6"/><circle cx="25" cy="13" r="1.6"/><circle cx="30" cy="17" r="1.6"/><circle cx="18" cy="22" r="1.6"/><circle cx="24" cy="20" r="1.6"/><circle cx="30" cy="24" r="1.6"/><circle cx="23" cy="27" r="1.6"/></g><path d="M16 34h16l-5 6v18h-6V40z" fill="#ff9f45"/></svg>
+  <svg viewBox="0 0 72 56"><path d="M14 14h40" stroke="#5a3a2a" stroke-width="3" stroke-linecap="round"/><path d="M18 14v16M50 14v16" stroke="#5a3a2a" stroke-width="2.5"/><path d="M10 30h50l4 12H8z" fill="#fff6e4"/><path d="M10 30h50l4 12H8z" fill="none" stroke="#e8a56a" stroke-width="2"/><path d="M34 30v12" stroke="#e8a56a" stroke-width="2"/><rect x="40" y="22" width="10" height="8" rx="2" fill="#8ad3e8"/><circle cx="20" cy="45" r="6" fill="#3a2a2a"/><circle cx="20" cy="45" r="2.4" fill="#ccc"/><circle cx="52" cy="45" r="6" fill="#3a2a2a"/><circle cx="52" cy="45" r="2.4" fill="#ccc"/></svg>
+  <svg viewBox="0 0 48 64"><path d="M32 4L18 50" stroke="#7a8a96" stroke-width="3" stroke-linecap="round"/><path d="M18 50l-10 4c-3 1-3 6 1 6h12l-1-10z" fill="#4a5a66"/><path d="M31 6l-2 7" stroke="#2a2a2a" stroke-width="5" stroke-linecap="round"/><circle cx="36" cy="56" r="6" fill="#fff" stroke="#c9d6de" stroke-width="1.5"/></svg>
+  <svg viewBox="0 0 56 64"><path d="M30 26c-1 12 0 24 2 34" stroke="#8a5a3a" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M30 24C22 12 10 12 4 18c8-2 16 0 26 6zM30 24c4-12 16-18 24-12-8 0-16 4-24 12zM30 24c-10-2-18 4-20 12 6-6 12-8 20-12zM30 24c10-2 18 4 20 12-6-6-12-8-20-12zM30 24c0-10 4-18 10-20-4 6-6 12-10 20z" fill="#3fa06a"/><circle cx="28" cy="27" r="2.4" fill="#8a5a3a"/><circle cx="33" cy="27" r="2.4" fill="#8a5a3a"/></svg>
+  <svg viewBox="0 0 48 64"><path d="M14 4v52" stroke="#5a3a2a" stroke-width="3" stroke-linecap="round"/><path d="M15 5l26 8-26 9z" fill="#ffc26b"/><text x="22" y="16.5" font-size="8" font-weight="700" fill="#5a2a1a" font-family="sans-serif">18</text><ellipse cx="24" cy="57" rx="20" ry="5" fill="#5cb85c"/><ellipse cx="15" cy="56" rx="4" ry="1.6" fill="#2a4a2a"/></svg>
  </div>
   <div class="who">DDIM COMPANY</div>
  <h1>디딤x배하 동계 캠프 종합 가이드</h1>
  <p>궁금한 메뉴를 눌러 주세요!</p>
  <div class="menu" role="group" aria-label="가이드 메뉴">
-  <button data-m="eat" style="--mc:#ffc233"><span class="mi"></span><b>먹거리 &amp; 카페</b><span class="sub">10분 · 30분 · 1시간 · 카오야이</span></button>
-  <button data-m="see" style="--mc:#9fe6d8"><span class="mi"></span><b>관광지</b><span class="sub">10분 · 30분 · 1시간 · 카오야이</span></button>
+  <button data-m="eat" style="--mc:#ffc233"><span class="mi"></span><b>먹거리 &amp; 카페</b><span class="sub">10분 ~ 카오야이</span></button>
+  <button data-m="see" style="--mc:#9fe6d8"><span class="mi"></span><b>관광지</b><span class="sub">10분 ~ 카오야이</span></button>
   <button data-m="spa" style="--mc:#d9c8ff"><span class="mi"></span><b>마사지</b><span class="sub">20분 이하</span></button>
-  <button data-m="resort" style="--mc:#b9e8ff"><span class="mi"></span><b>로얄힐스<br>골프&amp;리조트</b></button>
+  <button data-m="resort" style="--mc:#b9e8ff"><span class="mi"></span><span class="rt"><b>로얄힐스 골프 &amp; 리조트</b><span class="sub">골프장 · 리조트 · 부대시설</span></span></button>
   <button data-m="talk" style="--mc:#ffd6e2"><span class="mi"></span><b>필수 회화</b><span class="sub">태국어 한마디</span></button>
  </div>
  <button class="vroom" id="vroom">부릉부릉 출발!</button>
@@ -328,7 +328,7 @@ body.solo .head,body.solo .note{max-width:none}
 #rh{display:none;max-width:1100px;margin:6px auto 0}
 body.rh #rh{display:block}
 body.rh .grid,body.rh #tbar,body.rh #bar,body.rh .note,body.rh .courses,body.rh .cchips{display:none!important}
-.rtabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 14px;position:sticky;top:0}
+.rtabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:4px 0 14px;position:sticky;top:0}
 .rtabs button{font-family:"DDIM Hand","Noto Sans KR",sans-serif;font-size:20px;min-height:50px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .rtabs button[aria-pressed=true]{background:var(--mango);border-color:var(--mango)}
 .rtabs button:focus-visible{outline:3px solid var(--orchid);outline-offset:2px}
@@ -381,7 +381,7 @@ body.rh .grid,body.rh #tbar,body.rh #bar,body.rh .note,body.rh .courses,body.rh 
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips span{font-size:14px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
 .rnote{font-size:13px;color:var(--soft);margin:18px 0 0}
-@media(max-width:600px){.rsum{grid-template-columns:repeat(2,minmax(0,1fr));padding:14px}.rsum div b{font-size:24px}.rtabs button{font-size:17px;min-height:44px}.hole{padding:12px 14px}.hole .no{width:52px;height:52px;font-size:25px}.holes{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.hole{padding:10px 10px 8px;gap:2px 10px}.hole .no{grid-row:span 2;width:42px;height:42px;font-size:21px}.hole .no small{font-size:10px;padding:0 4px;bottom:-8px}.hole .pr{flex-direction:column;align-items:flex-start}.hole .pr b{font-size:18px}.hole .pr span{font-size:12px}.hole .lay{height:52px;grid-row:1/span 2}.hole .pr b{font-size:16px;white-space:nowrap}.hole .yd{grid-column:1/-1;margin-top:8px}.hole .tg{grid-column:1/-1;font-size:12px}.tees button{min-height:36px;padding:0 10px;font-size:14px}}
+@media(max-width:600px){.rsum{grid-template-columns:repeat(2,minmax(0,1fr));padding:14px}.rsum div b{font-size:24px}.rtabs button{font-size:16px;min-height:44px;padding:0 2px}.hole{padding:12px 14px}.hole .no{width:52px;height:52px;font-size:25px}.holes{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.hole{padding:10px 10px 8px;gap:2px 10px}.hole .no{grid-row:span 2;width:42px;height:42px;font-size:21px}.hole .no small{font-size:10px;padding:0 4px;bottom:-8px}.hole .pr{flex-direction:column;align-items:flex-start}.hole .pr b{font-size:18px}.hole .pr span{font-size:12px}.hole .lay{height:52px;grid-row:1/span 2}.hole .pr b{font-size:16px;white-space:nowrap}.hole .yd{grid-column:1/-1;margin-top:8px}.hole .tg{grid-column:1/-1;font-size:12px}.tees button{min-height:36px;padding:0 10px;font-size:14px}}
 </style>
 <section class="sheet" id="sheet" aria-live="polite">
  <div class="head">
@@ -421,6 +421,7 @@ body.rh .grid,body.rh #tbar,body.rh #bar,body.rh .note,body.rh .courses,body.rh 
    <button data-r="golf" aria-pressed="true">골프장</button>
    <button data-r="stay" aria-pressed="false">리조트</button>
    <button data-r="fac" aria-pressed="false">부대시설</button>
+   <button data-r="prac" aria-pressed="false">연습장</button>
   </div>
   <div id="rbody"></div>
  </div>
@@ -455,6 +456,13 @@ body.rh .grid,body.rh #tbar,body.rh #bar,body.rh .note,body.rh .courses,body.rh 
 #tk{display:none;max-width:900px;margin:6px auto 0}
 body.talk #tk{display:block}
 body.talk .grid,body.talk #tbar,body.talk #bar,body.talk .note,body.talk .courses,body.talk .cchips,body.talk #rh{display:none!important}
+.tks{display:flex;align-items:center;gap:8px;border:2px solid var(--deep);border-radius:999px;background:#fff;padding:0 6px 0 14px;margin:0 0 12px;min-height:48px}
+.tks input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;font-size:16px;color:var(--ink);padding:10px 0}
+.tks input::-webkit-search-cancel-button{display:none}
+.tks:focus-within{box-shadow:0 0 0 3px color-mix(in srgb,var(--orchid) 45%,transparent)}
+.tks button{border:0;background:var(--bg);border-radius:999px;width:34px;height:34px;font-size:14px;cursor:pointer;color:var(--ink)}
+.tkhit{font-size:15px;margin:0 0 10px;color:var(--soft)}.tkhit b{color:var(--ink)}
+.tkcat{font-size:13px;color:var(--jade);justify-self:start}
 .tkg{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px;margin:2px 0 12px}
 .tkg button,.tkc button{font:inherit;font-size:15px;min-height:42px;padding:0 14px;border-radius:999px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .tkg button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
@@ -494,6 +502,23 @@ body.talk .grid,body.talk #tbar,body.talk #bar,body.talk .note,body.talk .course
 .box h1{font-size:23px}
 .menu b{font-size:16px}.menu button:nth-child(n+3) b{font-size:14px}
 }
+</style>
+<style>
+.scene{display:none!important}
+.photo{position:fixed;inset:0;background:#bfeaf0 url("img/bg.jpg") 32% 70%/cover no-repeat;z-index:0}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.08),rgba(12,38,36,.12))}
+.menu{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.menu button[data-m]{grid-column:auto;min-height:112px;padding:12px 8px;border-radius:18px;box-shadow:0 5px 0 #0c2624}
+.menu button[data-m=resort]{order:-1;grid-column:1/-1;flex-direction:row;gap:16px;min-height:96px;padding:14px 20px}
+.menu button[data-m=eat]{order:1}.menu button[data-m=see]{order:2}.menu button[data-m=talk]{order:3}.menu button[data-m=spa]{order:4}
+.menu .rt{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left}
+.menu button[data-m] b{font-size:20px}
+.menu button[data-m=resort] b{font-size:24px}
+.menu button[data-m] .mi svg{width:42px;height:42px}
+.menu button[data-m=resort] .mi svg{width:58px;height:58px}
+.menu button[data-m] .sub{font-size:13px}
+@media(max-width:560px){.menu button[data-m]{min-height:92px;padding:10px 6px;border-radius:16px;box-shadow:0 4px 0 #0c2624}.menu button[data-m] b{font-size:17px}.menu button[data-m=resort]{min-height:80px;padding:10px 14px;gap:12px}.menu button[data-m=resort] b{font-size:20px}.menu button[data-m] .mi svg{width:34px;height:34px}.menu button[data-m=resort] .mi svg{width:46px;height:46px}.menu button[data-m] .sub{font-size:12px}}
+@media(max-width:370px){.menu button[data-m] b{font-size:15px}.menu button[data-m=resort] b{font-size:17px}}
 </style>
 <div class="tv" id="tv" role="dialog" aria-modal="true" aria-label="크게 보기"><div class="tvb" id="tvb"></div></div>
 <div class="hm" id="hm" role="dialog" aria-modal="true" aria-labelledby="hmtitle"><div class="hmb" id="hmb"></div></div>
@@ -544,8 +569,8 @@ const P=[
 {cat:"water",ko:"반따야이 폭포",lo:"Baan Tayai Waterfall",min:5,km:"2km",r:4.3,rc:"444",h:"매일 08:30–18:00",d:"사유지 안 숲속 계곡. 물이 깨끗하고 허리 깊이라 안전하게 놀 수 있어요.",t:"입장료 약 30바트(리뷰 기준). 평일엔 한적해요.",pid:"ChIJS9djEea1HTERPc2pVN1d8X4",q:"Baan Tayai Waterfall Nakhon Nayok"},
 {cat:"water",ko:"왕따끄라이 폭포",lo:"Wang Ta Krai Waterfall",min:10,km:"4km",r:4.4,rc:"4,081",h:"매일 08:00–17:00",d:"거대한 고목 사이로 흐르는 계곡. 근처 폭포 중 물이 가장 많은 편이에요.",t:"차량당 약 150바트, 튜브 대여 40바트(리뷰 기준). 건기엔 물이 적을 수 있어요.",pid:"ChIJK3YnnPu0HTER6XpJI0RZPYc",q:"Wang Ta Krai Waterfall"},
 {cat:"view",ko:"쿤단 쁘라칸촌 댐",lo:"Khun Dan Prakarn Chon Dam",min:15,km:"6km",r:4.6,rc:"18,476",h:"매일 06:00–18:00",d:"산에 둘러싸인 거대한 댐. 리뷰 1만 8천 개가 넘는 나콘나욕 최고 명소예요.",t:"롱테일 보트 투어(약 200바트)로 폭포 3곳을 돌 수 있어요. 사진은 아침 7:30–8:30이 좋아요.",ic:"dam",pid:"ChIJx996vL-0HTERRylsz_bchsU",q:"Khun Dan Prakarn Chon Dam"},
-{cat:"water",ko:"낭롱 폭포",lo:"Nang Rong Waterfall",min:15,km:"5km",r:4.3,rc:"1,705",h:"매일 08:00–16:00",d:"입장료·주차비가 무료인 조용한 폭포. 건기엔 1단에서 수영할 수 있어요.",t:"상점이 많이 닫았고 관리가 덜 됐다는 후기도 있어요. 가볍게 들러 보세요.",pid:"ChIJQ2kxDei0HTERC3xGu-xe99Q",q:"Nang Rong Waterfall Nakhon Nayok"},
-{cat:"view",ko:"카오야이 국립공원",lo:"Khao Yai National Park",min:60,km:"남쪽 입구",r:4.5,rc:"17,427",h:"매일 06:00–18:00",d:"태국 최초의 국립공원이자 유네스코 세계유산. 사슴, 원숭이, 운 좋으면 야생 코끼리도 만나요.",t:"입장료는 현금만 받아요. 헤우나록 폭포는 2026년 10~11월 다리 파손으로 길이 막혔다는 후기가 있어 확인이 필요해요.",warn:1,ic:"park",pid:"ChIJ10MhX0kqHDER_CvyxA9QSwE",q:"Khao Yai National Park"},
+{cat:"water",ko:"낭롱 폭포",lo:"Nang Rong Waterfall",min:15,km:"5km",r:4.3,rc:"1,705",h:"매일 08:00–16:00",d:"입장료·주차비가 무료인 조용한 폭포. 건기엔 1단에서 수영할 수 있어요.",t:"폭포까지 가는 길이 험하고 미끄러워요. 운동화를 꼭 신고, 바위 위는 조심해서 걸으세요. 상점이 많이 닫았고 관리가 덜 됐다는 후기도 있어요.",pid:"ChIJQ2kxDei0HTERC3xGu-xe99Q",q:"Nang Rong Waterfall Nakhon Nayok"},
+{cat:"view",ko:"카오야이 국립공원",lo:"Khao Yai National Park",min:60,km:"남쪽 입구",r:4.5,rc:"17,427",h:"매일 06:00–18:00",d:"태국 최초의 국립공원이자 유네스코 세계유산. 사슴, 원숭이, 운 좋으면 야생 코끼리도 만나요.",t:"외국인 입장료 400바트(현금만). 3단으로 떨어지는 헤우나록 폭포가 볼거리예요. 계단이 가팔라 운동화가 좋아요.",ic:"park",pid:"ChIJ10MhX0kqHDER_CvyxA9QSwE",q:"Khao Yai National Park"},
 {cat:"fun",ko:"PB 밸리 카오야이 와이너리",lo:"PB Valley Khaoyai Winery",min:90,km:"팍청",r:4.2,rc:"2,805",h:"매일 09:00–20:00",d:"산을 배경으로 포도밭이 펼쳐진 태국 와이너리. 셔틀로 포도밭을 도는 투어가 있어요.",t:"투어+시음 3잔 약 380바트(리뷰 기준). 투어 시간이 정해져 있어 예약 추천. 화덕 피자 맛집.",ic:"wine",pid:"ChIJf7cgJxzOHTERR743AC-_tM4",q:"PB Valley Khaoyai Winery"},
 {cat:"fun",ko:"프리모 피아자",lo:"Primo Piazza Khaoyai",min:90,km:"팍청",r:4.1,rc:"5,518",h:"매일 09:00–18:00",d:"이탈리아 토스카나 마을을 옮겨 놓은 듯한 테마 공간. 알파카·양 먹이 주기 체험이 있어요.",t:"입장료 약 200바트(리뷰 기준). 한 시간이면 충분해서 다른 곳과 묶어 가세요.",ic:"village",pid:"ChIJaw48ZDbNHTERjEjsqEdMDt8",q:"Primo Piazza Khaoyai"},
 {cat:"cafe",ko:"라고 디 카오야이",lo:"Lago di Khao Yai",min:90,km:"팍청",r:4.8,rc:"1,193",h:"매일 09:00–17:00",d:"언덕 위 정원 카페. 주차장에서 카페 트럭을 타고 올라가는 길부터 재미있어요.",t:"카페만 이용하면 무료, 정원은 유료예요. 라떼 평이 아주 좋아요.",ic:"cafe",pid:"ChIJCaEtT6HNHTERKIHKZtNccMU",q:"Lago di Khao Yai"},
@@ -688,7 +713,10 @@ const FAC=[
  {t:"로열 스파",s:"마사지",n:"로열 스파"},
  {t:"즐길 거리",s:"공식 홈페이지 기준",c:["피트니스 2곳","사우나 · 자쿠지","스누커 · 포켓볼 · 탁구","테니스 · 페탕크","자전거","승마","어린이 놀이터","미니 동물원","키즈 놀이방"]}];
 const facHTML=()=>FAC.map(f=>{const p=f.n&&byName(f.n);return `<article class="fac">${f.g?gal(f.g):""}<div class="bd"><h4>${esc(f.t)}<small>${esc(f.s)}</small></h4>${f.d?`<p>${esc(f.d)}</p>`:""}${f.x?`<p class="rnote" style="margin:0 0 4px">${esc(f.x)}</p>`:""}${p?`<p>${esc(p.d)}</p><div class="meta"><span>평점 <b>${p.r}</b> (${p.rc})</span><span>${esc(p.h)}</span></div>${p.pr?`<div class="price">가격 <b>${esc(p.pr)}</b></div>`:""}${p.rv?`<div class="rv">${esc(p.rv)}</div>`:""}<div class="tip" style="margin-top:8px">${esc(p.t)}</div>`:""}${f.c?`<div class="chips">${f.c.map(x=>`<span>${esc(x)}</span>`).join("")}</div><p class="rnote">이용 시간과 요금은 프런트(037-385-210~5)에 확인해 주세요.</p>`:""}</div></article>`}).join("");
-const rhTab=k=>{rtab=k;document.querySelectorAll(".rtabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r===k));$("rbody").innerHTML=k==="golf"?golfHTML():k==="stay"?stayHTML():facHTML()};
+const PRAC=[{g:[["range1","지붕 있는 타석"],["range2","잔디 매트 타석과 넓은 레인지"]],t:"드라이빙 레인지",s:"Driving Range",d:"리조트 안에 있는 연습장이에요. 티오프 전에 몸을 풀거나, 라운드 끝나고 아쉬운 샷을 다시 쳐 보기 좋아요.",c:["라운드 전 워밍업","풀스윙 연습"]},
+{g:[["short1","울타리로 둘러싼 숏게임장"],["short2","리조트 앞 연습 그린"],["short3","벙커가 있는 어프로치 연습장"]],t:"숏게임장",s:"Short Game Arena",d:"그린 주변 플레이를 따로 연습할 수 있는 곳이에요. 어프로치, 벙커샷, 퍼팅을 한곳에서 연습할 수 있어요.",c:["퍼팅 그린","어프로치(치핑) 그린","연습 벙커"]}];
+const pracHTML=()=>PRAC.map(f=>`<article class="fac">${f.g?gal(f.g):""}<div class="bd"><h4>${esc(f.t)}<small>${esc(f.s)}</small></h4><p>${esc(f.d)}</p><div class="chips">${f.c.map(x=>`<span>${esc(x)}</span>`).join("")}</div></div></article>`).join("")+`<p class="rnote">이용 시간과 볼 요금은 골프장 프런트에 확인해 주세요.</p>`;
+const rhTab=k=>{rtab=k;document.querySelectorAll(".rtabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r===k));$("rbody").innerHTML=k==="golf"?golfHTML():k==="stay"?stayHTML():k==="prac"?pracHTML():facHTML()};
 document.querySelector(".rtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){rhTab(b.dataset.r);$("sheet").scrollTop=0}});
 $("rbody").addEventListener("click",e=>{const b=e.target.closest("[data-tee]");if(b){tee=+b.dataset.tee;const y=$("sheet").scrollTop;rhTab("golf");$("sheet").scrollTop=y}});
 let hcur=0;
@@ -717,14 +745,26 @@ const TK=[
 {k:"긴급",i:"🚨",l:[["도와주세요!","ช่วยด้วย","추어이 두어이",0,1],["병원에 가야 해요","ต้องไปโรงพยาบาล","떵 빠이 롱파야반"],["약국 어디예요?","ร้านขายยาอยู่ที่ไหน","란 카이 야 유 티나이",1],["길을 잃었어요","หลงทาง","롱탕"],["휴대폰을 잃어버렸어요","โทรศัพท์หาย","토라쌉 하이"],["경찰 불러 주세요","ช่วยเรียกตำรวจ","추어이 리약 땀루엇"]],n:"관광경찰 1155 · 구급차 1669 (태국 전국 공통, 무료)"}];
 let tg="m",tc=0;
 const tp=(x)=>x[4]?["",""]:tg==="m"?[" ครับ"," 크랍"]:x[3]?[" คะ"," 카"]:[" ค่ะ"," 카"];
-const tkHTML=()=>{const c=TK[tc];return `<div class="tkg" role="group" aria-label="말하는 사람">말하는 사람 <button data-g="m" aria-pressed="${tg==="m"}">남자 · 크랍</button><button data-g="f" aria-pressed="${tg==="f"}">여자 · 카</button></div>
- <div class="tkc" role="group" aria-label="상황">${TK.map((x,i)=>`<button data-c="${i}" aria-pressed="${i===tc}"><span aria-hidden="true">${x.i}</span>${x.k}</button>`).join("")}</div>
- ${c.n?`<p class="tkn">${c.k==="긴급"?"📞 ":"💡 "}${esc(c.n)}</p>`:""}
- ${c.g?`<div class="tknum">${c.l.map((x,i)=>`<button class="tkn1" data-i="${i}"><b>${x[0]}</b><span class="th" lang="th">${esc(x[1])}</span><span class="rd">${esc(x[2])}</span></button>`).join("")}</div>`:`<div class="tkl">${c.l.map((x,i)=>{const p=tp(x);return `<button class="tki" data-i="${i}"><b>${esc(x[0])}</b><span class="th" lang="th">${esc(x[1]+p[0])}</span><span class="rd">${esc(x[2]+p[1])}</span><em>크게 보기 ›</em></button>`}).join("")}</div>`}
- <p class="rnote">태국어는 말끝에 남자는 '크랍', 여자는 '카'를 붙이면 공손한 말이 돼요. 발음은 한글로 비슷하게 적은 것이라, 잘 안 통하면 '크게 보기'로 화면을 보여 주세요.</p>`};
+const TKO=["인사","숫자","골프장"];TK.sort((x,y)=>{const r=k=>{const n=TKO.indexOf(k);return n<0?9:n};return r(x.k)-r(y.k)});
+let tq="";const tnorm=v=>String(v).toLowerCase().replace(/[\s·/?!~.,()]/g,"");
+const tkCard=(x,attr)=>{const p=tp(x);return `<button class="tki" ${attr}><b>${esc(x[0])}</b><span class="th" lang="th">${esc(x[1]+p[0])}</span><span class="rd">${esc(x[2]+p[1])}</span><em>크게 보기 ›</em></button>`};
+const tkMain=()=>{if(tq){const q=tnorm(tq),r=[];TK.forEach((c,ci)=>c.l.forEach((x,i)=>{if(tnorm(x[0]+" "+x[2]).includes(q)||tnorm(x[1]).includes(q)||tnorm(c.k).includes(q))r.push([ci,i])}));
+  return r.length?`<p class="tkhit">'${esc(tq)}' 검색 결과 <b>${r.length}개</b></p><div class="tkl">${r.map(([ci,i])=>tkCard(TK[ci].l[i],`data-s="${ci}:${i}"`).replace("<b>",`<span class="tkcat">${TK[ci].i} ${TK[ci].k}</span><b>`)).join("")}</div>`
+  :`<p class="tkhit">'${esc(tq)}'에 맞는 문장이 아직 없어요. 다른 말(예: 물, 화장실, 벙커, 얼마)로 찾아보세요.</p>`}
+ const c=TK[tc];return `${c.n?`<p class="tkn">${c.k==="긴급"?"📞 ":"💡 "}${esc(c.n)}</p>`:""}
+ ${c.g?`<div class="tknum">${c.l.map((x,i)=>`<button class="tkn1" data-i="${i}"><b>${x[0]}</b><span class="th" lang="th">${esc(x[1])}</span><span class="rd">${esc(x[2])}</span></button>`).join("")}</div>`:`<div class="tkl">${c.l.map((x,i)=>tkCard(x,`data-i="${i}"`)).join("")}</div>`}`};
+const tkHTML=()=>`<div class="tkg" role="group" aria-label="말하는 사람">말하는 사람 <button data-g="m" aria-pressed="${tg==="m"}">남자 · 크랍</button><button data-g="f" aria-pressed="${tg==="f"}">여자 · 카</button></div>
+ <div class="tks"><span aria-hidden="true">🔍</span><input id="tkq" type="search" placeholder="찾을 말 (예: 물, 벙커, 얼마)" aria-label="문장 찾기" value="${esc(tq)}" autocomplete="off"><button id="tkqx" aria-label="검색어 지우기" ${tq?"":"hidden"}>✕</button></div>
+ <div class="tkc" role="group" aria-label="상황">${TK.map((x,i)=>`<button data-c="${i}" aria-pressed="${!tq&&i===tc}"><span aria-hidden="true">${x.i}</span>${x.k}</button>`).join("")}</div>
+ <div id="tkmain">${tkMain()}</div>
+ <p class="rnote">태국어는 말끝에 남자는 '크랍', 여자는 '카'를 붙이면 공손한 말이 돼요. 발음은 한글로 비슷하게 적은 것이라, 잘 안 통하면 '크게 보기'로 화면을 보여 주세요.</p>`;
+const tkSearch=v=>{tq=v.trim();$("tkmain").innerHTML=tkMain();$("tkqx").hidden=!tq;document.querySelectorAll(".tkc [data-c]").forEach(b=>b.setAttribute("aria-pressed",!tq&&+b.dataset.c===tc))};
 const tkTab=()=>{$("tkbody").innerHTML=tkHTML();const s=document.querySelector(".tkc [aria-pressed=true]");s&&s.scrollIntoView({inline:"center",block:"nearest"})};
-$("tkbody").addEventListener("click",e=>{const g=e.target.closest("[data-g]"),c=e.target.closest("[data-c]"),i=e.target.closest("[data-i]");
- if(g){tg=g.dataset.g;tkTab()}else if(c){tc=+c.dataset.c;tkTab();$("sheet").scrollTop=0}else if(i){tvOpen(+i.dataset.i)}});
+$("tkbody").addEventListener("click",e=>{const g=e.target.closest("[data-g]"),c=e.target.closest("[data-c]"),i=e.target.closest("[data-i]"),sh=e.target.closest("[data-s]");
+ if(e.target.closest("#tkqx")){tkSearch("");$("tkq").value="";$("tkq").focus();return}
+ if(g){tg=g.dataset.g;tkTab()}else if(c){tc=+c.dataset.c;tq="";tkTab();$("sheet").scrollTop=0}else if(sh){const [ci,ii]=sh.dataset.s.split(":").map(Number);tc=ci;tvOpen(ii)}else if(i){tvOpen(+i.dataset.i)}});
+$("tkbody").addEventListener("input",e=>{if(e.target.id==="tkq")tkSearch(e.target.value)});
+$("tkbody").addEventListener("keydown",e=>{if(e.target.id==="tkq"&&e.key==="Enter")e.target.blur()});
 let tvi=0,tvLast=null;
 const tvDraw=()=>{const x=TK[tc].l[tvi],p=tp(x);$("tvb").innerHTML=`<button class="hmx" id="tvx" aria-label="닫기">✕</button><p class="tvk">${esc(x[0])}</p><p class="tvt" lang="th">${esc(x[1]+p[0])}</p><p class="tvr">${esc(x[2]+p[1])}</p><button class="tvs" id="tvs">🔊 소리로 듣기</button><p class="tvm" id="tvm"></p><div class="hmn"><button id="tvp" ${tvi===0?"disabled":""}>‹ 이전</button><button id="tvn" ${tvi===TK[tc].l.length-1?"disabled":""}>다음 ›</button></div><p class="hmnote">이 화면을 태국 분께 보여 주세요 🙏</p>`;
  $("tvx").onclick=tvClose;$("tvp").onclick=()=>{if(tvi>0){tvi--;tvDraw()}};$("tvn").onclick=()=>{if(tvi<TK[tc].l.length-1){tvi++;tvDraw()}};

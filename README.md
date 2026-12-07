@@ -5,7 +5,7 @@
 
 ## 폴더 구성
 - `index.html` : 페이지 전체
-- `fonts/LeeSeoyun.woff` : 이서윤체 (한글 전체)
+- `fonts/GangwonEduAll-Bold.woff`, `fonts/GangwonEduAll-Light.woff` : 강원교육모두체 (제목 Bold, 본문 Light · 자주 쓰는 한글 2,350자)
 - `img/` : 리조트·객실·식사·부대시설 사진, 1~18번 홀 배치도(h1~h18)
 
 ## GitHub Pages에 올리는 방법
