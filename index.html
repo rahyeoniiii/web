@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>디딤x배하 동계골프 캠프</title>
+<title>디딤x배하 동계 캠프 종합 가이드</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -176,7 +176,7 @@ body.course #tbar{display:none}
   <svg viewBox="0 0 48 64"><path d="M14 4v52" stroke="#5a3a2a" stroke-width="3" stroke-linecap="round"/><path d="M15 5l26 8-26 9z" fill="#ffc26b"/><text x="22" y="16.5" font-size="8" font-weight="700" fill="#5a2a1a" font-family="sans-serif">18</text><ellipse cx="24" cy="57" rx="20" ry="5" fill="#5cb85c"/><ellipse cx="15" cy="56" rx="4" ry="1.6" fill="#2a4a2a"/></svg>
  </div>
   <div class="who">DDIM COMPANY</div>
- <h1>디딤x배하 동계골프 캠프 </h1>
+ <h1>디딤x배하 동계 캠프 종합 가이드</h1>
  <p>궁금한 메뉴를 눌러 주세요!</p>
  <div class="menu" role="group" aria-label="가이드 메뉴">
   <button data-m="eat" style="--mc:#ffc233"><span class="mi"></span><b>먹거리 &amp; 카페</b><span class="sub">10분 ~ 카오야이</span></button>
@@ -328,7 +328,7 @@ body.solo .head,body.solo .note{max-width:none}
 #rh{display:none;max-width:1100px;margin:6px auto 0}
 body.rh #rh{display:block}
 body.rh .grid,body.rh #tbar,body.rh #bar,body.rh .note,body.rh .courses,body.rh .cchips{display:none!important}
-.rtabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:4px 0 14px;position:sticky;top:0}
+.rtabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:4px 0 14px;position:sticky;top:0}
 .rtabs button{font-family:"DDIM Hand","Noto Sans KR",sans-serif;font-size:20px;min-height:50px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .rtabs button[aria-pressed=true]{background:var(--mango);border-color:var(--mango)}
 .rtabs button:focus-visible{outline:3px solid var(--orchid);outline-offset:2px}
@@ -380,6 +380,36 @@ body.rh .grid,body.rh #tbar,body.rh #bar,body.rh .note,body.rh .courses,body.rh 
 .fac .rv{margin-top:8px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips span{font-size:14px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 12px}
+.rmap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:#fff;margin-bottom:12px;-webkit-overflow-scrolling:touch}
+.rmap-in{position:relative;min-width:640px}
+.rmap img{display:block;width:100%;height:auto}
+.rmap .pin{position:absolute;transform:translate(-50%,-50%);width:28px;height:28px;border-radius:50%;background:#e2457a;color:#fff;border:2px solid #fff;box-shadow:0 2px 4px rgba(0,0,0,.25);display:grid;place-items:center;font:15px/1 "DDIM Hand",sans-serif}
+.mleg{margin:0 0 14px;padding:0;list-style:none;counter-reset:m;display:grid;gap:8px}
+.mleg li{counter-increment:m;display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px 10px;font-size:15px;line-height:1.65;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.mleg li::before{content:counter(m);grid-row:span 2;width:26px;height:26px;border-radius:50%;background:#e2457a;color:#fff;display:grid;place-items:center;font:14px/1 "DDIM Hand",sans-serif;margin-top:2px}
+.mleg li strong{font-weight:700}.mleg li b{font-family:"DDIM Hand",sans-serif;font-weight:400;font-size:18px}
+.rsum.rsum3{grid-template-columns:repeat(3,minmax(0,1fr))!important}@media(max-width:600px){.rsum.rsum3{padding:12px 8px;gap:6px}.rsum.rsum3 div b{font-size:19px}.rsum.rsum3 div span{font-size:11.5px}}@media(max-width:370px){.rsum.rsum3 div b{font-size:16px}}
+.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.wayc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.wayc h4{margin:0;font-family:"DDIM Hand",sans-serif;font-weight:400;font-size:23px}
+.wayc h4 small{display:block;font-family:"Noto Sans KR",sans-serif;font-size:13px;color:var(--soft)}
+.wbig{display:flex;gap:16px;flex-wrap:wrap}
+.wbig div b{display:block;font-family:"DDIM Hand",sans-serif;font-weight:400;font-size:30px;color:var(--jade);line-height:1.1;white-space:nowrap}
+.wbig div span{font-size:13px;color:var(--soft)}
+.tod{display:grid;gap:10px;margin-top:4px}
+.tod div{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 7.2em;gap:10px;align-items:center;font-size:14px}
+.tod em{font-style:normal}
+.tod small{display:block;font-size:12px;color:var(--soft)}
+.tod .bw{height:14px;background:#fff;border-radius:7px;overflow:hidden;border:1px solid var(--line)}
+.tod .bw i{display:block;height:100%;border-radius:7px}
+.tod b{font-weight:400;white-space:nowrap;text-align:right;font-family:"DDIM Hand",sans-serif;font-size:17px}
+.wtips{margin:0;padding-left:1.1em;font-size:15px;line-height:1.7}
+.walk{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.walk .wk{width:64px;height:64px;border-radius:50%;background:#2fa85a;color:#fff;display:grid;place-items:center;font-family:"DDIM Hand",sans-serif;font-size:22px;line-height:1;text-align:center}
+.walk .wk small{display:block;font-size:12px;font-family:"Noto Sans KR",sans-serif}
+.walk p{margin:0;font-size:15px;line-height:1.7}
+@media(max-width:700px){.ways{grid-template-columns:minmax(0,1fr)}.tod div{grid-template-columns:minmax(0,7.6em) minmax(0,1fr) 6.4em;gap:8px}}
+@media(max-width:600px){.rtabs{gap:5px}.rtabs button{font-size:14px;white-space:nowrap;padding:0 2px}}
 .rnote{font-size:13px;color:var(--soft);margin:18px 0 0}
 @media(max-width:600px){.rsum{grid-template-columns:repeat(2,minmax(0,1fr));padding:14px}.rsum div b{font-size:24px}.rtabs button{font-size:16px;min-height:44px;padding:0 2px}.hole{padding:12px 14px}.hole .no{width:52px;height:52px;font-size:25px}.holes{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.hole{padding:10px 10px 8px;gap:2px 10px}.hole .no{grid-row:span 2;width:42px;height:42px;font-size:21px}.hole .no small{font-size:10px;padding:0 4px;bottom:-8px}.hole .pr{flex-direction:column;align-items:flex-start}.hole .pr b{font-size:18px}.hole .pr span{font-size:12px}.hole .lay{height:52px;grid-row:1/span 2}.hole .pr b{font-size:16px;white-space:nowrap}.hole .yd{grid-column:1/-1;margin-top:8px}.hole .tg{grid-column:1/-1;font-size:12px}.tees button{min-height:36px;padding:0 10px;font-size:14px}}
 </style>
@@ -422,6 +452,7 @@ body.rh .grid,body.rh #tbar,body.rh #bar,body.rh .note,body.rh .courses,body.rh 
    <button data-r="stay" aria-pressed="false">리조트</button>
    <button data-r="fac" aria-pressed="false">부대시설</button>
    <button data-r="prac" aria-pressed="false">연습장</button>
+   <button data-r="way" aria-pressed="false">가는 길</button>
   </div>
   <div id="rbody"></div>
  </div>
@@ -716,7 +747,32 @@ const facHTML=()=>FAC.map(f=>{const p=f.n&&byName(f.n);return `<article class="f
 const PRAC=[{g:[["range1","지붕 있는 타석"],["range2","잔디 매트 타석과 넓은 레인지"]],t:"드라이빙 레인지",s:"Driving Range",d:"리조트 안에 있는 연습장이에요. 티오프 전에 몸을 풀거나, 라운드 끝나고 아쉬운 샷을 다시 쳐 보기 좋아요.",c:["라운드 전 워밍업","풀스윙 연습"]},
 {g:[["short1","울타리로 둘러싼 숏게임장"],["short2","리조트 앞 연습 그린"],["short3","벙커가 있는 어프로치 연습장"]],t:"숏게임장",s:"Short Game Arena",d:"그린 주변 플레이를 따로 연습할 수 있는 곳이에요. 어프로치, 벙커샷, 퍼팅을 한곳에서 연습할 수 있어요.",c:["퍼팅 그린","어프로치(치핑) 그린","연습 벙커"]}];
 const pracHTML=()=>PRAC.map(f=>`<article class="fac">${f.g?gal(f.g):""}<div class="bd"><h4>${esc(f.t)}<small>${esc(f.s)}</small></h4><p>${esc(f.d)}</p><div class="chips">${f.c.map(x=>`<span>${esc(x)}</span>`).join("")}</div></div></article>`).join("")+`<p class="rnote">이용 시간과 볼 요금은 골프장 프런트에 확인해 주세요.</p>`;
-const rhTab=k=>{rtab=k;document.querySelectorAll(".rtabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r===k));$("rbody").innerHTML=k==="golf"?golfHTML():k==="stay"?stayHTML():k==="prac"?pracHTML():facHTML()};
+const RHDEST="&destination=Royal+Hills+Golf+Resort+%26+Spa&destination_place_id=ChIJu_M7rWq0HTERZ2tL53nQ0Co&travelmode=driving";
+const TOD=[["심야","22시 ~ 새벽 5시",105,"약 1시간 45분","#4cc3e0"],["평일 낮","10시 ~ 15시",135,"약 2시간 15분","#2fa85a"],["주말 오후 · 금요일 저녁","여행 차량이 몰려요",155,"약 2시간 35분","#ffc233"],["평일 출퇴근","7~9시 반 · 16~20시",178,"최대 약 3시간","#e2457a"]];
+const wayHTML=()=>`<div class="rsum rsum3"><div><b>약 2시간 15분</b><span>수완나품 공항에서</span></div><div><b>125km</b><span>거리</span></div><div><b>약 1시간 45분</b><span>심야에 출발하면</span></div></div>
+ <p class="rinfo">로얄힐스는 방콕 북동쪽 <b>나콘나욕</b>의 카오야이 국립공원 자락에 있어요.</p>
+ <h3 class="rh2">언제 출발하면 얼마나 걸릴까?</h3>
+ <div class="wayc"><h4>수완나품 공항 → 로얄힐스<small>출발 시간대별 예상 소요 시간 (차량 기준)</small></h4><div class="tod">${TOD.map(r=>`<div><em>${r[0]}<small>${r[1]}</small></em><span class="bw"><i style="width:${Math.round(r[2]/180*100)}%;background:${r[4]}"></i></span><b>${r[3]}</b></div>`).join("")}</div>
+ </div>
+ <div class="ways" style="grid-template-columns:minmax(0,1fr)"><div class="wayc"><h4>수완나품 공항 (BKK)<small>우리 캠프가 도착하는 공항</small></h4><div class="wbig"><div><b>약 2시간 15분</b><span>평소 기준</span></div><div><b>125km</b><span>거리</span></div></div><a class="mapbtn" href="https://www.google.com/maps/dir/?api=1&origin=Suvarnabhumi+Airport${RHDEST}" target="_blank" rel="noopener">구글 지도 길찾기</a></div>
+ </div>
+ <h3 class="rh2">알아 두면 좋아요</h3>
+ <div class="wayc"><ul class="wtips"><li>방콕은 <b>평일 아침 7~9시 반, 저녁 4~8시</b>에 가장 막혀요. 이 시간을 피해 출발하면 훨씬 빨라요.</li><li>구글 지도 길찾기에서 <b>출발 시간</b>을 바꿔 보면 그 시간대의 예상 소요 시간을 미리 확인할 수 있어요.</li></ul></div>
+ <h3 class="rh2">리조트 안에서는</h3>
+ <div class="rmap"><div class="rmap-in"><img src="img/map.jpg" alt="로얄힐스 리조트 전체 약도" loading="lazy"><span class="pin" style="left:6.3%;top:22%">1</span><span class="pin" style="left:19.3%;top:29%">2</span><span class="pin" style="left:24.1%;top:40%">3</span><span class="pin" style="left:40%;top:49%">4</span><span class="pin" style="left:89.6%;top:51%">5</span><span class="pin" style="left:60.1%;top:57%">6</span></div></div>
+ <p class="rnote" style="margin:-4px 0 12px">휴대폰에서는 약도를 옆으로 밀어서 볼 수 있어요.</p>
+ <ol class="mleg">
+ <li><b>클럽하우스</b><span>골프장 1번 홀 티오프와 라운드 끝나고 돌아오는 곳이에요. 바로 옆이 세미나 1 건물이에요.</span></li>
+ <li><b>호텔</b><span>우리가 묵는 객실동이에요. 클럽하우스에서 로터리를 지나면 바로 있어요.</span></li>
+ <li><b>로열 스파 · 세미나 2</b><span>호텔 바로 옆 건물이에요. 걸어서 1~2분이면 가요.</span></li>
+ <li><b>드라이빙 레인지</b><span>호텔에서 큰길을 따라 입구 쪽으로 가면 나와요. 걸어도 되지만, 짐이 있으면 카트를 타는 게 편해요.</span></li>
+ <li><b>정문 입구</b><span>공항에서 오는 차는 이쪽 큰길로 들어와 리조트 안 도로를 따라 호텔까지 가요.</span></li>
+ <li><b>레이크 존</b><span>호수 옆 빌라(반 푸 수아이 등) 구역이에요. 이번 캠프 숙소가 아니라면 갈 일은 많지 않아요.</span></li>
+ </ol>
+ 
+ <div class="walk"><div class="wk" style="background:#ffb03b;font-size:30px">🛺</div><p><b>캐디가 카트로 픽업 &amp; 딜리버리해 줘요.</b> 라운드 전에는 숙소 앞으로 카트를 타고 데리러 오고, 라운드가 끝나면 숙소까지 다시 데려다줘요. 골프백도 함께 실어 줘서 무거운 짐을 들고 걸을 필요가 없어요.</p></div>
+ <p class="rnote">공항 소요 시간과 거리는 호텔 예약 서비스 기준. 출퇴근 시간은 방콕 교통 안내 기사를 참고함.</p>`;
+const rhTab=k=>{rtab=k;document.querySelectorAll(".rtabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.r===k));$("rbody").innerHTML=k==="golf"?golfHTML():k==="stay"?stayHTML():k==="prac"?pracHTML():k==="way"?wayHTML():facHTML()};
 document.querySelector(".rtabs").addEventListener("click",e=>{const b=e.target.closest("button");if(b){rhTab(b.dataset.r);$("sheet").scrollTop=0}});
 $("rbody").addEventListener("click",e=>{const b=e.target.closest("[data-tee]");if(b){tee=+b.dataset.tee;const y=$("sheet").scrollTop;rhTab("golf");$("sheet").scrollTop=y}});
 let hcur=0;
